@@ -548,7 +548,7 @@
       "region": "global",
       "location": "스웨덴 스톡홀름 · 드림핵 스톡홀름",
       "note": "THE FINALS 세계대회에 16개 팀이 출전합니다. 아시아·태평양 대표는 Kingzero·Moon Theory·Ape Squad입니다. 11/27~28 승격전을 통과한 NFINITE·RAD·NTMR·LUMINON·AIMERZ+가 11/29 왕좌전에 진출합니다.",
-      "timing": "11/27~28 한국어 방송 19:30 · 첫 경기 20:00 | 11/29 방송 18:00 · 첫 경기 18:45 KST",
+      "timing": "11/27~28 한국어 방송 19:30 · 첫 경기 20:00 | 11/29 한국어 방송 18:00 · 영어 YouTube 18:35 · 첫 경기 18:45 KST",
       "source": {
         "label": "넥슨 공식 대회 안내",
         "url": "https://thefinals.nexon.com/esports/2026tgm"
@@ -577,6 +577,10 @@
         {
           "label": "왕좌전 진출 5팀 공식 발표",
           "url": "https://x.com/reachthefinals/status/2126743107953938643"
+        },
+        {
+          "label": "11/29 왕좌전 영어 공식 중계 · YouTube",
+          "url": "https://www.youtube.com/watch?v=GialHeVln3I"
         }
       ]
     },
@@ -639,7 +643,7 @@
       "end": "2026-11-29",
       "region": "kr",
       "location": "부산이스포츠경기장",
-      "note": "11/28 PC 배틀그라운드(PUSC) 결선에는 16팀이 출전합니다. 11/29 발로란트 결승은 오산대–신구대, LoL 캠퍼스 결승은 경희대–전북대, LoL 엘리트 결승은 신구대–울산대입니다. 11/29 공식 YouTube 방송 예약 시각은 10:00 KST였으며 발로란트 결승 첫 경기는 11:15 KST입니다. 현장 무료 관람이 안내됐습니다.",
+      "note": "11/28 PC 배틀그라운드(PUSC) 결선에는 16팀이 출전합니다. 11/29 발로란트 결승은 오산대–신구대, LoL 캠퍼스 결승은 경희대–전북대, LoL 엘리트 결승은 신구대–울산대입니다. 11/29 공식 YouTube 방송 예약 시각은 10:00 KST였으며 발로란트 결승 첫 경기는 11:15 KST입니다. 발로란트 결승에서는 오산대 Raven이 신구대 SGU를 2–0으로 꺾고 우승했습니다. 현장 무료 관람이 안내됐습니다.",
       "source": {
         "label": "경기장 공식 일정",
         "url": "https://brena.or.kr/brena/index.do"
