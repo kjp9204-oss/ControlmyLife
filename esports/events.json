@@ -1,5 +1,5 @@
 {
-  "checked": "2026.11.28",
+  "checked": "2026.11.29",
   "events": [
     {
       "id": "pubgm-asian-games",
@@ -153,7 +153,7 @@
       "end": "2026-12-06",
       "region": "kr",
       "location": "온라인 · 서울 치지직 롤파크(플레이오프)",
-      "note": "6팀이 참가하는 LoL 스트리머 대회입니다. 11/22~26 풀리그, 11/28~29 그룹배틀, 12/1 플레이오프 진출전, 12/5~6 치지직 롤파크 플레이오프가 열립니다. 현장 관람권 선예매는 네이버 멤버십·치지직 치트키 이용자 대상 11/26 12:00~11/27 18:00, 일반 예매는 12/2 12:00~12/4 23:59입니다(한국시간). 11/28 크라운 그룹배틀은 공식 변경 공지에 따라 경기와 방송 모두 18:00 KST에 시작합니다. 경기 순서는 코리안 룰렛–뚱치즈, 코리안 룰렛–뱅가드, 뚱치즈–뱅가드입니다. 11/29 17:00 트래시 토크 게이밍–Say My Name, 19:00 트래시 토크 게이밍–호종 블레이즈, 21:00 Say My Name–호종 블레이즈입니다. 12/1 온라인 진출전은 17:00·20:00, 12/5 롤파크 플레이오프는 13:00·16:00, 12/6 결승 진출전은 13:00, 결승은 16:00입니다.",
+      "note": "6팀이 참가하는 LoL 스트리머 대회입니다. 11/22~26 풀리그, 11/28~29 그룹배틀, 12/1 플레이오프 진출전, 12/5~6 치지직 롤파크 플레이오프가 열립니다. 현장 관람권 선예매는 네이버 멤버십·치지직 치트키 이용자 대상 11/26 12:00~11/27 18:00, 일반 예매는 12/2 12:00~12/4 23:59입니다(한국시간). 11/28 크라운 그룹배틀은 공식 변경 공지에 따라 경기와 방송 모두 18:00 KST에 시작합니다. 경기 결과는 코리안 룰렛 1–1 뚱치즈, 코리안 룰렛 2–0 뱅가드, 뚱치즈 1–1 뱅가드입니다. 크라운 1위 코리안 룰렛과 2위 뚱치즈는 플레이오프에 직행하고, 뱅가드는 12/1 진출전에서 챌린지 그룹 1위와 만납니다. 11/29 17:00 트래시 토크 게이밍–Say My Name, 19:00 트래시 토크 게이밍–호종 블레이즈, 21:00 Say My Name–호종 블레이즈입니다. 12/1 온라인 진출전은 17:00·20:00, 12/5 롤파크 플레이오프는 13:00·16:00, 12/6 결승 진출전은 13:00, 결승은 16:00입니다.",
       "source": {
         "label": "치지직 공식 대회·관람권 안내",
         "url": "https://chzzk.naver.com/event/chzzkcup2026"
@@ -179,6 +179,10 @@
         {
           "label": "11/28 크라운 그룹배틀 18:00 공식 변경 공지",
           "url": "https://m.chzzk.naver.com/04b9076004dfe8cb119835eb28dcc747/community/detail/29789350"
+        },
+        {
+          "label": "11/28 크라운 그룹배틀 공식 다시보기",
+          "url": "https://chzzk.naver.com/video/16410402"
         }
       ]
     },
@@ -352,7 +356,7 @@
       "end": "2026-12-05",
       "region": "kr",
       "location": "온라인 · 결승 서울 상암 SOOP 콜로세움",
-      "note": "11/26 2차 예선 통과 팀은 담 온 게이밍·다를까?·후엠아이·별점박쌀(본선 표기 SSALBLG)입니다. 11/27 A조 개막 두 경기의 다시보기가 공개됐습니다. 11/28 B조는 19:00 다르다–고장난시계, 21:00 SSALBLG–다를까?입니다. 11/29 A조 승자전은 19:00 쿼드라킥–GGEN.G, 패자전은 21:00 담 온 게이밍–후엠아이입니다. 11/30 B조 승자전·패자전과 12/1 A·B조 최종전 방송은 각각 19:00에 시작합니다. 4강은 12/2~3 매일 19:00, 결승은 12/5 17:00 상암 SOOP 콜로세움입니다. 모든 시각은 한국 기준입니다.",
+      "note": "11/26 2차 예선 통과 팀은 담 온 게이밍·다를까?·후엠아이·별점박쌀(본선 표기 SSALBLG)입니다. 11/27 A조 개막 두 경기의 다시보기가 공개됐습니다. 11/28 B조는 19:00 경기에서 고장난시계가 다르다를 2–1, 21:00 경기에서 SSALBLG가 다를까?를 2–0으로 이겼습니다. 11/29 A조 승자전은 19:00 쿼드라킥–GGEN.G, 패자전은 21:00 담 온 게이밍–후엠아이입니다. 11/30 B조 승자전은 19:00 고장난시계–SSALBLG, 패자전은 21:00 다르다–다를까?입니다. 12/1 A·B조 최종전 방송은 19:00에 시작합니다. 4강은 12/2~3 매일 19:00, 결승은 12/5 17:00 상암 SOOP 콜로세움입니다. 모든 시각은 한국 기준입니다.",
       "timing": "11/27~28 본선 첫 경기 19:00 · 둘째 경기 21:00 KST",
       "source": {
         "label": "SOOP 공식 대회 일정",
@@ -394,6 +398,14 @@
         {
           "label": "11/27 A조 2경기 다시보기 · GGEN.G–후엠아이",
           "url": "https://vod.sooplive.co.kr/player/213765223"
+        },
+        {
+          "label": "11/28 B조 1경기 다시보기 · 다르다–고장난시계",
+          "url": "https://vod.sooplive.co.kr/player/213841671"
+        },
+        {
+          "label": "11/28 B조 2경기 다시보기 · SSALBLG–다를까?",
+          "url": "https://vod.sooplive.co.kr/player/213854353"
         }
       ]
     },
@@ -407,7 +419,7 @@
       "end": "2026-12-13",
       "region": "global",
       "location": "튀르키예 이스탄불",
-      "note": "농심 레드포스는 11/26~27 가운틀렛을 합산 82점으로 7위에 마쳤습니다. 상위 6팀은 결승에 직행했고, 농심은 KRX와 함께 11/29~30 그룹 그린에 출전합니다. DK는 12/2~3 그룹 레드에 출전합니다. 각 그룹 상위 3팀은 결승에 진출합니다. 라스트 찬스는 12/5~6, 결승은 12/11~13입니다. 한국어 치지직 편성은 각 경기일 20:00 KST입니다.",
+      "note": "농심 레드포스는 11/26~27 가운틀렛을 합산 82점으로 7위에 마쳤습니다. 상위 6팀은 결승에 직행했고, 농심은 KRX와 함께 11/29~30 그룹 그린에 출전합니다. DK는 12/2~3 그룹 레드에 출전합니다. 각 그룹 상위 3팀은 결승에 진출합니다. 라스트 찬스는 12/5~6, 결승은 12/11~13입니다. 한국어 치지직 편성은 각 경기일 20:00 KST입니다. 그룹 그린 한국어 유튜브 중계 예약은 11/29·30 모두 21:00 KST입니다. 영어 유튜브 중계 예약은 11/29 20:15, 11/30 20:35 KST입니다.",
       "source": {
         "label": "PUBG UNITED 공식 일정",
         "url": "https://www.pubg.com/en/events/pubgunited2026"
@@ -461,6 +473,22 @@
         {
           "label": "가운틀렛 종료 후 공식 그룹 편성표",
           "url": "https://pbs.twimg.com/media/HYKASWgWMAAG2Qc.jpg"
+        },
+        {
+          "label": "11/29 그룹 그린 1일 차 · 한국어 YouTube",
+          "url": "https://www.youtube.com/watch?v=woHkPoQhJNI"
+        },
+        {
+          "label": "11/30 그룹 그린 2일 차 · 한국어 YouTube",
+          "url": "https://www.youtube.com/watch?v=0NfcSUxlQAY"
+        },
+        {
+          "label": "11/29 그룹 그린 1일 차 · 영어 YouTube",
+          "url": "https://www.youtube.com/watch?v=RO3BG5uCZEQ"
+        },
+        {
+          "label": "11/30 그룹 그린 2일 차 · 영어 YouTube",
+          "url": "https://www.youtube.com/watch?v=q4iQMC7cevM"
         }
       ]
     },
@@ -515,7 +543,7 @@
       "end": "2026-11-29",
       "region": "global",
       "location": "스웨덴 스톡홀름 · 드림핵 스톡홀름",
-      "note": "THE FINALS 세계대회에 16개 팀이 출전합니다. 아시아·태평양 대표는 Kingzero·Moon Theory·Ape Squad입니다. 11/27~28 승격전을 통과한 5개 팀이 11/29 왕좌전에 진출합니다.",
+      "note": "THE FINALS 세계대회에 16개 팀이 출전합니다. 아시아·태평양 대표는 Kingzero·Moon Theory·Ape Squad입니다. 11/27~28 승격전을 통과한 NFINITE·RAD·NTMR·LUMINON·AIMERZ+가 11/29 왕좌전에 진출합니다.",
       "timing": "11/27~28 한국어 방송 19:30 · 첫 경기 20:00 | 11/29 방송 18:00 · 첫 경기 18:45 KST",
       "source": {
         "label": "넥슨 공식 대회 안내",
@@ -541,6 +569,10 @@
         {
           "label": "넥슨 공식 방송·첫 경기 시각",
           "url": "https://thefinals.nexon.com/news/3586229/tgm26-%EC%8B%9C%EB%93%9C-%EB%B0%B0%EC%A0%95-%EA%B3%B5%EA%B0%9C"
+        },
+        {
+          "label": "왕좌전 진출 5팀 공식 발표",
+          "url": "https://x.com/reachthefinals/status/2126743107953938643"
         }
       ]
     },
@@ -696,6 +728,14 @@
         {
           "label": "11/28 DAY 1 공식 방송 · SOOP",
           "url": "https://play.sooplive.com/ymircup/298917091"
+        },
+        {
+          "label": "11/29 DAY 2 공식 생중계 · SOOP",
+          "url": "https://play.sooplive.com/ymircup/298941383"
+        },
+        {
+          "label": "11/29 DAY 2 공식 생중계 · YouTube",
+          "url": "https://www.youtube.com/watch?v=O3Taz_JFxGw"
         }
       ]
     },
@@ -1081,7 +1121,7 @@
       "end": "2026-12-12",
       "region": "global",
       "location": "중국 샤먼 · 바이샹 컨벤션·전시센터",
-      "note": "Gen.G·All Gamers·JD Gaming·Trace Esports·Leviatán·Team Vitality가 출전합니다. 조별리그 12/6~8, 토너먼트 12/10~12. 11/26 공식 조 추첨의 세 연합은 All Gamers–Leviatán, JD Gaming–Gen.G, Trace Esports–Team Vitality입니다. 멤버십 선예매는 11/27 11:00~13:00, 일반예매는 11/27 15:00 KST에 열렸습니다. 빌리빌리 16:09 KST 확인 기준 12/6 개막 회차는 전 구역 매진입니다. 12/7·8·10·11·12 다섯 회차는 일부 좌석 판매 중입니다. 행사 상품에는 12/6 All Gamers·Leviatán–Trace Esports·Team Vitality, 12/7 JD Gaming·Gen.G–All Gamers·Leviatán, 12/8 Trace Esports·Team Vitality–JD Gaming·Gen.G가 표시됩니다.",
+      "note": "Gen.G·All Gamers·JD Gaming·Trace Esports·Leviatán·Team Vitality가 출전합니다. 조별리그 12/6~8, 토너먼트 12/10~12. 11/26 공식 조 추첨의 세 연합은 All Gamers–Leviatán, JD Gaming–Gen.G, Trace Esports–Team Vitality입니다. 멤버십 선예매는 11/27 11:00~13:00, 일반예매는 11/27 15:00 KST에 열렸습니다. 11/27 확인에서 전 구역 매진이던 12/6 개막 회차는 11/29 빌리빌리에서 2등석 A4 구역의 예매 가능 상태를 확인했습니다. 다른 13개 구역은 매진이었습니다. 12/7·8·10·11·12 회차도 예매 가능한 구역이 있습니다. 행사 상품에는 12/6 All Gamers·Leviatán–Trace Esports·Team Vitality, 12/7 JD Gaming·Gen.G–All Gamers·Leviatán, 12/8 Trace Esports·Team Vitality–JD Gaming·Gen.G가 표시됩니다.",
       "source": {
         "label": "VCT 중국 공식 대회 공지",
         "url": "https://www.sina.cn/news/detail/5367359143151301.html"
