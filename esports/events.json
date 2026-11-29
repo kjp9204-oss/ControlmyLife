@@ -627,7 +627,7 @@
       "end": "2026-11-29",
       "region": "kr",
       "location": "부산이스포츠경기장",
-      "note": "11/28 PC 배틀그라운드(PUSC) 결선에는 16팀이 출전합니다. 11/29 발로란트 결승은 오산대–신구대, LoL 캠퍼스 결승은 경희대–전북대, LoL 엘리트 결승은 신구대–울산대입니다. 11/29 공식 YouTube 방송은 10:00 KST에 시작하며 발로란트 결승 첫 경기는 11:15 KST입니다. 현장 무료 관람이 안내됐습니다.",
+      "note": "11/28 PC 배틀그라운드(PUSC) 결선에는 16팀이 출전합니다. 11/29 발로란트 결승은 오산대–신구대, LoL 캠퍼스 결승은 경희대–전북대, LoL 엘리트 결승은 신구대–울산대입니다. 11/29 공식 YouTube 방송 예약 시각은 10:00 KST였으며 발로란트 결승 첫 경기는 11:15 KST입니다. 현장 무료 관람이 안내됐습니다.",
       "source": {
         "label": "경기장 공식 일정",
         "url": "https://brena.or.kr/brena/index.do"
@@ -664,9 +664,17 @@
         {
           "label": "11/29 발로란트·LoL 대학결선 공식 방송 · YouTube",
           "url": "https://www.youtube.com/watch?v=Maxp2NVY14g"
+        },
+        {
+          "label": "11/29 발로란트·LoL 대학결선 공식 방송 · SOOP",
+          "url": "https://play.sooplive.com/unikespa/298941545"
+        },
+        {
+          "label": "11/28 PUBG 대학결선 공식 다시보기 · 치지직",
+          "url": "https://chzzk.naver.com/video/16404871"
         }
       ],
-      "timing": "11/28 PC 배틀그라운드 12:00 · 11/29 방송 10:00 · 경기 발로란트 11:15, LoL 캠퍼스 14:15, LoL 엘리트 16:45 KST"
+      "timing": "11/28 PC 배틀그라운드 12:00 · 11/29 YouTube 예약 10:00 · 경기 발로란트 11:15, LoL 캠퍼스 14:15, LoL 엘리트 16:45 KST"
     },
     {
       "id": "epic-seven-world-championship-finals26",
@@ -714,7 +722,7 @@
       "end": "2026-11-29",
       "region": "kr",
       "location": "서울 잠실 · DN 콜로세움",
-      "note": "11/28 첫 준결승은 11:20, 11/29 월드 챔피언십 결승은 11:20, 한국 대표가 참가하는 레전드 매치는 13:20 KST 예정입니다. 3대3 콜로세움 토너먼트도 열립니다.",
+      "note": "11/28 첫 준결승은 11:20에 열렸고, Chess가 콜로세움 글로벌 결승에서 우승했습니다. 11/29 월드 챔피언십 결승 Kings–Chess는 11:20~12:20, 콜로세움 레전드 매치 Chess–한국 대표는 12:45~13:00, 월드 챔피언십 레전드 매치 결승 우승팀–한국 대표는 13:20~14:20 KST 편성입니다.",
       "timing": "11/28·29 양일 공식 생중계 10:30 KST",
       "source": {
         "label": "위메이드 공식 개최 안내",
@@ -736,6 +744,10 @@
         {
           "label": "11/29 DAY 2 공식 생중계 · YouTube",
           "url": "https://www.youtube.com/watch?v=O3Taz_JFxGw"
+        },
+        {
+          "label": "11/28 공식 결과와 11/29 결승·레전드 매치 대진",
+          "url": "https://www.legendofymir.com/en/news/notice/763509"
         }
       ]
     },
