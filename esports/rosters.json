@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-27",
+  "checked": "2026-11-29",
   "teams": [
     {
       "id": "lol-bnk-fearx-2027",
@@ -810,10 +810,11 @@
       "id": "lol-hle-2027",
       "game": "lol",
       "name": "한화생명e스포츠",
-      "scope": "LCK 2027 · 구단 영입 발표 선수 2명",
+      "scope": "LCK 2027 · 구단 영입 발표 선수 3명",
       "players": [
         "Kiin",
-        "Canyon"
+        "Canyon",
+        "Career"
       ],
       "sources": [
         {
@@ -823,8 +824,15 @@
         {
           "label": "Canyon 영입 구단 발표",
           "url": "https://x.com/HLEofficial/status/2125153445934219775"
+        },
+        {
+          "label": "Career 영입 구단 발표",
+          "url": "https://x.com/HLEofficial/status/2126588934419583250"
         }
-      ]
+      ],
+      "playerRoles": {
+        "Career": "서포터"
+      }
     },
     {
       "id": "val-full-sense-2027",
