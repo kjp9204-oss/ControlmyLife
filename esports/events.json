@@ -587,7 +587,7 @@
       "region": "global",
       "location": "스웨덴 스톡홀름 · 드림핵 스톡홀름 특설 무대",
       "note": "아랑전설 City of the Wolves, 더 킹 오브 파이터즈 XV·’98, 사무라이 쇼다운, 용호의 권 외전(Art of Fighting 3)이 진행됩니다. 11/27 아랑전설 지역 리그 월드 파이널 개막식과 사무라이 쇼다운 최종 예선은 같은 시각에 시작합니다. 현장 관람에 드림핵 입장권이 필요합니다.",
-      "timing": "11/27 개막식·사무라이 쇼다운 최종 예선 20:30 KST",
+      "timing": "11/27 개막식·사무라이 쇼다운 최종 예선 20:30 KST · 11/29 그랜드 파이널 방송 예약 일본어 17:35, 영어 18:00 KST",
       "source": {
         "label": "드림핵 공식 SNK 대회 안내",
         "url": "https://dreamhack.com/stockholm/snk/"
@@ -612,6 +612,14 @@
         {
           "label": "드림핵 스톡홀름 입장권 예매 상품",
           "url": "https://www.tixr.com/groups/dreamhacksweden/events/dreamhack-stockholm-2026-191278"
+        },
+        {
+          "label": "11/29 그랜드 파이널 공식 일본어 중계 · YouTube",
+          "url": "https://www.youtube.com/watch?v=i8PzFgWZLyc"
+        },
+        {
+          "label": "11/29 그랜드 파이널 공식 영어 중계 · YouTube",
+          "url": "https://www.youtube.com/watch?v=1uDMGjjcU4k"
         }
       ]
     },
@@ -722,7 +730,7 @@
       "end": "2026-11-29",
       "region": "kr",
       "location": "서울 잠실 · DN 콜로세움",
-      "note": "11/28 첫 준결승은 11:20에 열렸고, Chess가 콜로세움 글로벌 결승에서 우승했습니다. 11/29 월드 챔피언십 결승 Kings–Chess는 11:20~12:20, 콜로세움 레전드 매치 Chess–한국 대표는 12:45~13:00, 월드 챔피언십 레전드 매치 결승 우승팀–한국 대표는 13:20~14:20 KST 편성입니다.",
+      "note": "11/28 첫 준결승은 11:20에 열렸고, Chess가 콜로세움 글로벌 결승에서 우승했습니다. 11/29 11:20~12:20 편성의 월드 챔피언십 결승에서 Kings가 Chess를 꺾고 우승했습니다. 콜로세움 레전드 매치 Chess–한국 대표는 12:45~13:00, 월드 챔피언십 레전드 매치 Kings–한국 대표는 13:20~14:20 KST 편성입니다.",
       "timing": "11/28·29 양일 공식 생중계 10:30 KST",
       "source": {
         "label": "위메이드 공식 개최 안내",
@@ -748,6 +756,14 @@
         {
           "label": "11/28 공식 결과와 11/29 결승·레전드 매치 대진",
           "url": "https://www.legendofymir.com/en/news/notice/763509"
+        },
+        {
+          "label": "월드 챔피언십 공식 결과·레전드 매치 대진",
+          "url": "https://www.legendofymir.com/en/news/notice/763573?wmsso_sign=check"
+        },
+        {
+          "label": "한국 대표 월드 레전드 매치 공식 안내",
+          "url": "https://www.legendofymir.co.kr/news/notice/763571?wmsso_sign=check"
         }
       ]
     },
@@ -1133,7 +1149,7 @@
       "end": "2026-12-12",
       "region": "global",
       "location": "중국 샤먼 · 바이샹 컨벤션·전시센터",
-      "note": "Gen.G·All Gamers·JD Gaming·Trace Esports·Leviatán·Team Vitality가 출전합니다. 조별리그 12/6~8, 토너먼트 12/10~12. 11/26 공식 조 추첨의 세 연합은 All Gamers–Leviatán, JD Gaming–Gen.G, Trace Esports–Team Vitality입니다. 멤버십 선예매는 11/27 11:00~13:00, 일반예매는 11/27 15:00 KST에 열렸습니다. 11/27 확인에서 전 구역 매진이던 12/6 개막 회차는 11/29 빌리빌리에서 2등석 A4 구역의 예매 가능 상태를 확인했습니다. 다른 13개 구역은 매진이었습니다. 12/7·8·10·11·12 회차도 예매 가능한 구역이 있습니다. 행사 상품에는 12/6 All Gamers·Leviatán–Trace Esports·Team Vitality, 12/7 JD Gaming·Gen.G–All Gamers·Leviatán, 12/8 Trace Esports·Team Vitality–JD Gaming·Gen.G가 표시됩니다.",
+      "note": "Gen.G·All Gamers·JD Gaming·Trace Esports·Leviatán·Team Vitality가 출전합니다. 조별리그 12/6~8, 토너먼트 12/10~12. 11/26 공식 조 추첨의 세 연합은 All Gamers–Leviatán, JD Gaming–Gen.G, Trace Esports–Team Vitality입니다. 멤버십 선예매는 11/27 11:00~13:00, 일반예매는 11/27 15:00 KST에 열렸습니다. 12/6 개막 회차는 11/27 전 구역 매진 후 11/29 오전에 2등석 A4 구역의 예매가 한때 가능했습니다. 11/29 13:09 KST 빌리빌리 확인 기준 14개 구역 모두 다시 매진입니다. 12/7·8·10·11·12 회차도 예매 가능한 구역이 있습니다. 행사 상품에는 12/6 All Gamers·Leviatán–Trace Esports·Team Vitality, 12/7 JD Gaming·Gen.G–All Gamers·Leviatán, 12/8 Trace Esports·Team Vitality–JD Gaming·Gen.G가 표시됩니다.",
       "source": {
         "label": "VCT 중국 공식 대회 공지",
         "url": "https://www.sina.cn/news/detail/5367359143151301.html"
