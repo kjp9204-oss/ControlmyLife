@@ -885,7 +885,7 @@
       "end": "2026-12-03",
       "region": "online",
       "location": "온라인",
-      "note": "시드 팀 키움 DRX·농심 레드포스·VARREL·ToBe SCHRÖ(구 ONSIDE GAMING)와 오픈 예선 통과 4팀이 참가합니다. 라이엇 공식 페이지에서 오픈 예선 통과 4팀 30 Attack(서른어택)·Not Outdone Anywhere·Dplus Kia·For You를 확인했습니다. 라이엇 공식 대진은 11/30 17:00 농심 레드포스–For You, 19:00 Not Outdone Anywhere–ToBe SCHRÖ, 12/1 15:00 Dplus Kia–VARREL, 17:00 키움 DRX–30 Attack입니다. 12/1 19:00, 12/2 15:00·17:00·19:00, 12/3 17:00·19:00은 대진 미정입니다. 각 경기는 Bo3이며 중계 주소는 확인 전입니다.",
+      "note": "시드 팀 키움 DRX·농심 레드포스·VARREL·ToBe SCHRÖ(구 ONSIDE GAMING)와 오픈 예선 통과 4팀이 참가합니다. 라이엇 공식 페이지에서 오픈 예선 통과 4팀 30 Attack(서른어택)·Not Outdone Anywhere·Dplus Kia·For You를 확인했습니다. 라이엇 공식 대진은 11/30 17:00 농심 레드포스–For You, 19:00 Not Outdone Anywhere–ToBe SCHRÖ, 12/1 15:00 Dplus Kia–VARREL, 17:00 키움 DRX–30 Attack입니다. 12/1 19:00, 12/2 15:00·17:00·19:00, 12/3 17:00·19:00은 대진 미정입니다. 각 경기는 Bo3입니다. 농심 레드포스는 11/30 17:00 KST For You전의 한국어 치지직 중계를 안내했습니다. 19:00 경기의 중계 편성은 확인 전입니다.",
       "source": {
         "label": "라이엇 공식 일정",
         "url": "https://valorantesports.com/ko-KR/news/2027-vct-pacific-kickoff-korea-qualifier-registration-info/"
@@ -910,6 +910,14 @@
         {
           "label": "라이엇 공식 한국어 경기별 대진",
           "url": "https://valorantesports.com/ko-KR/matches"
+        },
+        {
+          "label": "11/30 17:00 농심–For You · 발로란트 코리아 치지직",
+          "url": "https://chzzk.naver.com/live/4e10683fd32d6fb6d38924cb9bf483a3"
+        },
+        {
+          "label": "농심 레드포스 11/30 첫 경기 중계 안내",
+          "url": "https://www.sina.cn/news/detail/5370638501413969.html"
         }
       ],
       "timing": "11/30 17:00·19:00 · 12/1~2 15:00·17:00·19:00 · 12/3 17:00·19:00 KST"
