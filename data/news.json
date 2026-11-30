@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "concerts": [
   {
    "artist": "악뮤",
@@ -205,8 +205,8 @@
    "time": "19:30",
    "presale": "",
    "general": "2026-09-11T18:00",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=12819",
-   "checked": "2026-11-12",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=213843",
+   "checked": "2026-11-30",
    "official": true
   },
   {
@@ -566,11 +566,11 @@
    "title": "Rain Tree 내한공연",
    "venue": "서울 YES24 원더로크홀",
    "date": "2026-12-20",
-   "time": "",
+   "time": "17:00",
    "presale": "",
    "general": "",
    "url": "https://ticket.yes24.com/Perf/59777",
-   "checked": "2026-11-23",
+   "checked": "2026-11-30",
    "official": true
   },
   {
@@ -829,8 +829,8 @@
    "time": "18:00",
    "presale": "",
    "general": "2026-10-07T12:00",
-   "url": "https://m.ticket.yes24.com/Notice/18427",
-   "checked": "2026-11-12",
+   "url": "https://ticket.yes24.com/Perf/60207",
+   "checked": "2026-11-30",
    "official": true
   },
   {
@@ -982,11 +982,11 @@
    "title": "indigo la End ONEMAN LIVE in KOREA 「Blue Laundry」",
    "venue": "서울 YES24 원더로크홀",
    "date": "2027-02-13",
-   "time": "",
+   "time": "18:00",
    "presale": "",
-   "general": "",
+   "general": "2026-12-02T20:00",
    "url": "https://ticket.yes24.com/Perf/60869",
-   "checked": "2026-11-23",
+   "checked": "2026-11-30",
    "official": true
   },
   {
@@ -1101,9 +1101,9 @@
    "date": "2027-04-03",
    "time": "18:00",
    "presale": "",
-   "general": "",
+   "general": "2026-12-11T18:00",
    "url": "https://kstyle.com/article.ksn?articleNo=2286755",
-   "checked": "2026-11-25",
+   "checked": "2026-11-30",
    "official": false
   },
   {
