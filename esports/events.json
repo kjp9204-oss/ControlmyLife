@@ -1102,7 +1102,7 @@
       "end": "2026-12-06",
       "region": "kr",
       "location": "서울 · WDG 스튜디오 홍대",
-      "note": "오프라인 플레이오프 최종 우승 팀 한 곳이 2027 VCT 퍼시픽 킥오프에 진출합니다. 경기별 시작 시각과 관람 안내는 공식 공지를 확인하세요.",
+      "note": "오프라인 플레이오프 최종 우승 팀 한 곳이 2027 VCT 퍼시픽 킥오프에 진출합니다. 경기는 12/4~6 매일 17:00 KST에 시작합니다. 티켓링크 관람권은 12/1에 순차 오픈 예정입니다. 12/4 경기권은 17:00, 12/5는 18:00, 12/6은 19:00 KST입니다. 개별 상품 주소는 확인 대기입니다. 12/4 경기는 Bo3, 12/5~6 경기는 Bo5입니다.",
       "source": {
         "label": "라이엇 공식 일정",
         "url": "https://valorantesports.com/ko-KR/news/2027-vct-pacific-kickoff-korea-qualifier-registration-info/"
@@ -1115,8 +1115,17 @@
         {
           "label": "라이엇 한국 예선 일정·결과",
           "url": "https://valorantesports.com/ko-KR/season/117246370678200773/kickoff-oq/korea"
+        },
+        {
+          "label": "라이엇 제공 회차별 관람권 안내 포스터",
+          "url": "https://img.etoday.co.kr/pto_db/2026/11/20261130133536_2426001_960_1200.jpg"
+        },
+        {
+          "label": "라이엇 발표 인용 · 예매 일정과 경기 방식",
+          "url": "https://www.inven.co.kr/webzine/news/?iskin=maple&news=323977"
         }
-      ]
+      ],
+      "timing": "경기 12/4~6 매일 17:00 · 예매 예정 12/1 17:00·18:00·19:00 KST"
     },
     {
       "id": "agf26",
