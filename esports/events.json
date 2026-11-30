@@ -889,7 +889,7 @@
       "end": "2026-12-03",
       "region": "online",
       "location": "온라인",
-      "note": "시드 팀 키움 DRX·농심 레드포스·VARREL·ToBe SCHRÖ(구 ONSIDE GAMING)와 오픈 예선 통과 4팀이 참가합니다. 라이엇 공식 페이지에서 오픈 예선 통과 4팀 30 Attack(서른어택)·Not Outdone Anywhere·Dplus Kia·For You를 확인했습니다. 라이엇 공식 대진은 11/30 17:00 농심 레드포스–For You, 19:00 Not Outdone Anywhere–ToBe SCHRÖ, 12/1 15:00 Dplus Kia–VARREL, 17:00 키움 DRX–30 Attack입니다. 12/1 19:00, 12/2 15:00·17:00·19:00, 12/3 17:00·19:00은 대진 미정입니다. 각 경기는 Bo3입니다. 11/30 발로란트 코리아 치지직 공식 방송은 16:30 KST에 시작했습니다. 17:00 농심 레드포스–For You전과 19:00 Not Outdone Anywhere–ToBe SCHRÖ전은 치지직·SOOP·유튜브 공식 방송에서 모두 중계합니다.",
+      "note": "시드 팀 키움 DRX·농심 레드포스·바렐(VARREL)·ToBe SCHRÖ(구 ONSIDE GAMING)와 오픈 예선 통과 4팀이 참가합니다. 라이엇 공식 페이지에서 오픈 예선 통과 4팀 30 Attack(서른어택)·Not Outdone Anywhere·Dplus Kia·For You를 확인했습니다. 라이엇 공식 대진은 11/30 17:00 농심 레드포스–For You, 19:00 Not Outdone Anywhere–ToBe SCHRÖ, 12/1 15:00 디플러스 기아–바렐(VARREL), 17:00 키움 DRX–30 Attack입니다. 11/30 첫 경기에서 농심 레드포스가 For You에 2–1로 승리했습니다. 다음 경기는 12/1 19:00 농심 레드포스와 12/2 17:00 For You입니다. 두 경기의 상대와 12/2 15:00·19:00, 12/3 17:00·19:00 대진은 라이엇 경기표 기준 미정입니다. 각 경기는 Bo3입니다. 11/30 발로란트 코리아 치지직 공식 방송은 16:30 KST에 시작했습니다. 17:00 농심 레드포스–For You전과 19:00 Not Outdone Anywhere–ToBe SCHRÖ전은 치지직·SOOP·유튜브 공식 방송에서 모두 중계합니다. 2경기의 19:00은 예정 시각이며, 20:07 KST 기준 공식 치지직 방송에서 경기 진행을 확인했습니다.",
       "source": {
         "label": "라이엇 공식 일정",
         "url": "https://valorantesports.com/ko-KR/news/2027-vct-pacific-kickoff-korea-qualifier-registration-info/"
@@ -930,9 +930,13 @@
         {
           "label": "11/30 두 경기 공식 중계 · 유튜브",
           "url": "https://www.youtube.com/watch?v=b3Uwedeu8fU"
+        },
+        {
+          "label": "라이엇 공식 경기 결과 · 11/30 농심–For You",
+          "url": "https://valorantesports.com/ko-KR/matches?tab=results"
         }
       ],
-      "timing": "11/30 공식 방송 16:30 · 경기 17:00·19:00 | 12/1~2 경기 15:00·17:00·19:00 | 12/3 경기 17:00·19:00 KST"
+      "timing": "11/30 공식 방송 16:30 · 경기 편성 17:00·19:00 | 12/1~2 경기 15:00·17:00·19:00 | 12/3 경기 17:00·19:00 KST"
     },
     {
       "id": "starcraft-beachcup-apex-2026-11-30",
@@ -1040,7 +1044,7 @@
       "end": "2026-12-06",
       "region": "online",
       "location": "일본 예선 · 온라인",
-      "note": "DetonatioN FocusMe·QT DIG∞는 시드로 직행하고 오픈 예선 통과 6팀이 합류합니다. 상위 3팀이 오프라인 결선에 진출합니다. 전 경기 공식 중계 예정입니다. 오픈 예선 진출팀은 REJECT·FENNEL·MURASH GAMING·LFT·SCARZ·雨のち晴れ입니다. 11/30 18:50 KST에 공식 채널에서 대진 추첨 발표 특집을 방송하고, 라이엇 공개 경기표의 현재 편성은 12/2~3 각 16:00·19:00과 12/4 16:00 KST입니다. 공식 유튜브 스트림은 11/30 18:41 KST에 열렸습니다.",
+      "note": "DetonatioN FocusMe·QT DIG∞는 시드로 직행하고 오픈 예선 통과 6팀이 합류합니다. 상위 3팀이 오프라인 결선에 진출합니다. 전 경기 공식 중계 예정입니다. 오픈 예선 진출팀은 REJECT·FENNEL·MURASH GAMING·LFT·SCARZ·雨のち晴れ입니다. 11/30 대진 추첨 특집에서 12/2 16:00 雨のち晴れ–REJECT, 19:00 DetonatioN FocusMe–MURASH GAMING을 발표했습니다. 12/4~5는 매일 16:00·19:00, 12/6은 13:00·16:00·19:00 편성입니다. 시각은 모두 한국 기준입니다. 11/30 특집은 18:50 편성으로 공식 유튜브 스트림이 18:41 KST에 열렸습니다.",
       "source": {
         "label": "주최사 일정 및 시청 안내",
         "url": "https://vctjp-open.com/2027-kickoff-finals/"
@@ -1071,7 +1075,7 @@
           "url": "https://valorantesports.com/ja-JP/matches"
         }
       ],
-      "timing": "11/30 대진 발표 특집 18:50 | 12/2~3 경기 16:00·19:00 | 12/4 16:00 KST"
+      "timing": "12/2~5 16:00·19:00 · 12/6 13:00·16:00·19:00 KST"
     },
     {
       "id": "owcs-world-finals26",
