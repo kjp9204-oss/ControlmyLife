@@ -33,11 +33,11 @@
    "title": "Blue Note Tokyo All-Star Jazz Orchestra",
    "venue": "세종예술의전당",
    "date": "2026-11-26",
-   "time": "",
+   "time": "19:30",
    "presale": "",
    "general": "",
    "url": "https://nol.yanolja.com/ticket/products/26012128",
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -67,16 +67,42 @@
    "official": true
   },
   {
+   "artist": "블루노트 도쿄 올스타 재즈 오케스트라",
+   "genre": "JPOP",
+   "title": "Blue Note Tokyo All-Star Jazz Orchestra with Lisa Ono",
+   "venue": "서울 롯데콘서트홀",
+   "date": "2026-12-02",
+   "time": "19:30",
+   "presale": "",
+   "general": "",
+   "url": "https://www.lotteconcerthall.com/product/performance/261233",
+   "checked": "2026-11-28",
+   "official": true
+  },
+  {
+   "artist": "블루노트 도쿄 올스타 재즈 오케스트라",
+   "genre": "JPOP",
+   "title": "Blue Note Tokyo All-Star Jazz Orchestra with Lisa Ono",
+   "venue": "서울 롯데콘서트홀",
+   "date": "2026-12-03",
+   "time": "19:30",
+   "presale": "",
+   "general": "",
+   "url": "https://www.lotteconcerthall.com/product/performance/261233",
+   "checked": "2026-11-28",
+   "official": true
+  },
+  {
    "artist": "타히티 80",
    "genre": "POP",
    "title": "현대카드 Curated 109 Tahiti 80",
    "venue": "서울 현대카드 언더스테이지",
    "date": "2026-11-27",
-   "time": "",
+   "time": "20:00",
    "presale": "",
    "general": "",
    "url": "https://nol.yanolja.com/ticket/products/26015105",
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -210,6 +236,45 @@
    "official": true
   },
   {
+   "artist": "오월오일",
+   "genre": "KPOP",
+   "title": "오월오일 〈Bonfire〉",
+   "venue": "서울 문화비축기지 T2 실내공연장",
+   "date": "2026-12-04",
+   "time": "19:30",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26015465",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "오월오일",
+   "genre": "KPOP",
+   "title": "오월오일 〈Bonfire〉",
+   "venue": "서울 문화비축기지 T2 실내공연장",
+   "date": "2026-12-05",
+   "time": "17:00",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26015465",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "오월오일",
+   "genre": "KPOP",
+   "title": "오월오일 〈Bonfire〉",
+   "venue": "서울 문화비축기지 T2 실내공연장",
+   "date": "2026-12-06",
+   "time": "16:00",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26015465",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
    "artist": "악뮤",
    "genre": "KPOP",
    "title": "2026 악뮤 소문의 낙원 투어 · 대전",
@@ -254,11 +319,11 @@
    "title": "YUURI LIVE 2026 IN SEOUL",
    "venue": "인천 인스파이어 아레나",
    "date": "2026-12-05",
-   "time": "",
+   "time": "18:00",
    "presale": "",
    "general": "",
    "url": "https://nol.yanolja.com/ticket/products/26010352",
-   "checked": "2026-11-21",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -293,11 +358,11 @@
    "title": "FKJ 내한공연 · Tyber Tour in Korea",
    "venue": "고양 킨텍스 제2전시장 10홀",
    "date": "2026-12-06",
-   "time": "",
+   "time": "19:00",
    "presale": "2026-07-06T12:00",
    "general": "2026-07-07T12:00",
    "url": "https://nol.yanolja.com/ticket/products/26009565",
-   "checked": "2026-11-22",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -306,11 +371,128 @@
    "title": "YUURI LIVE 2026 IN SEOUL",
    "venue": "인천 인스파이어 아레나",
    "date": "2026-12-06",
-   "time": "",
+   "time": "17:00",
    "presale": "",
    "general": "",
    "url": "https://nol.yanolja.com/ticket/products/26010352",
-   "checked": "2026-11-21",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "AxMxP",
+   "genre": "KPOP",
+   "title": "AxMxP 〈Home Sweet Home〉",
+   "venue": "서울 마포아트센터 아트홀맥",
+   "date": "2026-12-06",
+   "time": "17:00",
+   "presale": "2026-11-05T20:00",
+   "general": "2026-11-09T20:00",
+   "url": "https://ticket.yes24.com/Perf/60950",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "라쿠나",
+   "genre": "KPOP",
+   "title": "라쿠나 EP 〈anemoia〉 발매 기념 쇼케이스",
+   "venue": "서울 RMaC컨벤션센터",
+   "date": "2026-12-07",
+   "time": "20:00",
+   "presale": "",
+   "general": "2026-12-02T19:00",
+   "url": "https://nol.yanolja.com/ticket/products/26017145",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "신인류 · Munan",
+   "genre": "KPOP",
+   "title": "TUNE UP MEETS FRESH FINDS VOL. 4",
+   "venue": "서울 CJ아지트",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "presale": "",
+   "general": "2026-11-30T18:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214430",
+   "checked": "2026-11-30",
+   "official": true
+  },
+  {
+   "artist": "최유리",
+   "genre": "KPOP",
+   "title": "최유리 〈머무름 ENCORE〉",
+   "venue": "서울 티켓링크 라이브 아레나",
+   "date": "2026-12-12",
+   "time": "18:00",
+   "presale": "",
+   "general": "",
+   "url": "https://www.ticketlink.co.kr/product/67410",
+   "checked": "2026-11-30",
+   "official": true
+  },
+  {
+   "artist": "최유리",
+   "genre": "KPOP",
+   "title": "최유리 〈머무름 ENCORE〉",
+   "venue": "서울 티켓링크 라이브 아레나",
+   "date": "2026-12-13",
+   "time": "17:00",
+   "presale": "",
+   "general": "",
+   "url": "https://www.ticketlink.co.kr/product/67410",
+   "checked": "2026-11-30",
+   "official": true
+  },
+  {
+   "artist": "염소의 뿔 개의 심장",
+   "genre": "KPOP",
+   "title": "TONE Studio Stay-easy 〈염소의 뿔 개의 심장〉",
+   "venue": "서울 톤스튜디오",
+   "date": "2026-12-19",
+   "time": "16:00",
+   "presale": "",
+   "general": "2026-11-30T19:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214428",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "eldon",
+   "genre": "KPOP",
+   "title": "eldon 단독 공연 〈THE COMIC BOOK〉",
+   "venue": "서울 채널 1969",
+   "date": "2026-12-20",
+   "time": "17:30",
+   "presale": "",
+   "general": "2026-12-02T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214448",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "스킵잭",
+   "genre": "KPOP",
+   "title": "스킵잭 〈NAUGHTY LIST〉",
+   "venue": "서울 프리즘홀",
+   "date": "2026-12-25",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-11-30T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214377",
+   "checked": "2026-11-30",
+   "official": true
+  },
+  {
+   "artist": "라쿠나",
+   "genre": "KPOP",
+   "title": "사운드 포레스트 익산 · 라쿠나 × 극동아시아타이거즈",
+   "venue": "익산예술의전당 대공연장",
+   "date": "2026-12-26",
+   "time": "17:00",
+   "presale": "",
+   "general": "",
+   "url": "https://www.ticketlink.co.kr/product/67325",
+   "checked": "2026-11-29",
    "official": true
   },
   {
@@ -371,11 +553,11 @@
    "title": "WHO ASKED? TOUR DOMi & JD BECK LIVE IN SEOUL",
    "venue": "서울 공감센터 공감홀",
    "date": "2026-12-12",
-   "time": "",
+   "time": "19:00",
    "presale": "",
    "general": "",
    "url": "https://nol.yanolja.com/ticket/products/26012221",
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -410,11 +592,11 @@
    "title": "雪国 One Man Tour claras in Seoul with Ghost Bookstore",
    "venue": "서울 얼라이브홀",
    "date": "2026-12-17",
-   "time": "",
+   "time": "20:00",
    "presale": "",
    "general": "",
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214216",
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -423,11 +605,11 @@
    "title": "재규어 트윈 내한공연",
    "venue": "서울 무신사 개러지",
    "date": "2026-12-18",
-   "time": "",
+   "time": "20:00",
    "presale": "",
-   "general": "",
-   "url": "https://ticket.29cm.co.kr/catalog/4369985",
-   "checked": "2026-11-23",
+   "general": "2026-12-02T12:00",
+   "url": "https://nol.yanolja.com/ticket/products/26016951",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -436,11 +618,11 @@
    "title": "NEE 1st Concert in KOREA: EXOTIC METTYA KANKOKU",
    "venue": "서울 KT&G 상상마당 홍대 라이브홀",
    "date": "2026-12-18",
-   "time": "",
+   "time": "20:00",
    "presale": "",
    "general": "",
    "url": "https://ticket.melon.com/performance/index.htm?prodId=213863",
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -464,9 +646,9 @@
    "date": "2026-12-19",
    "time": "19:00",
    "presale": "",
-   "general": "",
+   "general": "2026-09-01T12:00",
    "url": "https://ticket.yes24.com/Perf/59886",
-   "checked": "2026-11-21",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -475,11 +657,11 @@
    "title": "LUCK LIFE TOUR: Hanashi no Tsuzuki in Korea",
    "venue": "서울 무신사 개러지",
    "date": "2026-12-19",
-   "time": "",
+   "time": "18:00",
    "presale": "",
-   "general": "",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=12884",
-   "checked": "2026-11-23",
+   "general": "2026-10-01T12:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=213903",
+   "checked": "2026-11-28",
    "official": true
   },
   {
@@ -529,9 +711,9 @@
    "date": "2026-12-20",
    "time": "18:00",
    "presale": "",
-   "general": "",
+   "general": "2026-08-19T12:00",
    "url": "https://ticket.yes24.com/Perf/59669",
-   "checked": "2026-11-22",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -540,11 +722,11 @@
    "title": "LUCK LIFE TOUR: Hanashi no Tsuzuki in Korea",
    "venue": "서울 무신사 개러지",
    "date": "2026-12-20",
-   "time": "",
+   "time": "17:00",
    "presale": "",
-   "general": "",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=12884",
-   "checked": "2026-11-23",
+   "general": "2026-10-01T12:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=213903",
+   "checked": "2026-11-28",
    "official": true
   },
   {
@@ -553,11 +735,11 @@
    "title": "sui sui duck Live in Seoul",
    "venue": "서울 Vel.R 벨르",
    "date": "2026-12-20",
-   "time": "",
+   "time": "19:00",
    "presale": "",
    "general": "",
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214128",
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -639,6 +821,19 @@
    "official": true
   },
   {
+   "artist": "MYTH & ROID",
+   "genre": "JPOP",
+   "title": "MYTH & ROID 〈I know your fire〉 서울",
+   "venue": "서울 KT&G 상상마당 홍대 라이브홀",
+   "date": "2026-12-25",
+   "time": "17:30",
+   "presale": "",
+   "general": "2026-11-25T19:00",
+   "url": "https://www.ticketlink.co.kr/product/67252",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
    "artist": "카즈미 타테이시 트리오",
    "genre": "JPOP",
    "title": "지브리, 재즈를 만나다 (부산)",
@@ -652,16 +847,159 @@
    "official": true
   },
   {
+   "artist": "이고도",
+   "genre": "KPOP",
+   "title": "이고도 정규 1집 발매 기념 〈외곽의 사람〉",
+   "venue": "서울 KT&G 상상마당 홍대 라이브홀",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-11-30T18:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214412",
+   "checked": "2026-11-30",
+   "official": true
+  },
+  {
+   "artist": "웬즈데이",
+   "genre": "KPOP",
+   "title": "웬즈데이 정규 1집 ‘최초의 사랑’ 프리뷰 쇼케이스 : Blooming Archive 2026",
+   "venue": "춘천 KT&G 상상마당 춘천 아트센터 B동 로비",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "general": "2026-12-01T18:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214442",
+   "presale": "",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "우예린",
+   "genre": "KPOP",
+   "title": "숲세권 라이브 : 우예린 단독 공연 〈snowdrop〉",
+   "venue": "서울 숲세권 라이브 카인드스퀘어점",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "general": "2026-12-03T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214449",
+   "presale": "",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
    "artist": "마츠오 코지",
    "genre": "JPOP",
    "title": "마츠오 코지 단독 콘서트 · ONE WAY STREET In KOREA",
    "venue": "서울 스페이스 브릭",
    "date": "2026-12-27",
-   "time": "",
+   "time": "16:00",
    "presale": "",
    "general": "",
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214171",
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "기쿠하시",
+   "genre": "KPOP",
+   "title": "기쿠하시 연말 단독 콘서트 〈너의 블루〉",
+   "venue": "서울 Vel.R(벨르)",
+   "date": "2026-12-27",
+   "time": "18:00",
+   "general": "2026-12-03T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214434",
+   "presale": "",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "귀를 기울이면 필름 콘서트",
+   "genre": "JPOP",
+   "title": "〈귀를 기울이면〉 필름 콘서트",
+   "venue": "서울 롯데콘서트홀",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26016032",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "귀를 기울이면 필름 콘서트",
+   "genre": "JPOP",
+   "title": "〈귀를 기울이면〉 필름 콘서트",
+   "venue": "서울 롯데콘서트홀",
+   "date": "2026-12-31",
+   "time": "14:00",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26016032",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "귀를 기울이면 필름 콘서트",
+   "genre": "JPOP",
+   "title": "〈귀를 기울이면〉 필름 콘서트",
+   "venue": "서울 롯데콘서트홀",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26016032",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "카운트다운 판타지",
+   "genre": "KPOP",
+   "title": "COUNTDOWN FANTASY 2026–2027",
+   "venue": "고양 킨텍스 제2전시장 7홀·8홀",
+   "date": "2026-12-31",
+   "time": "",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26014568",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "너드커넥션",
+   "genre": "KPOP",
+   "title": "THE NERDCONNECTION 2026",
+   "venue": "서울 YES24 라이브홀",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "presale": "",
+   "general": "2026-11-25T20:00",
+   "url": "https://m.ticket.yes24.com/Notice/18695?order=1&type=1",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "Hey : Day",
+   "genre": "KPOP",
+   "title": "Hey : Day 2027 COUNTDOWN PARTY",
+   "venue": "서울 문화비축기지 T2 실내공연장",
+   "date": "2026-12-31",
+   "time": "20:30",
+   "presale": "",
+   "general": "2026-11-30T12:00",
+   "url": "https://nol.yanolja.com/ticket/products/26017196",
+   "checked": "2026-11-30",
+   "official": true
+  },
+  {
+   "artist": "너드커넥션",
+   "genre": "KPOP",
+   "title": "THE NERDCONNECTION 2026",
+   "venue": "서울 YES24 라이브홀",
+   "date": "2027-01-01",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-11-25T20:00",
+   "url": "https://m.ticket.yes24.com/Notice/18695?order=1&type=1",
+   "checked": "2026-11-29",
    "official": true
   },
   {
@@ -704,6 +1042,32 @@
    "official": true
   },
   {
+   "artist": "Frost Children",
+   "genre": "POP",
+   "title": "Frost Children 첫 내한공연",
+   "venue": "서울 무신사 개러지",
+   "date": "2027-01-07",
+   "time": "20:00",
+   "presale": "",
+   "general": "2026-12-02T12:00",
+   "url": "https://ticket.yes24.com/Perf/61347",
+   "checked": "2026-11-28",
+   "official": true
+  },
+  {
+   "artist": "나타샤",
+   "genre": "KPOP",
+   "title": "나타샤 단독 콘서트 ‘신년회’ : 롤링 32주년 기념공연",
+   "venue": "서울 롤링홀",
+   "date": "2027-01-08",
+   "time": "20:00",
+   "general": "2026-12-08T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214452",
+   "presale": "",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
    "artist": "후지이 카제",
    "genre": "JPOP",
    "title": "후지이 카제 Prema 월드 투어 · 서울",
@@ -722,11 +1086,37 @@
    "title": "Aosaka: kurayamisaka & parannoul",
    "venue": "서울 KT&G 상상마당 홍대 라이브홀",
    "date": "2027-01-09",
-   "time": "",
+   "time": "18:30",
    "presale": "",
    "general": "",
    "url": "https://ticket.yes24.com/Perf/60147",
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "어노잉박스",
+   "genre": "KPOP",
+   "title": "2027 어노잉박스 첫 단독공연 〈어노잉박쇼 vol.1 : First Impact〉",
+   "venue": "서울 서강대학교 메리홀 대극장",
+   "date": "2027-01-09",
+   "time": "19:30",
+   "presale": "",
+   "general": "2026-12-02T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214435",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "오야마다 소헤이",
+   "genre": "JPOP",
+   "title": "오야마다 소헤이 서울 어쿠스틱 공연",
+   "venue": "서울 KT&G 상상마당 홍대 라이브홀",
+   "date": "2027-01-10",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-12-03T12:00",
+   "url": "https://www.ticketlink.co.kr/product/67336",
+   "checked": "2026-11-28",
    "official": true
   },
   {
@@ -737,9 +1127,9 @@
    "date": "2027-01-11",
    "time": "20:00",
    "presale": "",
-   "general": "",
+   "general": "2026-10-19T18:00",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13073",
-   "checked": "2026-11-22",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -761,11 +1151,50 @@
    "title": "나이틀리(NIGHTLY) 내한공연",
    "venue": "서울 홍대 롤링홀",
    "date": "2027-01-14",
-   "time": "",
+   "time": "20:00",
    "presale": "",
    "general": "",
    "url": "https://nol.yanolja.com/ticket/products/26014989",
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "혁오",
+   "genre": "KPOP",
+   "title": "혁오 [33] TOUR · 서울 추가 회차",
+   "venue": "서울 올림픽공원 올림픽홀",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "presale": "",
+   "general": "2026-12-01T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214266",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "혁오",
+   "genre": "KPOP",
+   "title": "혁오 [33] TOUR · 서울",
+   "venue": "서울 올림픽공원 올림픽홀",
+   "date": "2027-01-16",
+   "time": "18:00",
+   "presale": "",
+   "general": "",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214266",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "혁오",
+   "genre": "KPOP",
+   "title": "혁오 [33] TOUR · 서울",
+   "venue": "서울 올림픽공원 올림픽홀",
+   "date": "2027-01-17",
+   "time": "17:00",
+   "presale": "",
+   "general": "",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214266",
+   "checked": "2026-11-29",
    "official": true
   },
   {
@@ -790,8 +1219,8 @@
    "time": "19:00",
    "presale": "",
    "general": "2026-11-26T18:00",
-   "url": "https://nol.yanolja.com/ticket/products/26016869",
-   "checked": "2026-11-22",
+   "url": "https://nol.yanolja.com/ticket/products/26017055",
+   "checked": "2026-11-30",
    "official": true
   },
   {
@@ -800,11 +1229,11 @@
    "title": "RUNIDRE 내한공연",
    "venue": "큐브컨벤션센터(CCC)",
    "date": "2027-01-16",
-   "time": "",
+   "time": "15:00",
    "presale": "",
    "general": "",
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214040",
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -855,8 +1284,8 @@
    "time": "19:00",
    "presale": "",
    "general": "2026-11-11T20:00",
-   "url": "https://m.ticket.yes24.com/Notice/18766?order=1&type=1",
-   "checked": "2026-11-12",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214199",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -865,11 +1294,11 @@
    "title": "토시키 소에지마 밴드 최초 내한공연 2027",
    "venue": "서울 마포아트센터 아트홀맥",
    "date": "2027-01-23",
-   "time": "",
+   "time": "18:00",
    "presale": "",
    "general": "",
    "url": "https://nol.yanolja.com/ticket/products/26016824",
-   "checked": "2026-11-24",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -891,11 +1320,11 @@
    "title": "NANAOAKARI, ALL EYES in Seoul",
    "venue": "서울 YES24 라이브홀",
    "date": "2027-01-30",
-   "time": "",
+   "time": "18:00",
    "presale": "",
    "general": "",
    "url": "https://ticket.yes24.com/Perf/60411",
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -912,6 +1341,58 @@
    "official": true
   },
   {
+   "artist": "술탄 오브 더 디스코",
+   "genre": "KPOP",
+   "title": "술탄 오브 더 디스코 〈풍류고생〉 블루스퀘어 추가 공연",
+   "venue": "서울 블루스퀘어 우리WON뱅킹홀",
+   "date": "2027-01-30",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-11-25T12:00",
+   "url": "https://nol.yanolja.com/ticket/products/26016837",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "FIRST MUSIC STATION",
+   "genre": "KPOP",
+   "title": "2027 FIRST MUSIC STATION - 고양",
+   "venue": "고양 킨텍스",
+   "date": "2027-01-30",
+   "time": "",
+   "presale": "",
+   "general": "2026-12-02T12:00",
+   "url": "https://nol.yanolja.com/ticket/products/26016908",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "FIRST MUSIC STATION",
+   "genre": "KPOP",
+   "title": "2027 FIRST MUSIC STATION - 고양",
+   "venue": "고양 킨텍스",
+   "date": "2027-01-31",
+   "time": "",
+   "presale": "",
+   "general": "2026-12-02T12:00",
+   "url": "https://nol.yanolja.com/ticket/products/26016908",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "술탄 오브 더 디스코",
+   "genre": "KPOP",
+   "title": "술탄 오브 더 디스코 〈풍류고생〉 블루스퀘어 추가 공연",
+   "venue": "서울 블루스퀘어 우리WON뱅킹홀",
+   "date": "2027-01-31",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-11-25T12:00",
+   "url": "https://nol.yanolja.com/ticket/products/26016837",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
    "artist": "짙은",
    "genre": "KPOP",
    "title": "2027 짙은 겨울 콘서트 〈겨울이 짙어질 때〉 · 서울",
@@ -925,6 +1406,19 @@
    "official": true
   },
   {
+   "artist": "아이돌리쉬 세븐",
+   "genre": "JPOP",
+   "title": "IDOLiSH7 VISIBLIVE TOUR “4WARD JOURNEY” in SEOUL",
+   "venue": "서울 고려대학교 화정체육관",
+   "date": "2027-02-13",
+   "time": "14:00",
+   "presale": "",
+   "general": "2026-12-09T18:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13415",
+   "checked": "2026-11-30",
+   "official": true
+  },
+  {
    "artist": "짙은",
    "genre": "KPOP",
    "title": "2027 짙은 겨울 콘서트 〈겨울이 짙어질 때〉 · 부산",
@@ -935,6 +1429,58 @@
    "general": "2026-11-27T18:00",
    "url": "https://nol.yanolja.com/ticket/products/26017057",
    "checked": "2026-11-27",
+   "official": true
+  },
+  {
+   "artist": "나의 히어로 아카데미아",
+   "genre": "JPOP",
+   "title": "나의 히어로 아카데미아 in 콘서트",
+   "venue": "서울 경희대학교 평화의전당",
+   "date": "2027-02-13",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-12-01T19:00",
+   "url": "https://nol.yanolja.com/ticket/products/26017065",
+   "checked": "2026-11-28",
+   "official": true
+  },
+  {
+   "artist": "명일방주 FILM ON ORCHESTRA",
+   "genre": "POP",
+   "title": "명일방주 FILM ON ORCHESTRA",
+   "venue": "서울 광운대학교 동해문화예술관 대극장",
+   "date": "2027-02-13",
+   "time": "14:00",
+   "presale": "",
+   "general": "2026-12-01T12:00",
+   "url": "https://www.ticketlink.co.kr/product/67310",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "명일방주 FILM ON ORCHESTRA",
+   "genre": "POP",
+   "title": "명일방주 FILM ON ORCHESTRA",
+   "venue": "서울 광운대학교 동해문화예술관 대극장",
+   "date": "2027-02-13",
+   "time": "19:00",
+   "presale": "",
+   "general": "2026-12-01T12:00",
+   "url": "https://www.ticketlink.co.kr/product/67310",
+   "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "아이돌리쉬 세븐",
+   "genre": "JPOP",
+   "title": "IDOLiSH7 VISIBLIVE TOUR “4WARD JOURNEY” in SEOUL",
+   "venue": "서울 고려대학교 화정체육관",
+   "date": "2027-02-13",
+   "time": "19:00",
+   "presale": "",
+   "general": "2026-12-09T18:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13415",
+   "checked": "2026-11-30",
    "official": true
   },
   {
@@ -956,11 +1502,11 @@
    "title": "티파니 데이 첫 내한공연 · HALO WORLD TOUR in Seoul",
    "venue": "서울 무신사 개러지",
    "date": "2027-02-03",
-   "time": "",
+   "time": "20:00",
    "presale": "",
    "general": "",
    "url": "https://nol.yanolja.com/ticket/products/26016602",
-   "checked": "2026-11-22",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -1034,11 +1580,11 @@
    "title": "I AM KORESAWA vol.1",
    "venue": "서울 YES24 원더로크홀",
    "date": "2027-02-27",
-   "time": "",
+   "time": "18:00",
    "presale": "",
    "general": "",
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214074",
-   "checked": "2026-11-23",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -1047,11 +1593,11 @@
    "title": "YOKO TAKAHASHI EVANGELION Live Tour -Nocturne-",
    "venue": "서울 이화여자대학교 대강당",
    "date": "2027-02-27",
-   "time": "",
+   "time": "18:00",
    "presale": "",
    "general": "2026-11-26T20:00",
-   "url": "https://www.newsis.com/view/NISX20261126_0003885158",
-   "official": false,
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214384",
+   "official": true,
    "checked": "2026-12-01"
   },
   {
@@ -1068,16 +1614,29 @@
    "official": true
   },
   {
+   "artist": "데미안 라이스",
+   "genre": "POP",
+   "title": "데미안 라이스 내한공연 · Damien Rice 'O' 25th Anniversary Tour",
+   "venue": "서울 GS아트센터",
+   "date": "2027-02-28",
+   "time": "19:00",
+   "presale": "2026-10-21T10:00",
+   "general": "2026-10-23T12:00",
+   "url": "https://nol.yanolja.com/ticket/products/26015096",
+   "checked": "2026-12-01",
+   "official": true
+  },
+  {
    "artist": "헤일리 윌리엄스",
    "genre": "POP",
    "title": "헤일리 윌리엄스 첫 단독 내한공연 · The Hayley Williams Show",
    "venue": "서울 YES24 라이브홀",
    "date": "2027-03-01",
    "time": "18:00",
-   "presale": "",
-   "general": "",
+   "presale": "2026-11-18T12:00",
+   "general": "2026-11-20T12:00",
    "url": "https://x.com/privatecurve/status/2122510037382005108",
-   "checked": "2026-11-22",
+   "checked": "2026-12-01",
    "official": true
   },
   {
@@ -1115,9 +1674,9 @@
    "time": "18:00",
    "presale": "",
    "general": "2026-12-11T18:00",
-   "url": "https://kstyle.com/article.ksn?articleNo=2286755",
-   "checked": "2026-11-30",
-   "official": false
+   "url": "https://theoralcigarettes.com/news/detail/3317",
+   "checked": "2026-12-01",
+   "official": true
   },
   {
    "artist": "요아소비",
@@ -1289,9 +1848,9 @@
   {
    "date": "2026-11-25",
    "title": "진격의 거인: 자유의 날개",
-   "note": "TV 1기 극장판 · 새 4DX 버전",
+   "note": "TV 1기 극장판 · 4DX",
    "theater": "CGV 단독",
-   "kind": "개봉"
+   "kind": "재개봉"
   },
   {
    "date": "2026-11-25",
@@ -1336,6 +1895,34 @@
    "kind": "개봉"
   },
   {
+   "date": "2026-12-04",
+   "title": "다!다!다!",
+   "note": "자막판 · 매주 금요일 공개",
+   "theater": "라프텔",
+   "kind": "OTT 공개"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "위시캣 · 위시캣 매직카드",
+   "note": "SAMG",
+   "theater": "디즈니+",
+   "kind": "OTT 공개"
+  },
+  {
+   "date": "2026-12-04",
+   "title": "청춘 돼지는 디어 프렌드의 꿈을 꾸지 않는다",
+   "note": "AGF×메가박스 킨텍스 특별상영 12/4~6 · 국내 정식 개봉은 2027년 1월 메가박스 단독 예정",
+   "theater": "메가박스",
+   "kind": "특별상영"
+  },
+  {
+   "date": "2026-12-08",
+   "title": "미니특공대 킹 가디언",
+   "note": "SAMG · 디즈니+ 첫 공개",
+   "theater": "디즈니+",
+   "kind": "OTT 공개"
+  },
+  {
    "date": "2026-12-09",
    "title": "크리스마스에 기적을 만날 확률",
    "note": "곤 사토시 감독 · 4K 리마스터링",
@@ -1345,7 +1932,7 @@
   {
    "date": "2026-12-03",
    "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
-   "note": "",
+   "note": "무대인사: 메가박스 코스튬 11/28~12/6 · 롯데시네마 더빙 11/29~12/6",
    "theater": "",
    "kind": "개봉"
   },
@@ -1353,7 +1940,7 @@
    "date": "2026-12-05",
    "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
    "note": "",
-   "theater": "CGV 단독",
+   "theater": "CGV·모노플렉스",
    "kind": "개봉"
   },
   {
@@ -1362,6 +1949,13 @@
    "note": "국내 개봉 3주년 · 1주간 특별 상영",
    "theater": "CGV",
    "kind": "재개봉"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "메탈카드봇 · 메탈카드봇S · 메탈카드봇W",
+   "note": "SAMG",
+   "theater": "디즈니+",
+   "kind": "OTT 공개"
   },
   {
    "date": "2026-12-24",
@@ -1464,6 +2058,20 @@
    "kind": "개봉"
   },
   {
+   "date": "2026-12-02",
+   "title": "고래의 바다",
+   "note": "",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
+   "date": "2026-12-02",
+   "title": "듄",
+   "note": "메가박스 돌비시네마 12/2~8",
+   "theater": "메가박스",
+   "kind": "재개봉"
+  },
+  {
    "date": "2026-12-09",
    "title": "클리프 부스의 더 뻔뻔한 모험",
    "note": "브래드 피트 · 국내 아이맥스 단독 · 12월 23일 넷플릭스 공개",
@@ -1536,7 +2144,7 @@
   {
    "date": "2026-12-02",
    "title": "내일의 민재",
-   "note": "감독 박용재 · 이레",
+   "note": "감독 박용재 · 이레 · 12/2 메가박스 코엑스 메가토크",
    "theater": "",
    "kind": "개봉"
   },
@@ -1548,9 +2156,23 @@
    "kind": "개봉"
   },
   {
+   "date": "2027-01-13",
+   "title": "정가네",
+   "note": "감독 김지현 · 류승룡·박해준·옹성우 · 12월에서 개봉 변경",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
+   "date": "2027-01",
+   "title": "고딩형사",
+   "note": "윤경호·김혜윤",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
    "date": "2026-12-02",
    "title": "완벽한 초대",
-   "note": "배급 그린나래미디어·모비데이즈",
+   "note": "배급 그린나래미디어·모비데이즈 · 12/5 메가박스 코엑스 메가토크",
    "theater": "",
    "kind": "개봉"
   },
@@ -1563,7 +2185,7 @@
   },
   {
    "date": "2026-12-02",
-   "title": "페러렐 테일즈: 데칼로그",
+   "title": "패러렐 테일즈: 데칼로그",
    "note": "배급 엠디에스스피어",
    "theater": "",
    "kind": "개봉"
@@ -1597,9 +2219,9 @@
    "kind": "개봉"
   },
   {
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "title": "어벤져스: 둠스데이 내한",
-   "note": "크리스 에반스·크리스 헴스워스·케빈 파이기 기자간담회·레드카펫",
+   "note": "서울 장충체육관 팬 행사 · 사전행사 19:00 · 그린카펫 19:30 · 사전 당첨자 대상(현장 접수 없음)",
    "theater": "",
    "kind": "배우 내한"
   },
@@ -1629,6 +2251,13 @@
    "title": "듄: 파트 2",
    "note": "롯데시네마 광음시네마 릴레이 상영 12/9~15",
    "theater": "롯데시네마",
+   "kind": "재개봉"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "듄: 파트 2",
+   "note": "메가박스 돌비시네마 12/9~15",
+   "theater": "메가박스",
    "kind": "재개봉"
   },
   {
@@ -1677,20 +2306,6 @@
    "date": "2026-12",
    "title": "지우러 가는 길",
    "note": "감독 유재인 · 심수빈·이지원 · 12월 말 개봉 · 배급 트리플픽쳐스",
-   "theater": "",
-   "kind": "개봉"
-  },
-  {
-   "date": "2027-01-13",
-   "title": "정가네",
-   "note": "감독 김지현 · 류승룡·박해준·옹성우 · 12월에서 개봉 변경",
-   "theater": "",
-   "kind": "개봉"
-  },
-  {
-   "date": "2027-01",
-   "title": "고딩형사",
-   "note": "윤경호·김혜윤",
    "theater": "",
    "kind": "개봉"
   },
