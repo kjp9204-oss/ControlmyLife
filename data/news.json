@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "concerts": [
   {
    "artist": "악뮤",
@@ -1042,6 +1042,19 @@
    "official": true
   },
   {
+   "artist": "다카하시 요코",
+   "genre": "JPOP",
+   "title": "YOKO TAKAHASHI EVANGELION Live Tour -Nocturne-",
+   "venue": "서울 이화여자대학교 대강당",
+   "date": "2027-02-27",
+   "time": "",
+   "presale": "",
+   "general": "2026-11-26T20:00",
+   "url": "https://www.newsis.com/view/NISX20261126_0003885158",
+   "official": false,
+   "checked": "2026-12-01"
+  },
+  {
    "artist": "데미안 라이스",
    "genre": "POP",
    "title": "데미안 라이스 내한공연 · Damien Rice 'O' 25th Anniversary Tour",
@@ -1536,13 +1549,6 @@
   },
   {
    "date": "2026-12-02",
-   "title": "정가네",
-   "note": "감독 김지현 · 류승룡·박해준·옹성우",
-   "theater": "",
-   "kind": "개봉"
-  },
-  {
-   "date": "2026-12-02",
    "title": "완벽한 초대",
    "note": "배급 그린나래미디어·모비데이즈",
    "theater": "",
@@ -1626,6 +1632,13 @@
    "kind": "재개봉"
   },
   {
+   "date": "2026-12-09",
+   "title": "노인을 위한 나라는 없다",
+   "note": "코엔 형제",
+   "theater": "롯데시네마",
+   "kind": "재개봉"
+  },
+  {
    "date": "2026-12-16",
    "title": "듄: 파트 3",
    "note": "감독 드니 빌뇌브 · 북미는 12월 18일",
@@ -1664,6 +1677,20 @@
    "date": "2026-12",
    "title": "지우러 가는 길",
    "note": "감독 유재인 · 심수빈·이지원 · 12월 말 개봉 · 배급 트리플픽쳐스",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
+   "date": "2027-01-13",
+   "title": "정가네",
+   "note": "감독 김지현 · 류승룡·박해준·옹성우 · 12월에서 개봉 변경",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
+   "date": "2027-01",
+   "title": "고딩형사",
+   "note": "윤경호·김혜윤",
    "theater": "",
    "kind": "개봉"
   },
