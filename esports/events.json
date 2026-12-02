@@ -487,7 +487,7 @@
       "end": "2026-12-13",
       "region": "global",
       "location": "튀르키예 이스탄불",
-      "note": "농심 레드포스는 11/26~27 가운틀렛을 합산 82점으로 7위에 마쳤습니다. 상위 6팀은 결승에 직행했고, 농심은 KRX와 함께 11/29~30 그룹 그린에 출전했습니다. DK는 12/2~3 그룹 레드에 출전합니다. 각 그룹 상위 3팀은 결승에 진출합니다. 라스트 찬스는 12/5~6, 결승은 12/11~13입니다. 한국어 치지직 편성은 각 경기일 20:00 KST입니다. 그룹 그린 한국어 유튜브 예약 시각은 11/29·30 21:00 KST이고, 11/29 방송은 20:10에 시작했습니다. 11/30 그린조 2일 차 공식 한국어 방송은 유튜브·치지직·SOOP 모두 20:30 KST에 시작했습니다. 11/29 그룹 그린 1일 차 6경기 결과 팀 플래시가 70점으로 선두, 농심 레드포스가 42점으로 5위, 키움 DRX가 31점으로 11위입니다. 영어 유튜브 중계 예약은 11/29 20:15, 11/30 20:35 KST였으며, 11/30 방송은 20:32:59 KST에 시작했습니다. 11/30 그린조 최종 12경기에서 농심 레드포스는 89점 4위로 12/5~6 라스트찬스에 진출했고, 키움 DRX(KRX)는 53점 14위로 탈락했습니다. 그룹 레드 한국어 유튜브 중계는 12/2 20:10:13 KST에 시작했고, 12/3 회차는 21:00 KST 예약입니다. 그룹 레드 12/2 영어 공식 유튜브 메인은 20:15:23 KST, MAP은 20:12:36 KST에 시작했습니다. 12/3 영어 중계는 20:35 KST 예약입니다. 12/2 그룹 레드 1일 차 6경기 누적 순위에서 디플러스 기아는 55점 3위, Gaming Stars는 72점 1위, Alpha7 Esports는 63점 2위입니다. 그룹 최종 순위는 12/3 2일 차 뒤 확정됩니다.",
+      "note": "농심 레드포스는 11/26~27 가운틀렛을 합산 82점으로 7위에 마쳤습니다. 상위 6팀은 결승에 직행했고, 농심은 KRX와 함께 11/29~30 그룹 그린에 출전했습니다. DK는 12/2~3 그룹 레드에 출전합니다. 각 그룹 상위 3팀은 결승에 진출합니다. 라스트 찬스는 12/5~6, 결승은 12/11~13입니다. 한국어 치지직 편성은 각 경기일 20:00 KST입니다. 그룹 그린 한국어 유튜브 예약 시각은 11/29·30 21:00 KST이고, 11/29 방송은 20:10에 시작했습니다. 11/30 그린조 2일 차 공식 한국어 방송은 유튜브·치지직·SOOP 모두 20:30 KST에 시작했습니다. 11/29 그룹 그린 1일 차 6경기 결과 팀 플래시가 70점으로 선두, 농심 레드포스가 42점으로 5위, 키움 DRX가 31점으로 11위입니다. 영어 유튜브 중계 예약은 11/29 20:15, 11/30 20:35 KST였으며, 11/30 방송은 20:32:59 KST에 시작했습니다. 11/30 그린조 최종 12경기에서 농심 레드포스는 89점 4위로 12/5~6 라스트찬스에 진출했고, 키움 DRX(KRX)는 53점 14위로 탈락했습니다. 그룹 레드 한국어 유튜브 중계는 12/2 20:10:13 KST에 시작했고, 12/3 회차는 21:00 KST 예약입니다. 그룹 레드 12/2 영어 공식 유튜브 메인은 20:15:23 KST, MAP은 20:12:36 KST에 시작했습니다. 12/3 공식 YouTube 맵 피드는 20:35 KST 예약입니다. 12/2 그룹 레드 1일 차 6경기 누적 순위에서 디플러스 기아는 55점 3위, Gaming Stars는 72점 1위, Alpha7 Esports는 63점 2위입니다. 그룹 최종 순위는 12/3 2일 차 뒤 확정됩니다.",
       "source": {
         "label": "PUBG UNITED 공식 일정",
         "url": "https://www.pubg.com/en/events/pubgunited2026"
@@ -591,7 +591,7 @@
           "url": "https://www.youtube.com/watch?v=EyUQ-qRcfeo"
         },
         {
-          "label": "12/3 그룹 레드 2일 차 · 영어 YouTube (20:35 KST 예약)",
+          "label": "12/3 그룹 레드 2일 차 · 공식 YouTube 맵 피드 (20:35 KST 예약)",
           "url": "https://www.youtube.com/watch?v=w1tTwxwIGP0"
         },
         {
@@ -1537,12 +1537,12 @@
       "start": "2026-12-05",
       "region": "global",
       "location": "스페인 바달로나 · 올림픽 아레나",
-      "note": "T1·G2·Karmine Corp·Movistar KOI가 참가하는 LoL 쇼매치입니다. 11/27 판매처 확인 기준 카테고리 1 블랙프라이데이 좌석은 29유로에 판매 중이며, 플로어 비지정석은 매진으로 표시됩니다.",
+      "note": "T1·G2·Karmine Corp·Movistar KOI가 참가하는 LoL 쇼매치입니다. 11/27 판매처 확인 기준 카테고리 1 블랙프라이데이 좌석은 29유로에 판매 중이며, 플로어 비지정석은 매진으로 표시됩니다. SOOP LCK_KR의 공식 한국어 중계는 12/5 23:00 KST에 시작합니다.",
       "source": {
         "label": "Red Bull 공식 행사",
         "url": "https://www.redbull.com/gb-en/events/red-bull-league-of-its-own"
       },
-      "timing": "현장 행사 안내 22:00 KST",
+      "timing": "현장 행사 안내 22:00 · SOOP 한국어 중계 23:00 KST",
       "links": [
         {
           "label": "12/5 현장 관람 예매 상품",
@@ -1552,6 +1552,14 @@
         {
           "label": "경기장 현장 일정",
           "url": "https://www.olimpicarena.com/en/agenda/red-bull-league-of-its-own/"
+        },
+        {
+          "label": "한국어 중계 공식 편성 공지",
+          "url": "https://www.sooplive.com/station/aflol/post/214173305"
+        },
+        {
+          "label": "한국어 중계 채널 · SOOP LCK_KR",
+          "url": "https://www.sooplive.com/station/aflol"
         }
       ]
     },
@@ -1734,7 +1742,7 @@
       "end": "2026-12-13",
       "region": "global",
       "location": "튀르키예 이스탄불 · Turkcell Basketbol Gelişim Merkezi",
-      "note": "결승 현장 관람 상품입니다. 경기별 시작 시각은 공식 일정에서 확인하세요. 12/12 이스탄불 현지 20:00–22:00(12/13 02:00–04:00 KST)에 Victory Zone에서 앨런 워커 WOW PARTY가 열립니다. WOW PARTY 입장 조건은 예매 상품에서 확인하세요. 공식 현장 공연은 12/12 Lvbel C5, 12/13 OneRepublic 오프닝·Motive 하프타임입니다. 공연별 시작 시각은 확인 전입니다. 12/11 PUBG UNITED 개막식에서는 THE SQUAD feat. IVE가 ‘Renegade’ 무대를 처음 공개합니다. 개막식 시작 시각은 확인 전입니다.",
+      "note": "결승 현장 관람 상품입니다. 경기별 시작 시각은 공식 일정에서 확인하세요. 12/12 이스탄불 현지 20:00–22:00(12/13 02:00–04:00 KST)에 Victory Zone에서 앨런 워커 WOW PARTY가 열립니다. WOW PARTY 입장 조건은 예매 상품에서 확인하세요. 공식 현장 공연은 12/12 Lvbel C5, 12/13 OneRepublic 오프닝·Motive 하프타임입니다. 공연별 시작 시각은 확인 전입니다. 12/11 PUBG UNITED 개막식에서는 THE SQUAD feat. IVE가 ‘Renegade’ 무대를 처음 공개합니다. 개별 공연과 PMGC 경기 시작 시각은 공식 세부 편성을 확인하세요. 12/11 PMGC 1일 차 관람권은 Bubilet에서 매진이며, 주최사 예매 안내와 Biletix·Biletino도 같은 회차를 매진으로 표시합니다.",
       "source": {
         "label": "PUBG UNITED 공식 일정",
         "url": "https://www.pubg.com/en/events/pubgunited2026"
@@ -1752,7 +1760,7 @@
         {
           "label": "12/11 모바일 결승 1일 차 예매 상품",
           "url": "https://www.bubilet.com.tr/istanbul/etkinlik/2026-pubg-mobile-global-championship/seans/304012",
-          "saleState": "open"
+          "saleState": "sold-out"
         },
         {
           "label": "12/13 모바일 결승 3일 차 예매 상품",
@@ -1770,8 +1778,17 @@
         {
           "label": "12/11 개막식 IVE 주최사 발표",
           "url": "https://x.com/EsportsPUBGM/status/2126678253825872059"
+        },
+        {
+          "label": "PUBG UNITED 합동 결승 일정·개막 공연 공식 공지",
+          "url": "https://pubgesports.com/ko/news/11434"
+        },
+        {
+          "label": "PMGC 주최사 회차별 판매 안내",
+          "url": "https://pubgmesporturkiye.com/"
         }
-      ]
+      ],
+      "timing": "PUBG UNITED 합동 결승 공식 일정 · 12/11·12 20:00 · 12/13 18:00 KST"
     },
     {
       "id": "blackdesert-calpheon26",
@@ -2062,7 +2079,7 @@
       "end": "2026-12-20",
       "region": "kr",
       "location": "서울 SETEC 제1·2전시장",
-      "note": "전시장 1일권은 12/17까지 얼리버드 기간입니다. STOVE 온라인 전시는 12/1~31 예정입니다.",
+      "note": "전시장 1일권은 12/17까지 얼리버드 기간입니다. STOVE 온라인 전시관은 12/1~31 운영하며, 전시 인디게임을 무료로 체험할 수 있습니다.",
       "source": {
         "label": "주최사 행사·티켓 안내",
         "url": "https://beaverrocks.com/visitor/ticket"
@@ -2072,6 +2089,10 @@
         {
           "label": "NOL 1일권 예매 상품",
           "url": "https://nol.yanolja.com/ticket/products/26014698"
+        },
+        {
+          "label": "STOVE 공식 온라인 전시관",
+          "url": "https://store.onstove.com/ko/store/beaverrocks2026"
         }
       ]
     },
@@ -2770,6 +2791,28 @@
         }
       ],
       "planned": true
+    },
+    {
+      "id": "shanghai-esports-masters-valorant26",
+      "categories": [
+        "valorant"
+      ],
+      "title": "2026 상하이 e스포츠 마스터스 · 발로란트",
+      "start": "2026-12-05",
+      "end": "2026-12-06",
+      "region": "global",
+      "location": "중국 상하이 · 징안 스포츠센터 체육관",
+      "note": "발로란트 종목은 4팀 싱글 엘리미네이션으로 열립니다. 주최사는 다마이에서 관람권을 안내했습니다. 개별 예매 상품과 판매 상태는 확인 대기입니다.",
+      "source": {
+        "label": "대회 주최사 발로란트 일정 공지",
+        "url": "https://sina.cn/news/detail/5371380787054459.html"
+      },
+      "links": [
+        {
+          "label": "주최사 전체 일정·장소 공지",
+          "url": "https://www.sina.cn/news/detail/5367359130568017.html"
+        }
+      ]
     }
   ]
 }
