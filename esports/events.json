@@ -1641,7 +1641,7 @@
       "end": "2026-12-13",
       "region": "global",
       "location": "미국 로스앤젤레스",
-      "note": "T1·LOUD·100 Thieves·G2·NRG·Sentinels·ZETA·Fnatic과 예선 통과 팀이 참가합니다. 그룹 12/10~11 WePlay Studios, 파이널 12/12~13 Shrine Auditorium. 파이널 현장에서 2027 VCT 킥오프 대진을 공개합니다.",
+      "note": "T1·LOUD·100 Thieves·G2·NRG·Sentinels·ZETA·Fnatic과 예선 통과 팀이 참가합니다. 그룹 12/10~11 WePlay Studios, 파이널 12/12~13 Shrine Auditorium. 라이엇은 LA 현지 12/13 Shrine Auditorium에서 2027 VCT 아메리카스·EMEA·퍼시픽 킥오프 개막 대진을 추첨한다고 발표했습니다. 레드불 트위치와 레드불 이스포츠 유튜브에서 생중계하며, 추첨 시각과 개별 중계 주소는 미공개입니다. 중국 권역 추첨은 별도 연말 시상식에서 진행합니다.",
       "source": {
         "label": "Red Bull 공식 행사",
         "url": "https://www.redbull.com/int-en/events/red-bull-home-ground"
@@ -1658,6 +1658,18 @@
         {
           "label": "12/13 LA 현지 회차 예매 상품",
           "url": "https://www.axs.com/events/1597468/red-bull-home-ground-world-finals-2026-tickets"
+        },
+        {
+          "label": "12/13 2027 VCT 킥오프 대진 추첨 · 라이엇 공식 공지",
+          "url": "https://valorantesports.com/en-US/news/vct-kickoff-draws-are-coming-to-red-bull-homegrounds"
+        },
+        {
+          "label": "추첨 공식 중계 채널 · Red Bull Twitch",
+          "url": "https://www.twitch.tv/redbull"
+        },
+        {
+          "label": "추첨 공식 중계 채널 · Red Bull Esports YouTube",
+          "url": "https://www.youtube.com/channel/UC8VddvuHJzIj__Ud0rY2_ww"
         }
       ],
       "timing": "파이널 관람 12/13 06:30 · 12/14 08:00 KST"
