@@ -143,6 +143,31 @@
       }
     },
     {
+      "id": "vlr-753450",
+      "date": "2026-09-26",
+      "event": "VALORANT Champions Shanghai 2026 · B조 첫 경기",
+      "team1": {
+        "id": "edg",
+        "name": "EDward Gaming",
+        "score": 0
+      },
+      "team2": {
+        "id": "loud",
+        "name": "LOUD",
+        "score": 2
+      },
+      "sources": [
+        {
+          "label": "공식 전체 경기 영상",
+          "url": "https://www.youtube.com/watch?v=ZphbktbT26k"
+        }
+      ],
+      "stewSource": {
+        "label": "Stew 출전 및 경기 결과",
+        "url": "https://www.vlr.gg/753450/?tab=overview"
+      }
+    },
+    {
       "id": "vlr-730552",
       "date": "2026-08-23",
       "event": "2026 VCT 퍼시픽 스테이지 2 플레이인 · 패자조 3라운드",
