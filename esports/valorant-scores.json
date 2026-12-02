@@ -1,6 +1,56 @@
 {
-  "checked": "2026-12-02",
+  "checked": "2026-12-03",
   "matches": [
+    {
+      "id": "vlr-795644",
+      "date": "2026-12-02",
+      "event": "2027 VCT 퍼시픽 킥오프 한국 예선 · 패자조 1라운드",
+      "team1": {
+        "id": "dk",
+        "name": "디플러스 기아",
+        "score": 0
+      },
+      "team2": {
+        "id": "30-attack",
+        "name": "30 Attack",
+        "score": 2
+      },
+      "sources": [
+        {
+          "label": "라이엇 한국 예선 공식 경기 결과",
+          "url": "https://valorantesports.com/ko-KR/matches?tab=results"
+        },
+        {
+          "label": "VLR 경기별 결과",
+          "url": "https://www.vlr.gg/795644/dplus-esports-vs-30-attack-vct-2027-pacific-kickoff-korea-qualifier-lr1/"
+        }
+      ]
+    },
+    {
+      "id": "vlr-795960",
+      "date": "2026-12-02",
+      "event": "2027 VCT 퍼시픽 킥오프 일본 예선 · 승자조 8강",
+      "team1": {
+        "id": "dfm",
+        "name": "DetonatioN FocusMe",
+        "score": 1
+      },
+      "team2": {
+        "id": "murash-gaming",
+        "name": "MURASH GAMING",
+        "score": 2
+      },
+      "sources": [
+        {
+          "label": "라이엇 일본 예선 공식 경기 결과",
+          "url": "https://valorantesports.com/ja-JP/matches?tab=results"
+        },
+        {
+          "label": "VLR 경기별 결과",
+          "url": "https://www.vlr.gg/795960/detonation-focusme-vs-murash-gaming-vct-2027-pacific-kickoff-japan-qualifier-ubqf/"
+        }
+      ]
+    },
     {
       "id": "vlr-795640",
       "date": "2026-12-02",
