@@ -1071,7 +1071,7 @@
       "end": "2026-12-13",
       "region": "global",
       "location": "중국 상하이(퀄리파잉·서바이벌) · 튀르키예 이스탄불(결승)",
-      "note": "PC 배틀그라운드 세계대회입니다. DN SOOPers는 그랜드 파이널 직행, T1은 서바이벌 첫날 직행, FN Pocheon은 퀄리파잉 스테이지부터 출전합니다. 12/1 퀄리파잉과 12/2~6 서바이벌은 중국 상하이, 12/11~13 그랜드 파이널은 튀르키예 이스탄불 Turkcell Basketbol Gelişim Merkezi A블록에서 열립니다. 12/1 퀄리파잉의 한국어 치지직 생중계와 SOOP 공식 개별 중계를 확인했습니다. 12/1 퀄리파잉 한국어 공식 유튜브 다시보기가 공개됐습니다. 12/2 서바이벌 1일 차는 공식 일정에 방송 19:30, 경기 20:00 KST로 편성돼 있습니다. 같은 회차의 영어 유튜브 메인·MAP 개별 방송은 각각 19:00 KST로 예약됐습니다. 12/2 하루 한국어 치지직 MAP 중계는 방구석 에란겔 채널로 변경됐습니다. SOOP·유튜브의 MAP 중계 채널은 기존과 같습니다. 12/1 퀄리파잉 최종 순위는 FULL SENSE 68점 1위, Circle Nine 58점 2위, FN Pocheon 51점 3위입니다. Team Vitality, Geekay Esports(33점 5위), Sharper Esports, Edward Gaming, JD Gaming까지 상위 8팀이 T1 등 직행팀과 함께 12/2 서바이벌 1일 차에 합류합니다. DIVINE은 22점 10위로 12/3 서바이벌 2일 차부터 출전합니다.",
+      "note": "PC 배틀그라운드 세계대회입니다. DN SOOPers는 그랜드 파이널 직행, T1은 서바이벌 첫날 직행, FN Pocheon은 퀄리파잉 스테이지부터 출전합니다. 12/1 퀄리파잉과 12/2~6 서바이벌은 중국 상하이, 12/11~13 그랜드 파이널은 튀르키예 이스탄불 Turkcell Basketbol Gelişim Merkezi A블록에서 열립니다. 12/1 퀄리파잉의 한국어 치지직 생중계와 SOOP 공식 개별 중계를 확인했습니다. 12/1 퀄리파잉 한국어 공식 유튜브 다시보기가 공개됐습니다. 12/2 서바이벌 1일 차는 공식 일정에 방송 19:30, 경기 20:00 KST로 편성돼 있습니다. 같은 회차의 영어 유튜브 메인·MAP 개별 방송은 각각 19:00 KST로 예약됐습니다. 한국어 공식 유튜브는 MAP 19:45, 메인 20:00 KST로 각각 예약됐습니다. 12/2 하루 한국어 치지직 MAP 중계는 방구석 에란겔 채널로 변경됐습니다. SOOP·유튜브의 MAP 중계 채널은 기존과 같습니다. 12/1 퀄리파잉 최종 순위는 FULL SENSE 68점 1위, Circle Nine 58점 2위, FN Pocheon 51점 3위입니다. Team Vitality, Geekay Esports(33점 5위), Sharper Esports, Edward Gaming, JD Gaming까지 상위 8팀이 T1 등 직행팀과 함께 12/2 서바이벌 1일 차에 합류합니다. DIVINE은 22점 10위로 12/3 서바이벌 2일 차부터 출전합니다.",
       "source": {
         "label": "PUBG Esports 공식 일정",
         "url": "https://pubgesports.com/en/news/11393"
@@ -1146,9 +1146,17 @@
         {
           "label": "치지직 MAP 중계 변경 공식 이미지",
           "url": "https://pbs.twimg.com/media/HYcnj6CboAA3VRs.jpg"
+        },
+        {
+          "label": "12/2 서바이벌 1일 차 한국어 MAP · YouTube (19:45 KST 예약)",
+          "url": "https://www.youtube.com/watch?v=qOYa7deH-xU"
+        },
+        {
+          "label": "12/2 서바이벌 1일 차 한국어 메인 · YouTube (20:00 KST 예약)",
+          "url": "https://www.youtube.com/watch?v=KqYaVzVYXWA"
         }
       ],
-      "timing": "경기 시작(KST) · 12/1 퀄리파잉 20:00 · 12/2~6 서바이벌 20:00 · 결승 12/11~12 20:00, 12/13 18:00"
+      "timing": "경기 시작(KST) · 12/1 퀄리파잉 20:00 · 12/2~6 서바이벌 20:00 · 결승 12/11~12 20:00, 12/13 18:00 · 12/2 한국어 YouTube MAP 19:45·메인 20:00 예약"
     },
     {
       "id": "lck-photo-exhibition26",
@@ -1184,7 +1192,7 @@
       "end": "2026-12-06",
       "region": "online",
       "location": "일본 예선 · 온라인",
-      "note": "DetonatioN FocusMe·QT DIG∞는 시드로 직행하고 오픈 예선 통과 6팀이 합류합니다. 상위 3팀이 오프라인 결선에 진출합니다. 전 경기 공식 중계 예정입니다. 오픈 예선 진출팀은 REJECT·FENNEL·MURASH GAMING·LFT·SCARZ·雨のち晴れ입니다. 11/30 대진 추첨 특집에서 12/2 16:00 雨のち晴れ–REJECT, 19:00 DetonatioN FocusMe–MURASH GAMING과 12/3 16:00 QT DIG∞–LFT, 19:00 FENNEL–SCARZ 대진을 발표했습니다. 12/4~5는 매일 16:00·19:00, 12/6은 13:00·16:00·19:00 편성입니다. 시각은 모두 한국 기준입니다. 11/30 특집은 18:50 편성으로 공식 유튜브 스트림이 18:41 KST에 열렸습니다.",
+      "note": "DetonatioN FocusMe·QT DIG∞는 시드로 직행하고 오픈 예선 통과 6팀이 합류합니다. 상위 3팀이 오프라인 결선에 진출합니다. 전 경기 공식 중계 예정입니다. 오픈 예선 진출팀은 REJECT·FENNEL·MURASH GAMING·LFT·SCARZ·雨のち晴れ입니다. 11/30 대진 추첨 특집에서 12/2 16:00 雨のち晴れ–REJECT, 19:00 DetonatioN FocusMe–MURASH GAMING과 12/3 16:00 QT DIG∞–LFT, 19:00 FENNEL–SCARZ 대진을 발표했습니다. 12/4~5는 매일 16:00·19:00, 12/6은 13:00·16:00·19:00 편성입니다. 시각은 모두 한국 기준입니다. 11/30 특집은 18:50 편성으로 공식 유튜브 스트림이 18:41 KST에 열렸습니다. 12/2 공식 일본어 방송은 15:35 KST로 안내됐으며 유튜브 스트림은 15:20 KST에 열렸습니다. 라이엇 공식 결과에서 16:00 첫 경기는 REJECT가 雨のち晴れ(AMHR)에 2–0으로 승리했습니다.",
       "source": {
         "label": "주최사 일정 및 시청 안내",
         "url": "https://vctjp-open.com/2027-kickoff-finals/"
@@ -1213,6 +1221,14 @@
         {
           "label": "라이엇 일본 예선 공식 경기표",
           "url": "https://valorantesports.com/ja-JP/matches"
+        },
+        {
+          "label": "12/2 1일 차 일본어 공식 생중계 · YouTube",
+          "url": "https://www.youtube.com/watch?v=0xw0Jb5pZP4"
+        },
+        {
+          "label": "12/2 일본 예선 공식 경기 결과",
+          "url": "https://valorantesports.com/ja-JP/matches?tab=results"
         }
       ],
       "timing": "12/2~5 16:00·19:00 · 12/6 13:00·16:00·19:00 KST"
