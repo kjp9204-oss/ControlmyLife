@@ -163,6 +163,16 @@ h2 { font-size: 18px; }
 .ticket-detail { display: block; margin-top: 2px; font-size: 12px; }
 .empty { padding: 24px 15px; color: var(--muted); border-bottom: 1px solid var(--line); }
 .roster { margin-top: 35px; scroll-margin-top: 1rem; }
+.valorant-scores { margin-block: 26px; scroll-margin-top: 12px; }
+.valorant-scores .pills { margin-bottom: 8px; }
+.valorant-scores .pills[hidden] { display: none; }
+.valorant-score-list { margin: 8px 0 0; padding: 0; list-style: none; }
+.valorant-score { padding: 10px 0; border-top: 1px solid var(--line); }
+.valorant-score p { margin: 0; }
+.valorant-score-match { font-size: 16px; overflow-wrap: anywhere; }
+.valorant-score-value { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.valorant-score-meta, .valorant-score-sources { font-size: 13px; }
+.valorant-score-sources { display: flex; flex-wrap: wrap; gap: 0 12px; }
 .roster .pills { margin-bottom: 12px; }
 .roster-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); gap: 10px; }
 .roster-card { min-width: 0; padding: 14px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); }
@@ -213,6 +223,7 @@ h2 { font-size: 18px; }
     <nav class="actions" aria-label="Control My Life 페이지">
       <a class="site-home" href="../">Control Mylife 홈</a>
       <a class="site-home" href="../concerts/">공연 전광판</a>
+      <a class="site-home" href="#valorant-scores">발로란트 스코어</a>
       <a class="site-home" href="#roster">선수 목록</a>
     </nav>
   </header>
@@ -222,6 +233,14 @@ h2 { font-size: 18px; }
       <p class="muted">한국시간 기준 오늘부터 14일 이내</p>
     </div>
     <div class="next-grid" id="next"></div>
+  </section>
+  <section id="valorant-scores" class="valorant-scores" aria-labelledby="valorant-scores-heading">
+    <div class="section-title">
+      <h2 id="valorant-scores-heading">발로란트 스코어</h2>
+    </div>
+    <div id="valorant-score-filters" class="pills" role="group" aria-label="경기 결과 팀 선택" hidden></div>
+    <p class="muted" id="valorant-score-status" role="status">경기 결과 확인 중</p>
+    <ul id="valorant-score-list" class="valorant-score-list"></ul>
   </section>
   <section aria-labelledby="schedule-heading" class="filters">
     <div class="quarter-heading">
@@ -530,6 +549,84 @@ function quarterButtons() {
   container.append(options);
 }
 
+const scoreTeams = {dk: "DK", ns: "농심", dfm: "DFM", varrel: "바렐", edg: "EDG"};
+const scoreDate = value => typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value)
+  && Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
+const scoreSource = source => typeof source?.label === "string" && source.label.trim()
+  && typeof source.url === "string" && source.url.startsWith("https://");
+const scoreTeam = team => typeof team?.id === "string" && team.id.trim()
+  && typeof team.name === "string" && team.name.trim()
+  && Number.isInteger(team.score) && team.score >= 0;
+function loadValorantScores(data) {
+  if (!scoreDate(data?.checked) || !Array.isArray(data.matches)) throw new Error("Invalid match results");
+  const seen = new Set();
+  const matches = data.matches.filter(match => {
+    if (typeof match?.id !== "string" || !match.id.trim() || seen.has(match.id)
+        || !scoreDate(match.date) || typeof match.event !== "string" || !match.event.trim()
+        || !scoreTeam(match.team1) || !scoreTeam(match.team2)
+        || match.team1.id === match.team2.id || match.team1.score === match.team2.score
+        || !Array.isArray(match.sources) || !match.sources.some(scoreSource)) return false;
+    const teams = [match.team1.id, match.team2.id];
+    if (!teams.some(id => Object.hasOwn(scoreTeams, id)) || (teams.includes("edg") && !scoreSource(match.stewSource))) return false;
+    seen.add(match.id);
+    return true;
+  }).sort((a, b) => b.date.localeCompare(a.date));
+  const filters = $("valorant-score-filters");
+  const status = $("valorant-score-status");
+  const list = $("valorant-score-list");
+  function render(teamId) {
+    const selectedMatches = teamId === "all" ? matches
+      : matches.filter(match => match.team1.id === teamId || match.team2.id === teamId);
+    status.textContent = selectedMatches.length
+      ? "공식 결과 " + selectedMatches.length + "건 · " + data.checked + " 확인"
+      : "확인된 경기 결과가 없습니다.";
+    list.replaceChildren(...selectedMatches.map(match => {
+      const item = make("li", "valorant-score");
+      const teamsAndScore = make("p", "valorant-score-match");
+      teamsAndScore.append(
+        match.team1.name + " ",
+        make("strong", "valorant-score-value", match.team1.score + "–" + match.team2.score),
+        " " + match.team2.name
+      );
+      const meta = make("p", "muted valorant-score-meta");
+      const date = make("time", "", match.date);
+      date.dateTime = match.date;
+      meta.append(date, " · " + match.event);
+      const sources = make("div", "valorant-score-sources");
+      sources.append(...match.sources.filter(scoreSource).map(source => external(source.label, source.url)));
+      if (match.team1.id === "edg" || match.team2.id === "edg") {
+        sources.append(external("Stew 출전 확인", match.stewSource.url));
+      }
+      item.append(teamsAndScore, meta, sources);
+      return item;
+    }));
+  }
+  const controls = [["all", "전체"], ...Object.entries(scoreTeams)].map(([id, label]) => {
+    const button = make("button", "", label);
+    button.type = "button";
+    button.setAttribute("aria-pressed", String(id === "all"));
+    button.addEventListener("click", () => {
+      controls.forEach(control => control.setAttribute("aria-pressed", String(control === button)));
+      render(id);
+    });
+    return button;
+  });
+  filters.replaceChildren(...controls);
+  filters.hidden = false;
+  render("all");
+}
+function fetchValorantScores() {
+  fetch("./valorant-scores.json", {cache:"no-cache"})
+    .then(response => {
+      if (!response.ok) throw new Error("Match results unavailable");
+      return response.json();
+    })
+    .then(loadValorantScores)
+    .catch(() => {
+      $("valorant-score-status").textContent = "경기 결과를 불러오지 못했습니다. 잠시 후 새로고침하세요.";
+    });
+}
+
 function loadRosters(data) {
   const gameLabels = {all: categories.all, lol: categories.lol, valorant: categories.valorant, pubgm: categories.pubgm};
   function renderRosters() {
@@ -618,6 +715,7 @@ window.addEventListener("popstate", () => {applyFilters(filtersFromAddress()); c
 loadData(initialData);
 if (location.protocol === "https:" || location.protocol === "http:") {
   fetchRosters();
+  fetchValorantScores();
   fetch("./events.json", {cache:"no-cache"})
     .then(response => {
       if (!response.ok) throw new Error("Schedule unavailable");
@@ -629,6 +727,7 @@ if (location.protocol === "https:" || location.protocol === "http:") {
     })
     .catch(() => {dataStatus(initialData, "fallback");});
 } else {
+  $("valorant-score-status").textContent = "웹에서 경기 결과를 볼 수 있습니다.";
   dataStatus(initialData, "fallback");
 }
 </script>
