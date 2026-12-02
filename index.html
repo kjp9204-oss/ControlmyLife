@@ -78,15 +78,35 @@
 .news-unannounced>p{color:var(--muted);font-size:14px;margin-bottom:12px}
 @media(max-width:700px){.news-period-head{align-items:center;gap:12px}.news-period-head h2{font-size:22px}.news-year{min-width:112px}.news-quarters{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.news-quarter{min-height:105px;padding:13px}.news-quarter strong{font-size:20px}}
 
+.utility { height: auto; min-height: 46px; }
 .utility .board-links {
   display: inline-flex;
   align-items: center;
-  gap: inherit;
+  gap: 8px;
   white-space: nowrap;
 }
+.utility .board-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 10px;
+  border: 1px solid #666;
+  border-radius: 4px;
+  font-size: max(13px, 1em);
+}
+.utility .board-links a:hover,
+.utility .board-links a:focus-visible {
+  border-color: #ff858b;
+  color: #ff858b;
+  text-decoration: none;
+}
 @media (max-width: 620px) {
-  .utility { height: auto; min-height: 40px; overflow: visible; padding-block: 6px; }
-  .utility nav { flex-wrap: wrap; row-gap: 4px; }
+  .utility { overflow: visible; padding-block: 6px; }
+  .utility nav { width: 100%; flex-wrap: wrap; row-gap: 6px; }
+  .utility .board-links { flex: 1 0 100%; }
+  .utility .board-links a { flex: 1; }
   .utility .board-divider { display: none; }
 }
 </style>
@@ -103,7 +123,6 @@
       <span class="board-links">
         <span class="board-divider" aria-hidden="true">/</span>
         <a href="./concerts/">공연 전광판</a>
-        <span aria-hidden="true">/</span>
         <a href="./esports/">e스포츠 전광판</a>
       </span>
     </nav>
