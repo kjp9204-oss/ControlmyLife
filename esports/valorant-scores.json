@@ -168,6 +168,156 @@
       ]
     },
     {
+      "id": "vlr-794452",
+      "date": "2026-11-26",
+      "event": "2027 VCT 퍼시픽 킥오프 한국 오픈 예선 · B조 결승",
+      "team1": {
+        "id": "dk",
+        "name": "디플러스 기아",
+        "score": 1
+      },
+      "team2": {
+        "id": "sherpa",
+        "name": "SHERPA",
+        "score": 0
+      },
+      "sources": [
+        {
+          "label": "라이엇 공식 오픈 예선 안내",
+          "url": "https://valorantesports.com/ko-KR/news/2027-vct-pacific-kickoff-korea-qualifier-registration-info"
+        },
+        {
+          "label": "VLR 경기별 최종 결과",
+          "url": "https://www.vlr.gg/794452/sherpa-vs-dplus-esports-vct-2027-pacific-kickoff-korea-qualifier-gf-b"
+        }
+      ]
+    },
+    {
+      "id": "vlr-794451",
+      "date": "2026-11-26",
+      "event": "2027 VCT 퍼시픽 킥오프 한국 오픈 예선 · B조 준결승",
+      "team1": {
+        "id": "dk",
+        "name": "디플러스 기아",
+        "score": 1
+      },
+      "team2": {
+        "id": "idesports",
+        "name": "IDesports",
+        "score": 0
+      },
+      "sources": [
+        {
+          "label": "라이엇 공식 오픈 예선 안내",
+          "url": "https://valorantesports.com/ko-KR/news/2027-vct-pacific-kickoff-korea-qualifier-registration-info"
+        },
+        {
+          "label": "VLR 경기별 최종 결과",
+          "url": "https://www.vlr.gg/794451/dplus-esports-vs-idesports-vct-2027-pacific-kickoff-korea-qualifier-sf-b"
+        }
+      ]
+    },
+    {
+      "id": "vlr-794442",
+      "date": "2026-11-26",
+      "event": "2027 VCT 퍼시픽 킥오프 한국 오픈 예선 · B조 16강",
+      "team1": {
+        "id": "dk",
+        "name": "디플러스 기아",
+        "score": 1
+      },
+      "team2": {
+        "id": "hunters",
+        "name": "hunters",
+        "score": 0
+      },
+      "sources": [
+        {
+          "label": "라이엇 공식 오픈 예선 안내",
+          "url": "https://valorantesports.com/ko-KR/news/2027-vct-pacific-kickoff-korea-qualifier-registration-info"
+        },
+        {
+          "label": "VLR 경기별 최종 결과",
+          "url": "https://www.vlr.gg/794442/hunters-vs-dplus-esports-vct-2027-pacific-kickoff-korea-qualifier-ro16-b"
+        }
+      ]
+    },
+    {
+      "id": "vlr-794431",
+      "date": "2026-11-26",
+      "event": "2027 VCT 퍼시픽 킥오프 한국 오픈 예선 · B조 32강",
+      "team1": {
+        "id": "dk",
+        "name": "디플러스 기아",
+        "score": 1
+      },
+      "team2": {
+        "id": "returns",
+        "name": "RETURNS",
+        "score": 0
+      },
+      "sources": [
+        {
+          "label": "라이엇 공식 오픈 예선 안내",
+          "url": "https://valorantesports.com/ko-KR/news/2027-vct-pacific-kickoff-korea-qualifier-registration-info"
+        },
+        {
+          "label": "VLR 경기별 최종 결과",
+          "url": "https://www.vlr.gg/794431/returns-vs-dplus-esports-vct-2027-pacific-kickoff-korea-qualifier-ro32-b"
+        }
+      ]
+    },
+    {
+      "id": "vlr-793862",
+      "date": "2026-11-25",
+      "event": "2027 VCT 퍼시픽 킥오프 한국 오픈 예선 · A조 16강",
+      "team1": {
+        "id": "dk",
+        "name": "디플러스 기아",
+        "score": 0
+      },
+      "team2": {
+        "id": "30-attack",
+        "name": "30 Attack",
+        "score": 1
+      },
+      "sources": [
+        {
+          "label": "라이엇 공식 오픈 예선 안내",
+          "url": "https://valorantesports.com/ko-KR/news/2027-vct-pacific-kickoff-korea-qualifier-registration-info"
+        },
+        {
+          "label": "VLR 경기별 최종 결과",
+          "url": "https://www.vlr.gg/793862/vs-dplus-esports-vct-2027-pacific-kickoff-korea-qualifier-ro16-a"
+        }
+      ]
+    },
+    {
+      "id": "vlr-793851",
+      "date": "2026-11-25",
+      "event": "2027 VCT 퍼시픽 킥오프 한국 오픈 예선 · A조 32강",
+      "team1": {
+        "id": "dk",
+        "name": "디플러스 기아",
+        "score": 1
+      },
+      "team2": {
+        "id": "x1-project",
+        "name": "X1 project",
+        "score": 0
+      },
+      "sources": [
+        {
+          "label": "라이엇 공식 오픈 예선 안내",
+          "url": "https://valorantesports.com/ko-KR/news/2027-vct-pacific-kickoff-korea-qualifier-registration-info"
+        },
+        {
+          "label": "VLR 경기별 최종 결과",
+          "url": "https://www.vlr.gg/793851/x1-project-vs-dplus-esports-vct-2027-pacific-kickoff-korea-qualifier-ro32-d1-a"
+        }
+      ]
+    },
+    {
       "id": "vlr-753452",
       "date": "2026-10-02",
       "event": "VALORANT Champions Shanghai 2026 · B조 탈락전",
