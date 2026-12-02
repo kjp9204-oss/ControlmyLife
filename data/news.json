@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "concerts": [
   {
    "artist": "악뮤",
@@ -441,6 +441,45 @@
    "general": "",
    "url": "https://www.ticketlink.co.kr/product/67410",
    "checked": "2026-11-30",
+   "official": true
+  },
+  {
+   "artist": "유키 구라모토",
+   "genre": "JPOP",
+   "title": "2026 유키 구라모토 콘서트 Peacefully · 김해",
+   "venue": "김해문화의전당 마루홀",
+   "date": "2026-12-15",
+   "time": "19:30",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26014068",
+   "checked": "2026-12-02",
+   "official": true
+  },
+  {
+   "artist": "유키 구라모토",
+   "genre": "JPOP",
+   "title": "2026 유키 구라모토 콘서트 Peacefully · 대구",
+   "venue": "경산 영남대학교 천마아트센터 그랜드홀",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26013986",
+   "checked": "2026-12-02",
+   "official": true
+  },
+  {
+   "artist": "유키 구라모토",
+   "genre": "JPOP",
+   "title": "2026 유키 구라모토 콘서트 Peacefully · 안동",
+   "venue": "안동문화예술의전당 웅부홀",
+   "date": "2026-12-17",
+   "time": "",
+   "presale": "",
+   "general": "",
+   "url": "https://www.ticketlink.co.kr/product/64414",
+   "checked": "2026-12-02",
    "official": true
   },
   {
@@ -1484,6 +1523,19 @@
    "official": true
   },
   {
+   "artist": "동방 프로젝트 오케스트라",
+   "genre": "JPOP",
+   "title": "Invitation from Gensokyo 2027 ~ Flowering Requiem",
+   "venue": "서울 여의도 KBS홀",
+   "date": "2027-02-13",
+   "time": "17:00",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26015664",
+   "checked": "2026-12-02",
+   "official": true
+  },
+  {
    "artist": "짙은",
    "genre": "KPOP",
    "title": "2027 짙은 겨울 콘서트 〈겨울이 짙어질 때〉 · 부산",
@@ -1965,6 +2017,13 @@
    "kind": "개봉"
   },
   {
+   "date": "2027-01",
+   "title": "극장판 약사의 혼잣말: 망비의 비보",
+   "note": "감독 나가누마 노리히로 · 토호 애니메이션 스튜디오 · 배급 NEW",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
    "date": "2027-01-06",
    "title": "와일드우드",
    "note": "라이카 스톱모션 · 「코렐라인」 제작사",
@@ -2072,6 +2131,13 @@
    "kind": "재개봉"
   },
   {
+   "date": "2026-12-05",
+   "title": "마더 민: 붉은 마녀",
+   "note": "베트남 민간설화 오컬트 호러",
+   "theater": "CGV",
+   "kind": "개봉"
+  },
+  {
    "date": "2026-12-09",
    "title": "클리프 부스의 더 뻔뻔한 모험",
    "note": "브래드 피트 · 국내 아이맥스 단독 · 12월 23일 넷플릭스 공개",
@@ -2154,6 +2220,27 @@
    "note": "감독 토니 길로이 · 페드로 파스칼·올리비아 와일드",
    "theater": "",
    "kind": "개봉"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "행잉록에서의 소풍: 디렉터스 컷",
+   "note": "피터 위어 감독 · 4K 복원판 · 국내 첫 개봉",
+   "theater": "CGV",
+   "kind": "개봉"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "블라인드",
+   "note": "안데르센 「눈의 여왕」 모티브 멜로",
+   "theater": "CGV 단독",
+   "kind": "재개봉"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "지드래곤 인 시네마 [위버맨쉬]",
+   "note": "콘서트 실황 · 4DX·스크린X 4DX 통합관",
+   "theater": "CGV",
+   "kind": "재개봉"
   },
   {
    "date": "2027-01-13",
