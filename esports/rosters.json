@@ -1,22 +1,24 @@
 {
-  "checked": "2026-11-29",
+  "checked": "2026-12-03",
   "teams": [
     {
       "id": "lol-bnk-fearx-2027",
       "game": "lol",
       "name": "BNK FEARX",
-      "scope": "2027 시즌 · 선수 4명·코칭스태프 3명",
+      "scope": "2027 시즌 · 구단 발표 선수 5명·코칭스태프 3명",
       "players": [
         "Thanatos",
         "Vincenzo",
         "VicLa",
-        "Noah"
+        "Noah",
+        "Quantum"
       ],
       "playerRoles": {
         "Thanatos": "탑",
         "Vincenzo": "정글",
         "VicLa": "미드 · 주장",
-        "Noah": "원딜"
+        "Noah": "원딜",
+        "Quantum": "LCK 주전"
       },
       "pendingPositions": [
         "서포터"
@@ -63,6 +65,10 @@
         {
           "label": "Thanatos 영입 구단 발표",
           "url": "https://x.com/BNKFEARXLoL/status/2125499742805266442"
+        },
+        {
+          "label": "Quantum 1군 합류 구단 발표",
+          "url": "https://x.com/BNKFEARXLoL/status/2128398838839034300"
         }
       ]
     },
