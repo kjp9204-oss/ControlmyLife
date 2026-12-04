@@ -18,11 +18,9 @@
         "Vincenzo": "정글",
         "VicLa": "미드 · 주장",
         "Noah": "원딜",
-        "Quantum": "LCK 주전"
+        "Quantum": "서포터"
       },
-      "pendingPositions": [
-        "서포터"
-      ],
+      "pendingPositions": [],
       "staff": [
         {
           "handle": "Rather",
@@ -69,6 +67,10 @@
         {
           "label": "Quantum 1군 합류 구단 발표",
           "url": "https://x.com/BNKFEARXLoL/status/2128398838839034300"
+        },
+        {
+          "label": "Quantum 서포터 포지션 구단 영상",
+          "url": "https://www.youtube.com/watch?v=jxUEVkiP4ZE&t=62s"
         }
       ]
     },
