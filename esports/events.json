@@ -1626,12 +1626,12 @@
       "start": "2026-12-05",
       "region": "global",
       "location": "스페인 바달로나 · 올림픽 아레나",
-      "note": "T1·G2·Karmine Corp·Movistar KOI가 참가하는 LoL 쇼매치입니다. 11/27 판매처 확인 기준 카테고리 1 블랙프라이데이 좌석은 29유로에 판매 중이며, 플로어 비지정석은 매진으로 표시됩니다. SOOP LCK_KR의 공식 한국어 중계는 12/5 23:00 KST에 시작합니다.",
+      "note": "T1·G2·Karmine Corp·Movistar KOI가 참가하는 LoL 쇼매치입니다. 11/27 판매처 확인 기준 카테고리 1 블랙프라이데이 좌석은 29유로에 판매 중이며, 플로어 비지정석은 매진으로 표시됩니다. SOOP LCK_KR의 공식 한국어 중계는 12/5 23:00 KST에 시작합니다. Red Bull Esports 공식 유튜브 중계는 12/5 21:30 KST로 예약돼 있습니다.",
       "source": {
         "label": "Red Bull 공식 행사",
         "url": "https://www.redbull.com/gb-en/events/red-bull-league-of-its-own"
       },
-      "timing": "현장 행사 안내 22:00 · SOOP 한국어 중계 23:00 KST",
+      "timing": "Red Bull Esports YouTube 중계 예약 21:30 · 현장 행사 안내 22:00 · SOOP 한국어 중계 23:00 KST",
       "links": [
         {
           "label": "12/5 현장 관람 예매 상품",
@@ -1649,6 +1649,10 @@
         {
           "label": "한국어 중계 채널 · SOOP LCK_KR",
           "url": "https://www.sooplive.com/station/aflol"
+        },
+        {
+          "label": "12/5 21:30 KST 예약 · Red Bull Esports 공식 YouTube 중계",
+          "url": "https://www.youtube.com/watch?v=WHtlhTd2ch8"
         }
       ]
     },
