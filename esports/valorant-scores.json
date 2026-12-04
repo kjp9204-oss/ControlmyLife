@@ -1,6 +1,31 @@
 {
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "matches": [
+    {
+      "id": "vlr-795967",
+      "date": "2026-12-04",
+      "event": "2027 VCT 퍼시픽 킥오프 일본 예선 · 패자조 1라운드",
+      "team1": {
+        "id": "dfm",
+        "name": "DetonatioN FocusMe",
+        "score": 2
+      },
+      "team2": {
+        "id": "amhr",
+        "name": "아메노치하레",
+        "score": 1
+      },
+      "sources": [
+        {
+          "label": "VLR 경기별 최종 스코어",
+          "url": "https://www.vlr.gg/795967/amenochihare-vs-detonation-focusme-vct-2027-pacific-kickoff-japan-qualifier-lr1"
+        },
+        {
+          "label": "VALORANT JAPAN 공식 중계",
+          "url": "https://www.youtube.com/watch?v=k1BHRwoNn_A"
+        }
+      ]
+    },
     {
       "id": "vlr-795644",
       "date": "2026-12-02",
