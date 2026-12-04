@@ -1,6 +1,31 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-05",
   "matches": [
+    {
+      "id": "vlr-795641",
+      "date": "2026-12-04",
+      "event": "2027 VCT 퍼시픽 킥오프 한국 예선 · 승자조 결승",
+      "team1": {
+        "id": "ns",
+        "name": "농심 레드포스",
+        "score": 2
+      },
+      "team2": {
+        "id": "varrel",
+        "name": "바렐",
+        "score": 1
+      },
+      "sources": [
+        {
+          "label": "VLR 경기별 최종 스코어",
+          "url": "https://www.vlr.gg/795641/nongshim-redforce-vs-varrel-vct-2027-pacific-kickoff-korea-qualifier-ubf"
+        },
+        {
+          "label": "발로란트 챔피언스 투어 공식 중계",
+          "url": "https://www.youtube.com/watch?v=AByq6USHTag"
+        }
+      ]
+    },
     {
       "id": "vlr-795967",
       "date": "2026-12-04",
