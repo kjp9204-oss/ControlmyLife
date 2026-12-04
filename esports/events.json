@@ -3011,7 +3011,7 @@
       "end": "2026-12-06",
       "region": "global",
       "location": "중국 상하이 · 징안 스포츠센터 체육관",
-      "note": "발로란트 종목은 4팀 싱글 엘리미네이션으로 열립니다. 주최사는 다마이에서 관람권을 안내했습니다. 개별 예매 상품과 판매 상태는 확인 대기입니다.",
+      "note": "발로란트 종목은 4팀 싱글 엘리미네이션으로 열립니다. 12/5 16:00 KST 4강 첫 경기는 DRG–프나틱(FNATIC)이며 3판 2선승제입니다. 12/6 19:00 KST 결승은 5판 3선승제입니다. 공식 판매처 다마이의 대회 관람권 상품에 12/5·6 발로란트 회차가 표시됩니다. 현재 회차별 판매 상태는 확인 대기입니다.",
       "source": {
         "label": "대회 주최사 발로란트 일정 공지",
         "url": "https://sina.cn/news/detail/5371380787054459.html"
@@ -3020,8 +3020,21 @@
         {
           "label": "주최사 전체 일정·장소 공지",
           "url": "https://www.sina.cn/news/detail/5367359130568017.html"
+        },
+        {
+          "label": "주최사 발로란트 4강·결승 공식 시간표",
+          "url": "https://wx4.sinaimg.cn/large/007puNCSgy1ijlkdqxr9yj30u02mzkc3.jpg"
+        },
+        {
+          "label": "DRG 공식 4강 대진 발표",
+          "url": "https://www.sina.cn/news/detail/5372417460668378.html"
+        },
+        {
+          "label": "12/5·6 발로란트 관람권 예매 상품 · 다마이",
+          "url": "https://detail.damai.cn/item.htm?id=1101741465111"
         }
-      ]
+      ],
+      "timing": "12/5 16:00 4강 첫 경기 · 12/6 19:00 결승 KST"
     },
     {
       "id": "nintendo-switch2-happy-holidays26",
