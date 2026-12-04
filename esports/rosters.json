@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-03",
+  "checked": "2026-12-04",
   "teams": [
     {
       "id": "lol-bnk-fearx-2027",
@@ -791,7 +791,7 @@
       "id": "lol-geng-2027",
       "game": "lol",
       "name": "Gen.G",
-      "scope": "LCK 2027 · 구단 영입 발표 선수 3명",
+      "scope": "LCK 2027 · 구단 영입 발표 선수 3명·구단 발표 코치 2명",
       "players": [
         "Siwoo",
         "Sharvel",
@@ -809,6 +809,24 @@
         {
           "label": "Cloud 영입 구단 발표",
           "url": "https://x.com/GenG/status/2125168045203333318"
+        },
+        {
+          "label": "Duke 코치 합류 구단 발표",
+          "url": "https://x.com/GenG/status/2128067903119352101"
+        },
+        {
+          "label": "Nova 코치 잔류 구단 발표",
+          "url": "https://x.com/GenG/status/2128066663207653532"
+        }
+      ],
+      "staff": [
+        {
+          "handle": "Duke",
+          "role": "코치"
+        },
+        {
+          "handle": "Nova",
+          "role": "코치"
         }
       ]
     },
@@ -844,12 +862,14 @@
       "id": "val-full-sense-2027",
       "game": "valorant",
       "name": "FULL SENSE",
-      "scope": "VCT 퍼시픽 2027 · 구단 재계약 발표 선수 4명",
+      "scope": "VCT 퍼시픽 2027 · 구단 발표 선수 6명",
       "players": [
         "Killua",
         "Seph1roth",
         "JitboyS",
-        "LEVIATHAN"
+        "LEVIATHAN",
+        "Kr1stal",
+        "ara"
       ],
       "sources": [
         {
@@ -867,6 +887,18 @@
         {
           "label": "LEVIATHAN 재계약 구단 발표",
           "url": "https://x.com/fullsense_gg/status/2125545038285566185"
+        },
+        {
+          "label": "Kr1stal 영입 구단 발표",
+          "url": "https://x.com/fullsense_gg/status/2128435323743207430"
+        },
+        {
+          "label": "ara 영입 구단 발표",
+          "url": "https://x.com/fullsense_gg/status/2128437840618918232"
+        },
+        {
+          "label": "VCT 퍼시픽 2027 합류 발표",
+          "url": "https://x.com/vctpacific/status/2128458203633754137"
         }
       ]
     },
