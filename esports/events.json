@@ -1703,12 +1703,12 @@
       "start": "2026-12-05",
       "region": "global",
       "location": "스페인 바달로나 · 올림픽 아레나",
-      "note": "T1·G2·Karmine Corp·Movistar KOI가 참가하는 LoL 쇼매치입니다. 11/27 판매처 확인 기준 카테고리 1 블랙프라이데이 좌석은 29유로에 판매 중이며, 플로어 비지정석은 매진으로 표시됩니다. SOOP LCK_KR의 공식 한국어 중계는 12/5 23:00 KST에 시작합니다. Red Bull Esports 공식 유튜브 중계는 12/5 21:30 KST로 예약돼 있습니다.",
+      "note": "T1·G2·Karmine Corp·Movistar KOI가 참가하는 LoL 쇼매치입니다. 11/27 판매처 확인 기준 카테고리 1 블랙프라이데이 좌석은 29유로에 판매 중이며, 플로어 비지정석은 매진으로 표시됩니다. SOOP LCK_KR의 공식 한국어 중계는 12/5 23:00 KST에 시작합니다. Red Bull Esports 공식 유튜브 중계는 12/5 21:30 KST로 예약돼 있습니다. 주최사 지정 판매처가 공개한 경기별 편성은 12/5 22:30 Karmine Corp–Movistar KOI, 23:30 Movistar KOI–G2 Esports, 12/6 00:30 스페인 팀–프랑스 팀, 01:30 T1–Karmine Corp, 02:30 T1–G2 Esports, 03:30 T1–Movistar KOI입니다. 모두 한국 시각 기준이며 주최 측 사정에 따라 바뀔 수 있습니다.",
       "source": {
         "label": "Red Bull 공식 행사",
         "url": "https://www.redbull.com/gb-en/events/red-bull-league-of-its-own"
       },
-      "timing": "Red Bull Esports YouTube 중계 예약 21:30 · 현장 행사 안내 22:00 · SOOP 한국어 중계 23:00 KST",
+      "timing": "12/5 Red Bull Esports YouTube 예약 21:30 · 현장 오프닝 22:00 · SOOP 한국어 중계 23:00 · 12/6 T1 경기 01:30·02:30·03:30 KST",
       "links": [
         {
           "label": "12/5 현장 관람 예매 상품",
@@ -1779,7 +1779,7 @@
       "end": "2026-12-06",
       "region": "kr",
       "location": "서울 양재 · aT센터 제2전시장",
-      "note": "LoL 세계관의 실물 트레이딩 카드 게임 대회입니다. 메인 대회 일반 참가권은 선착순 500명입니다. 일반 방문은 12/5 10:30부터 가능하며, 12/6은 자유 입장입니다. 메인 대회 2차 일반예매는 12/1 21:00 KST에 시작했습니다. 12/2 02시대 KST 기준 NOL 티켓에서 12/5 08:30 참가 등록 회차의 예매가 가능하며, 보증금은 29,000원입니다.",
+      "note": "LoL 세계관의 실물 트레이딩 카드 게임 대회입니다. 메인 대회 일반 참가권은 선착순 500명입니다. 일반 방문은 12/5 10:30부터 가능하며, 12/6은 자유 입장입니다. 메인 대회 2차 일반예매는 12/1 21:00 KST에 시작했습니다. 12/2 02시대 KST 기준 NOL 티켓에서 12/5 08:30 참가 등록 회차의 예매가 가능하며, 보증금은 29,000원입니다. 12/5 04시대 KST에 NOL에서 메인 대회 1·2차 일반 참가권 상품 모두 판매 종료를 확인했습니다.",
       "timing": "12/5 참가 등록 08:30 · 메인 대회 1라운드 10:00 KST",
       "source": {
         "label": "라이엇 공식 대회 일정",
@@ -1789,13 +1789,14 @@
         {
           "label": "메인 대회 참가권 예매 상품",
           "url": "https://nol.yanolja.com/ticket/products/26016835",
-          "opensAt": "2026-11-24T21:00:00+09:00"
+          "opensAt": "2026-11-24T21:00:00+09:00",
+          "saleState": "closed"
         },
         {
           "label": "메인 대회 2차 모집 예매 상품",
           "url": "https://nol.yanolja.com/ticket/products/26017213",
           "opensAt": "2026-12-01T21:00:00+09:00",
-          "saleState": "open"
+          "saleState": "closed"
         }
       ]
     },
