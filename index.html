@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg">
 <meta name="robots" content="index,follow">
-<meta name="description" content="Control Mylife — 내한 공연, 애니, 영화 소식과 지난 기록.">
+<meta name="description" content="Control Mylife — 최신 문화·취미 글과 공연, 애니, 영화, e스포츠 전광판.">
 <title>Control Mylife</title>
 <link rel="stylesheet" href="./assets/index-B074ZQkF.css">
 <link rel="canonical" href="https://kjp9204-oss.github.io/ControlmyLife/">
@@ -117,6 +117,93 @@
   .utility .board-links a { flex: 1; }
   .utility .board-divider { display: none; }
 }
+
+.category-nav[hidden], .utility .board-links[hidden] { display: none; }
+.home-section + .home-section { margin-top: 36px; }
+.home-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 15px;
+}
+.home-heading h1, .home-heading h2 {
+  font-size: clamp(26px, 3vw, 36px);
+  font-weight: 900;
+  letter-spacing: -.035em;
+  line-height: 1.2;
+}
+.home-archive {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  color: #eee;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.home-articles, .home-boards { display: grid; gap: 12px; }
+.home-articles { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.home-articles > .empty { grid-column: 1 / -1; }
+.home-article { display: block; height: 100%; background: #17171b; border: 1px solid #45454c; }
+.home-article:hover, .home-board:hover { border-color: #ff858b; background: #211b1f; text-decoration: none; }
+.home-article:focus-visible, .home-board:focus-visible, .home-archive:focus-visible {
+  outline: 3px solid #ff858b;
+  outline-offset: 3px;
+}
+.home-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #242429;
+}
+.home-copy { min-width: 0; padding: 14px 15px 17px; }
+.home-copy time { display: block; margin-bottom: 5px; color: #bdbdc5; font-size: 12px; }
+.home-copy h2, .home-description {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  word-break: keep-all;
+}
+.home-copy h2 { color: #fff; font-size: 17px; font-weight: 800; line-height: 1.4; }
+.home-description { margin-top: 6px; color: #d0d0d6; font-size: 14px; line-height: 1.5; }
+.home-boards { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.home-board {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  min-height: 88px;
+  padding: 12px 14px;
+  border: 1px solid #53535b;
+  background: #17171b;
+  word-break: keep-all;
+}
+.home-board strong { display: flex; justify-content: space-between; gap: 5px; color: #f6f6f7; font-size: 17px; }
+.home-board strong span { color: #ff858b; }
+.home-board small { color: #c4c4cb; font-size: 13px; line-height: 1.4; }
+@media (max-width: 920px) {
+  .home-boards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  #view:has(#home-panel:not([hidden])) { padding-top: 21px; }
+  .home-section + .home-section { margin-top: 25px; }
+  .home-articles { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .home-article { display: flex; align-items: center; gap: 10px; padding: 8px; }
+  .home-cover { width: clamp(75px, 28vw, 140px); aspect-ratio: 1; flex: none; }
+  .home-copy { flex: 1; padding: 0; }
+  .home-copy time { margin-bottom: 3px; }
+  .home-copy h2 { font-size: 15px; }
+  .home-description { margin-top: 3px; font-size: 13px; }
+  .home-boards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .home-board { min-height: 78px; padding: 10px 11px; }
+  .home-board strong { font-size: 16px; }
+  .home-board:last-child { grid-column: 1 / -1; }
+}
 </style>
 </head>
 <body>
@@ -127,8 +214,8 @@
     <nav aria-label="연결 사이트">
       <a href="https://kjp9204-oss.github.io/grand-library/" target="_blank" rel="noopener noreferrer">대도서관</a><span>/</span>
       <a href="https://kjp9204-oss.github.io/handphysio/" target="_blank" rel="noopener noreferrer">HandPhysio</a><span>/</span>
-      <a href="#concert" aria-current="page">Control Mylife</a>
-      <span class="board-links">
+      <a href="#home" aria-current="page">Control Mylife</a>
+      <span class="board-links" hidden>
         <span class="board-divider" aria-hidden="true">/</span>
         <a href="./concerts/">공연 전광판</a>
         <a href="./esports/">e스포츠 전광판</a>
@@ -137,18 +224,41 @@
     <p>좋아하는 걸 더 오래, 더 깊이.<span id="today"></span></p>
   </div>
   <div class="masthead">
-    <a class="mast-logo" href="#concert" aria-label="Control Mylife 홈"><div class="wordmark"><span>CONTROL</span> <span>MYLIFE</span><img class="brush" alt="" src="./assets/brush-underline.png"></div><span class="zine">MANGA<br>CLUB<br>ZINE</span></a>
-    <div class="mast-story"><div><img alt="좋아하는 것이 나를 만든다." src="./assets/slogan.png"><small>LIVE / ANIME / MOVIE<br>A BETTER ME</small></div><p>공연과<br>애니, 영화<br>소식판.</p></div>
+    <a class="mast-logo" href="#home" aria-label="Control Mylife 홈"><div class="wordmark"><span>CONTROL</span> <span>MYLIFE</span><img class="brush" alt="" src="./assets/brush-underline.png"></div><span class="zine">MANGA<br>CLUB<br>ZINE</span></a>
+    <div class="mast-story"><div><img alt="좋아하는 것이 나를 만든다." src="./assets/slogan.png"><small>LIVE / ANIME / MOVIE<br>A BETTER ME</small></div><p>문화·취미<br>글과 소식.</p></div>
   </div>
-  <nav class="category-nav" role="tablist" aria-label="소식 종류">
+  <nav class="category-nav" role="tablist" aria-label="소식 종류" hidden>
     <button class="category-cell" role="tab" data-v="concert"><strong>공연</strong><span class="nav-note">내한·관심<br>가수 공연<span class="cnt" id="n-concert"></span></span><img alt="" src="./assets/nav-hobby.png"></button>
     <button class="category-cell anime-cell" role="tab" data-v="anime"><strong>애니</strong><span class="nav-note">극장판·<br>방영 소식<span class="cnt" id="n-anime"></span></span><img alt="" src="./assets/images/naver/7399579f87e0d906acc31832.png"></button>
     <button class="category-cell" role="tab" data-v="movie"><strong>영화</strong><span class="nav-note">개봉·<br>재개봉<span class="cnt" id="n-movie"></span></span><img alt="" src="./assets/nav-daily.png"></button>
     <button class="category-cell posts" role="tab" data-v="posts"><strong>지난 글</strong><span class="nav-note"><span class="cnt" id="n-posts"></span></span></button>
   </nav>
 </header>
-<main id="view" class="news" tabindex="-1"></main>
-<footer class="foot">날짜·장소·시간은 바뀔 수 있습니다. 예매 전에 예매처 공지를 한 번 더 확인하세요. 지난 글은 네이버 블로그 원문으로 연결됩니다. <span id="upd"></span></footer>
+<main id="view" class="news" tabindex="-1">
+  <div id="home-panel">
+    <section class="home-section" aria-labelledby="latest-heading">
+      <div class="home-heading">
+        <h1 id="latest-heading">최근 글</h1>
+        <a class="home-archive" href="#posts">전체 글 보기 <span aria-hidden="true">→</span></a>
+      </div>
+      <div id="home-articles" class="home-articles">
+        <p class="empty" role="status">최근 글을 불러오는 중입니다.</p>
+      </div>
+    </section>
+    <section class="home-section" aria-labelledby="boards-heading">
+      <div class="home-heading"><h2 id="boards-heading">전광판</h2></div>
+      <nav class="home-boards" aria-labelledby="boards-heading">
+        <a class="home-board" href="#concert"><strong>공연 일정 <span aria-hidden="true">→</span></strong><small>분기별 공연 소식</small></a>
+        <a class="home-board" href="#anime"><strong>애니 <span aria-hidden="true">→</span></strong><small>방영·극장판 일정</small></a>
+        <a class="home-board" href="#movie"><strong>영화 <span aria-hidden="true">→</span></strong><small>개봉·재개봉 일정</small></a>
+        <a class="home-board" href="./concerts/"><strong>공연·예매 <span aria-hidden="true">↗</span></strong><small>관심 공연·티켓 오픈</small></a>
+        <a class="home-board" href="./esports/"><strong>e스포츠 <span aria-hidden="true">↗</span></strong><small>경기 일정·결과</small></a>
+      </nav>
+    </section>
+  </div>
+  <div id="section-panel" hidden></div>
+</main>
+<footer class="foot">날짜·장소·시간은 바뀔 수 있습니다. 예매 전에 예매처 공지를 한 번 더 확인하세요. <span id="upd"></span></footer>
 </div></div>
 <script id="data" type="application/json"></script>
 <script>
@@ -180,7 +290,9 @@ function concertSourceLink(concert){
     ||(host==='tickets.interpark.com'&&path.startsWith('/contents/notice/'));
   return link(url.href,isTicketNotice?'예매 공지 보기':'공식 공연 공지','ghost');
 }
-function start(D){
+function start(){
+  var D={concerts:[],anime:[],movies:[],posts:[],updated:''};
+  var newsStatus='loading';
   function monthLabel(d){if(!d)return '날짜 발표 전';return d.slice(0,4)+'년 '+Number(d.slice(5,7))+'월';}
   function dbox(d){
     var b=el('div','dbox');
@@ -190,7 +302,6 @@ function start(D){
     return b;
   }
   function fmtOpen(s){return Number(s.slice(5,7))+'/'+Number(s.slice(8,10))+(s.length>10?' '+s.slice(11,16):'');}
-  function upcoming(a){return a.filter(function(x){return !x.date||x.date.length<10||x.date>=TODAY;});}
   function recent(a){var lim=new Date(Date.parse(TODAY+'T00:00:00Z')-21*864e5).toISOString().slice(0,10);return a.filter(function(x){return x.date&&x.date.length===10&&x.date<TODAY&&x.date>=lim;});}
   function heading(v,eyebrow,title,desc){var h=el('div','news-head');var l=el('div');l.appendChild(el('p','eyebrow',eyebrow));l.appendChild(el('h1',null,title));if(desc)l.appendChild(el('p',null,desc));h.appendChild(l);v.appendChild(h);}
   function monthBlock(v,label){var s=el('section','month');var h=el('div','recent-heading');h.appendChild(el('h2',null,label));h.appendChild(el('span'));h.appendChild(el('small',null,'CONTROL MYLIFE'));s.appendChild(h);var l=el('div','news-list');s.appendChild(l);v.appendChild(s);return l;}
@@ -198,7 +309,7 @@ function start(D){
     if(!items.length){v.appendChild(el('p','empty','지금 보여 줄 소식이 없습니다.'));return;}
     var cur=null,list=null;items.forEach(function(it){var m=it.date?it.date.slice(0,7):'';if(m!==cur||!list){cur=m;list=monthBlock(v,monthLabel(it.date));}list.appendChild(card(it));});
   }
-  var concerts=upcoming(D.concerts),genre='전체';
+  var genre='전체';
   function concertCard(c){
     var a=el('article','news-item');a.appendChild(dbox(c.date));var b=el('div');
     var t=el('div','tags');t.appendChild(el('span','category-tag '+(c.genre||'').toLowerCase(),c.genre==='KPOP'?'국내':c.genre));
@@ -284,18 +395,21 @@ function start(D){
 
   var q='';
   var postRows=D.posts;
+  var publishedRows=[];
   var refreshPostList;
   function titleKey(title){return title.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');}
   function sourceId(url){var m=/^https:\/\/(?:m\.)?blog\.naver\.com\/kjp9204\/(\d+)(?:[?#]|$)/.exec(url);return m&&m[1];}
-  function addPublishedPosts(items){
+  function readPublishedPosts(items){
+    var added=new Set();
+    return items.filter(function(post){
+      if(added.has(post.id)||post.href!=='posts/naver-'+post.id+'.html'||sourceId(post.source)!==post.id)return false;
+      added.add(post.id);return true;
+    }).map(function(post){return {id:post.id,t:post.title,d:post.published.slice(0,10),u:post.href,source:post.source,cover:post.cover,description:post.description,searchLinks:post.search_links||[]};});
+  }
+  function updatePostRows(){
     var existing=new Set(D.posts.map(function(row){return sourceId(row.u);}).filter(Boolean));
     var titled=new Set(D.posts.filter(function(row){return !row.r;}).map(function(row){return titleKey(row.t);}));
-    var added=new Set();
-    var copies=items.filter(function(post){
-      if(existing.has(post.id)||titled.has(titleKey(post.title))||added.has(post.id))return false;
-      if(post.href!=='posts/naver-'+post.id+'.html'||sourceId(post.source)!==post.id)return false;
-      added.add(post.id);return true;
-    }).map(function(post){return {t:post.title,d:post.published.slice(0,10),u:post.href,source:post.source,cover:post.cover,searchLinks:post.search_links||[]};});
+    var copies=publishedRows.filter(function(post){return !existing.has(post.id)&&!titled.has(titleKey(post.t));});
     var keys=new Set(copies.map(function(row){return titleKey(row.t);}));
     var replacedSearches=new Set(copies.flatMap(function(row){return row.searchLinks;}));
     postRows=copies.concat(D.posts.filter(function(row){
@@ -303,6 +417,37 @@ function start(D){
     }));
     document.getElementById('n-posts').textContent=postRows.length;
     if(view==='posts'&&refreshPostList)refreshPostList();
+  }
+  function showHomePosts(message){
+    var list=document.getElementById('home-articles');
+    list.replaceChildren();
+    if(!publishedRows.length){
+      var status=el('p','empty',message);
+      status.setAttribute('role','status');
+      list.appendChild(status);
+      return;
+    }
+    publishedRows.slice(0,3).forEach(function(post){
+      var card=el('article');
+      var read=el('a','home-article');
+      read.href='./'+post.u;
+      if(post.cover){
+        var image=el('img','home-cover');
+        image.src='./'+post.cover;
+        image.alt='';
+        image.decoding='async';
+        read.appendChild(image);
+      }
+      var copy=el('div','home-copy');
+      var date=el('time',null,post.d.replace(/-/g,'.'));
+      date.dateTime=post.d;
+      copy.appendChild(date);
+      copy.appendChild(el('h2',null,post.t));
+      if(post.description)copy.appendChild(el('p','home-description',post.description));
+      read.appendChild(copy);
+      card.appendChild(read);
+      list.appendChild(card);
+    });
   }
   function renderPosts(v){
     heading(v,'ARCHIVE','지난 글','그동안 쓴 문화·취미 글입니다. 사이트에 반영된 새 글에서 본문과 네이버 원문을 열 수 있습니다.');
@@ -323,32 +468,80 @@ function start(D){
         var a=link(p.u,null,'post-row');if(p.d){var tm=el('time',null,p.d.replace(/-/g,'.'));tm.dateTime=p.d;a.appendChild(tm);}else a.appendChild(el('span','site',p.r?'최근 글':'사이트 글'));a.appendChild(el('span','pt',p.t));var ar=el('span');ar.innerHTML=ARROW;a.appendChild(ar);box.appendChild(a);});}
     i.addEventListener('input',function(){q=i.value;fill();});refreshPostList=fill;fill();
   }
-  var view='concert';
+  var view='home';
+  var home=document.getElementById('home-panel');
+  var section=document.getElementById('section-panel');
+  var categoryNav=document.querySelector('.category-nav');
+  var boardLinks=document.querySelector('.board-links');
   function render(){
+    var isHome=view==='home';
+    home.hidden=!isHome;
+    section.hidden=isHome;
+    categoryNav.hidden=isHome;
+    boardLinks.hidden=isHome;
     document.querySelectorAll('.category-cell').forEach(function(t){t.setAttribute('aria-selected',String(t.dataset.v===view));});
-    var v=document.getElementById('view');v.textContent='';
+    if(isHome)return;
+    var v=section;v.replaceChildren();
+    if(view!=='posts'&&newsStatus!=='ready'){
+      var label={concert:'공연',anime:'애니',movie:'영화'}[view];
+      v.appendChild(el('h1',null,label+' 소식'));
+      v.appendChild(el('p','empty',newsStatus==='loading'?'소식을 불러오는 중입니다.':'소식을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.'));
+      return;
+    }
     if(view==='concert')renderConcert(v);
     else if(view==='anime')renderAnime(v);
     else if(view==='movie')renderMovie(v);
     else renderPosts(v);
   }
-  function fromHash(){var h=location.hash.replace('#','');if(h==='articles')h='posts';if(['concert','anime','movie','posts'].indexOf(h)>=0)view=h;}
-  document.getElementById('n-concert').textContent=D.concerts.length;
-  document.getElementById('n-anime').textContent=D.anime.length;
-  document.getElementById('n-movie').textContent=D.movies.length;
-  document.getElementById('n-posts').textContent=D.posts.length;
-  document.getElementById('upd').textContent='소식 갱신 '+D.updated.replace(/-/g,'.');
-  document.querySelectorAll('.category-cell').forEach(function(t){t.addEventListener('click',function(){view=t.dataset.v;try{history.replaceState(null,'','#'+view);}catch(e){location.hash=view;}render();});});
-  window.addEventListener('hashchange',function(){fromHash();render();});
+  function fromHash(){
+    var h=location.hash.slice(1);
+    if(h==='view')return;
+    if(h==='articles')h='posts';
+    view=['concert','anime','movie','posts'].includes(h)?h:'home';
+  }
+  function loadJson(path){
+    return fetch(path,{cache:'no-store'}).then(function(response){
+      if(!response.ok)throw new Error(response.status);
+      return response.json();
+    });
+  }
+  document.querySelectorAll('.category-cell').forEach(function(t){
+    t.addEventListener('click',function(){location.hash=t.dataset.v;});
+  });
+  window.addEventListener('hashchange',function(){
+    var previous=view;
+    fromHash();
+    if(previous===view)return;
+    render();
+    document.getElementById('view').focus({preventScroll:true});
+    window.scrollTo(0,0);
+  });
   fromHash();render();
-  fetch('./data/naver-posts.json',{cache:'no-store'}).then(function(response){
-    if(!response.ok)throw new Error(response.status);
-    return response.json();
-  }).then(addPublishedPosts).catch(function(error){console.warn('지난 글 목록을 갱신할 수 없습니다.',error);});
+  var raw=document.getElementById('data').textContent.trim();
+  var news=raw?Promise.resolve().then(function(){return JSON.parse(raw);}):loadJson('./data/news.json');
+  news.then(function(data){
+    D=data;
+    newsStatus='ready';
+    document.getElementById('n-concert').textContent=D.concerts.length;
+    document.getElementById('n-anime').textContent=D.anime.length;
+    document.getElementById('n-movie').textContent=D.movies.length;
+    document.getElementById('upd').textContent='소식 갱신 '+D.updated.replace(/-/g,'.');
+    updatePostRows();
+    if(view!=='home'&&view!=='posts')render();
+  }).catch(function(){
+    newsStatus='error';
+    if(view!=='home'&&view!=='posts')render();
+  });
+  loadJson('./data/naver-posts.json').then(function(items){
+    publishedRows=readPublishedPosts(items);
+    showHomePosts('최근 글이 아직 없습니다.');
+    updatePostRows();
+  }).catch(function(error){
+    showHomePosts('최근 글을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.');
+    console.warn('지난 글 목록을 갱신할 수 없습니다.',error);
+  });
 }
-var raw=document.getElementById('data').textContent.trim();
-if(raw&&raw!==''){start(JSON.parse(raw));}
-else{fetch('./data/news.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(start).catch(function(){document.getElementById('view').appendChild(el('p','empty','소식을 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.'));});}
+start();
 })();
 </script>
 </body>
