@@ -1,5 +1,41 @@
 [
   {
+    "id": "224505566484",
+    "title": "🪄 엘리안과 빛나는 마법 모험(스펠바운드) / 괴물이 된 왕과 왕비, 저주를 풀 열쇠는 따로 있었다",
+    "published": "2026-12-06T00:27:19+09:00",
+    "description": "공주가 나오는 마법 왕국 이야기인데, 포스터 속 공주 곁에 선 건 왕과 왕비가 아니라 커다란 괴물 둘입니다.",
+    "href": "posts/naver-224505566484.html",
+    "source": "https://m.blog.naver.com/kjp9204/224505566484",
+    "cover": "assets/images/naver/c1e8512dbce69409e181ed84.png",
+    "images": 13,
+    "source_images": 18,
+    "local_images": 13,
+    "video_links": 0,
+    "text_verified": true,
+    "external_image_fallbacks": [
+      {
+        "url": "https://i0.wp.com/www.news-herald.com/wp-content/uploads/2024/11/TNH-L-FilmReview-Spellbound-WBOX-112224-01.jpg?fit=620%2C9999px&ssl=1",
+        "reason": "HTTP Error 404: Not Found"
+      },
+      {
+        "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Spellbound_u_00_16_26_10.jpg",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Spellbound_u_00_43_17_13.jpg",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Spellbound_u_00_19_01_13.jpg",
+        "reason": "HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://www.animationmagazine.net/wordpress/wp-content/uploads/Spellbound_u_00_37_20_08.jpg",
+        "reason": "HTTP Error 403: Forbidden"
+      }
+    ]
+  },
+  {
     "id": "224504264314",
     "title": "🌆 리비전스 / 친구를 지키겠다는 말이 친구를 밀어냅니다",
     "published": "2026-12-04T18:12:31+09:00",
