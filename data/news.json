@@ -496,6 +496,19 @@
    "official": true
   },
   {
+   "artist": "베이비카이트",
+   "genre": "KPOP",
+   "title": "ROCKSTARS AND SMOKING BARRELS VOL.03",
+   "venue": "MZW 무작위",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "presale": "",
+   "general": "2026-12-07T18:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13443",
+   "checked": "2026-12-10",
+   "official": true
+  },
+  {
    "artist": "eldon",
    "genre": "KPOP",
    "title": "eldon 단독 공연 〈THE COMIC BOOK〉",
@@ -925,6 +938,19 @@
    "official": true
   },
   {
+   "artist": "체리필터",
+   "genre": "KPOP",
+   "title": "체리필터 연말 콘서트 〈COME TO THE CHERRYFILTER〉 : 2026 Mapo Winter Edition",
+   "venue": "마포아트센터 아트홀맥",
+   "date": "2026-12-26",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-11-23T20:00",
+   "url": "https://nol.yanolja.com/ticket/products/26016277",
+   "checked": "2026-12-10",
+   "official": true
+  },
+  {
    "artist": "마츠오 코지",
    "genre": "JPOP",
    "title": "마츠오 코지 단독 콘서트 · ONE WAY STREET In KOREA",
@@ -948,6 +974,32 @@
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214434",
    "presale": "",
    "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "체리필터",
+   "genre": "KPOP",
+   "title": "체리필터 연말 콘서트 〈COME TO THE CHERRYFILTER〉 : 2026 Mapo Winter Edition",
+   "venue": "마포아트센터 아트홀맥",
+   "date": "2026-12-27",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-11-23T20:00",
+   "url": "https://nol.yanolja.com/ticket/products/26016277",
+   "checked": "2026-12-10",
+   "official": true
+  },
+  {
+   "artist": "하은",
+   "genre": "KPOP",
+   "title": "숲세권 라이브 : 하은 단독 공연 〈Mistletoe〉",
+   "venue": "숲세권 라이브 카인드스퀘어점",
+   "date": "2026-12-27",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-12-07T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214476",
+   "checked": "2026-12-10",
    "official": true
   },
   {
@@ -1029,6 +1081,19 @@
    "official": true
   },
   {
+   "artist": "QWER · 엔플라잉 외",
+   "genre": "KPOP",
+   "title": "Billboard Korea NIGHT : COUNTDOWN",
+   "venue": "DDP 아트홀 1관",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "presale": "",
+   "general": "2026-12-04T14:00",
+   "url": "https://nol.yanolja.com/ticket/products/26017371",
+   "checked": "2026-12-10",
+   "official": true
+  },
+  {
    "artist": "너드커넥션",
    "genre": "KPOP",
    "title": "THE NERDCONNECTION 2026",
@@ -1052,6 +1117,19 @@
    "general": "2026-11-10T20:00",
    "url": "https://ticket.yes24.com/Perf/60840",
    "checked": "2026-11-12",
+   "official": true
+  },
+  {
+   "artist": "해서웨이",
+   "genre": "KPOP",
+   "title": "해서웨이 새해 단독공연 [Departure] : 부산",
+   "venue": "부산 금사락",
+   "date": "2027-01-02",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-12-09T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214487",
+   "checked": "2026-12-10",
    "official": true
   },
   {
@@ -1159,6 +1237,19 @@
    "official": true
   },
   {
+   "artist": "하이파이 유니콘",
+   "genre": "KPOP",
+   "title": "Hi-Fi Un!corn LIVE 2027 'TURN THE PAGE' : 롤링32주년 기념공연",
+   "venue": "롤링홀",
+   "date": "2027-01-10",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-12-10T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13440",
+   "checked": "2026-12-10",
+   "official": true
+  },
+  {
    "artist": "러블리서머짱",
    "genre": "JPOP",
    "title": "Lovely Summer Chan 「LSC 10th Anniversary GIG tour」 Live in Seoul",
@@ -1208,6 +1299,19 @@
    "general": "2026-12-01T20:00",
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214266",
    "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "Whiteusedsocks",
+   "genre": "KPOP",
+   "title": "Whiteusedsocks 단독 콘서트 'as we are' : 롤링 32주년 기념공연",
+   "venue": "롤링홀",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "presale": "",
+   "general": "2026-12-15T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214489",
+   "checked": "2026-12-10",
    "official": true
   },
   {
@@ -1614,6 +1718,19 @@
    "official": true
   },
   {
+   "artist": "신세이 카맛테쨩",
+   "genre": "JPOP",
+   "title": "Shinsei Kamattechan Extra Live in Seoul 「17세의 처방전」",
+   "venue": "YES24 LIVE HALL",
+   "date": "2027-02-21",
+   "time": "19:00",
+   "presale": "",
+   "general": "2026-12-11T18:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214468",
+   "checked": "2026-12-10",
+   "official": true
+  },
+  {
    "artist": "데미안 라이스",
    "genre": "POP",
    "title": "데미안 라이스 내한공연 · Damien Rice 'O' 25th Anniversary Tour",
@@ -1889,6 +2006,13 @@
    "note": "개봉 10주년 · 3주간 금·토·일만",
    "theater": "CGV",
    "kind": "재상영"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "극장판 마법소녀 마도카 마기카(신편): 반역의 이야기",
+   "note": "2018년 국내 개봉작 재개봉",
+   "theater": "",
+   "kind": "재개봉"
   },
   {
    "date": "2027-02",
@@ -3903,6 +4027,20 @@
    "note": "콘서트 실황 · 4DX·스크린X 4DX 통합관",
    "theater": "CGV",
    "kind": "재개봉"
+  },
+  {
+   "date": "2026-12-09",
+   "title": "무현, 두 도시 이야기: 파이널 컷",
+   "note": "2017년 다큐멘터리 재개봉",
+   "theater": "",
+   "kind": "재개봉"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "밤을 기다리는 사람들",
+   "note": "인디스페이스·씨네큐브 등 개봉",
+   "theater": "",
+   "kind": "개봉"
   },
   {
    "date": "2027-01-13",
