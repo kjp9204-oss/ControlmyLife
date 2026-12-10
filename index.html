@@ -310,6 +310,7 @@ function start(){
     var cur=null,list=null;items.forEach(function(it){var m=it.date?it.date.slice(0,7):'';if(m!==cur||!list){cur=m;list=monthBlock(v,monthLabel(it.date));}list.appendChild(card(it));});
   }
   var genre='전체';
+  var animeFilter='전체';
   function concertCard(c){
     var a=el('article','news-item');a.appendChild(dbox(c.date));var b=el('div');
     var t=el('div','tags');t.appendChild(el('span','category-tag '+(c.genre||'').toLowerCase(),c.genre==='KPOP'?'국내':c.genre));
@@ -323,7 +324,8 @@ function start(){
   function workCard(w){
     var a=el('article','news-item');a.appendChild(dbox(w.date));var b=el('div');
     var t=el('div','tags');if(w.theater)t.appendChild(el('span','category-tag only',w.theater));if(w.kind&&w.kind!=='개봉')t.appendChild(el('span','category-tag kind',w.kind));
-    if(t.childNodes.length)b.appendChild(t);b.appendChild(el('h3',null,w.title));if(w.note)b.appendChild(el('p','sub',w.note));
+    if(w.short)t.appendChild(el('span','category-tag kind','단편'));if(t.childNodes.length)b.appendChild(t);b.appendChild(el('h3',null,w.title));if(w.note)b.appendChild(el('p','sub',w.note));
+    if(w.watch&&w.watch.length){var wk=el('div','book');w.watch.forEach(function(x,i){wk.appendChild(link(x.url,x.name+(x.when?' · '+x.when:''),i===0?'':'ghost'));});b.appendChild(wk);}
     var noBook=/일본 개봉|배우 내한|날짜 발표 전|방영|TV|OTT|온라인 공개|스트리밍/.test(w.kind||'');
     if(!noBook){var k=el('div','book');var only=null;Object.keys(THEATERS).forEach(function(n){if((w.theater||'').indexOf(n)===0)only=n;});
       (only?[only]:Object.keys(THEATERS)).forEach(function(n,i){k.appendChild(link(THEATERS[n],n+' 예매',only||i===0?'':'ghost'));});b.appendChild(k);}
@@ -333,6 +335,7 @@ function start(){
   var currentQuarter=Math.floor((Number(TODAY.slice(5,7))-1)/3)+1;
   var periods={concert:{year:currentYear,quarter:currentQuarter},anime:{year:currentYear,quarter:currentQuarter},movie:{year:currentYear,quarter:currentQuarter}};
   function newsPeriod(work){
+    var qm=/^(\d{4})-([1-4])$/.exec(work.q||'');if(qm)return {year:Number(qm[1]),quarter:Number(qm[2])};
     var match=/^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(work.date||'');
     if(!match)return {year:null,quarter:null};
     var year=Number(match[1]),month=Number(match[2]);
@@ -385,8 +388,10 @@ function start(){
     renderQuarterNews(v,D.concerts.filter(function(c){return genre==='전체'||c.genre===genre;}),'concert','공연',concertCard,'공연일');
   }
   function renderAnime(v){
-    heading(v,'ANIME','분기별 애니 소식','TV·온라인 방영 소식과 극장판 개봉·재개봉을 연도와 분기로 모아 봅니다.');
-    renderQuarterNews(v,D.anime,'anime','애니',workCard,'방영·개봉일');
+    heading(v,'ANIME','분기별 애니 소식','일본 분기별 TV 애니 전체와 극장판 개봉·재개봉을 연도와 분기로 모아 봅니다. 라프텔·넷플릭스·티빙·쿠팡플레이·크런치롤 등 국내에서 볼 수 있는 곳은 버튼으로 연결합니다.');
+    var af=el('div','filters');['전체','TV 방영','국내에서 볼 수 있는 작품','극장판·OTT'].forEach(function(g){var x=el('button',null,g);x.type='button';x.setAttribute('aria-pressed',String(g===animeFilter));x.addEventListener('click',function(){animeFilter=g;render();});af.appendChild(x);});v.appendChild(af);
+    var rows=D.anime.filter(function(w){var tv=w.kind==='방영';if(animeFilter==='TV 방영')return tv;if(animeFilter==='극장판·OTT')return !tv;if(animeFilter==='국내에서 볼 수 있는 작품')return !!(w.watch&&w.watch.length)||!tv;return true;});
+    renderQuarterNews(v,rows,'anime','애니',workCard,'방영·개봉일');
   }
   function renderMovie(v){
     heading(v,'MOVIE','분기별 영화 소식','국내 극장 개봉·재개봉과 관련 행사 소식을 연도와 분기로 모아 봅니다. 한 극장에서만 거는 작품은 빨간 표시로 알려 드립니다.');

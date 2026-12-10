@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-10",
  "concerts": [
   {
    "artist": "악뮤",
@@ -1930,7 +1930,14 @@
    "title": "풀 나이트",
    "note": "선라이즈×샤프트 · 넷플릭스 전편 공개",
    "theater": "넷플릭스",
-   "kind": "OTT 공개"
+   "kind": "OTT 공개",
+   "watch": [
+    {
+     "name": "넷플릭스",
+     "url": "https://www.netflix.com/kr/title/81991076",
+     "when": ""
+    }
+   ]
   },
   {
    "date": "2026-12-02",
@@ -1951,7 +1958,14 @@
    "title": "다!다!다!",
    "note": "자막판 · 매주 금요일 공개",
    "theater": "라프텔",
-   "kind": "OTT 공개"
+   "kind": "OTT 공개",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/48340",
+     "when": "12/4 매주 금"
+    }
+   ]
   },
   {
    "date": "2026-12-04",
@@ -2057,6 +2071,1640 @@
    "note": "",
    "theater": "롯데시네마 단독",
    "kind": "개봉"
+  },
+  {
+   "date": "2026-12-03",
+   "title": "호랑이 들어와요 2",
+   "note": "국내 애니 · 12/3 카툰네트워크 첫 방송, 12/4 라프텔 독점 공개",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47519",
+     "when": "12/4 독점"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "title": "디어 마이 히어로",
+   "note": "국내 애니 · 12/6 구독 공개(11/6 단건 구매 시작)",
+   "theater": "",
+   "kind": "OTT 공개",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47978",
+     "when": "12/6"
+    },
+    {
+     "name": "티빙",
+     "url": "https://www.tving.com/",
+     "when": "12/6"
+    },
+    {
+     "name": "웨이브",
+     "url": "https://www.wavve.com/",
+     "when": "12/6"
+    },
+    {
+     "name": "왓챠",
+     "url": "https://watcha.com/",
+     "when": "12/6"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "title": "디즈니 트위스티드 원더랜드: 애니메이션 - 에피소드 오브 사바나클로",
+   "note": "디즈니+ 한국 공개",
+   "theater": "",
+   "kind": "OTT 공개",
+   "watch": [
+    {
+     "name": "디즈니+",
+     "url": "https://www.disneyplus.com/ko-kr/browse/entity-f81ee1cb-3794-4631-a8ff-adcf2c10e1f5",
+     "when": "12/23"
+    }
+   ]
+  },
+  {
+   "date": "2027-02",
+   "title": "THE ONE PIECE 더 원피스",
+   "note": "WIT STUDIO 리메이크 · 넷플릭스 세계 공개, 날짜 미정",
+   "theater": "",
+   "kind": "OTT 공개",
+   "watch": [
+    {
+     "name": "넷플릭스",
+     "url": "https://www.netflix.com/kr/title/81594316",
+     "when": "2월"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "title": "약사의 혼잣말 3기",
+   "note": "일본 10/2 방영 시작 · OLM",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "넷플릭스",
+     "url": "https://www.netflix.com/kr/title/81712068",
+     "when": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-10-03",
+   "title": "블랙클로버 New Chapter",
+   "note": "일본 10/3 방영 시작 · Studio Pierrot",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47328",
+     "when": "10/4 자막"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "title": "반딧불이의 혼례",
+   "note": "일본 10/9 방영 시작 · david production",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47325",
+     "when": "10/10 자막"
+    },
+    {
+     "name": "티빙",
+     "url": "https://www.tving.com/contents/P001792812",
+     "when": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "title": "학생회에도 구멍은 있다!",
+   "note": "일본 10/4 방영 시작 · Passione",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47451",
+     "when": "10/5"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "title": "추방당한 치트 부여 마술사는 자유로운 세컨드 라이프를 구가한다.",
+   "note": "일본 10/7 방영 시작 · P.A.WORKS",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47342",
+     "when": "10/7 선독점"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "title": "푸른 상자 2기",
+   "note": "일본 10/4 방영 시작 · Electric Circus",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "넷플릭스",
+     "url": "https://www.netflix.com/kr/title/81663323",
+     "when": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "title": "얼음 성벽 2기",
+   "note": "일본 10/2 방영 시작 · Studio KAI",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "넷플릭스",
+     "url": "https://www.netflix.com/kr/title/82031882",
+     "when": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-10-03",
+   "title": "東京リベンジャーズ 三天戦争編",
+   "note": "일본 10/3 방영 시작 · LIDENFILMS · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-05",
+   "title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+   "note": "일본 10/5 방영 시작 · diomedéa · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-08",
+   "title": "帰還者の魔法は特別です 第2期",
+   "note": "일본 10/8 방영 시작 · Arvo Animation · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-06",
+   "title": "흉란영애 니아 리스톤",
+   "note": "일본 10/6 방영 시작 · KONAMI animation",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47452",
+     "when": "10/6"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "title": "눈을 떴더니 최강 무장과 우주선을 가지고 있어서, 집 한 채를 목표로 용병으로 자유롭게 살고 싶다",
+   "note": "일본 10/4 방영 시작 · studio A-CAT",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47286",
+     "when": "10/4"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "title": "ダークサモナーとデキている",
+   "note": "일본 10/5 방영 시작 · AtoriE · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-11",
+   "title": "드래곤볼 슈퍼: 비루스",
+   "note": "일본 10/11 방영 시작 · Toei Animation",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47483",
+     "when": "10/16"
+    },
+    {
+     "name": "넷플릭스",
+     "url": "https://www.netflix.com/kr/title/83189604",
+     "when": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-09-27",
+   "title": "전생 귀족, 감정 스킬로 성공하다 3기",
+   "note": "일본 9/27 방영 시작 · GeyeG Pictures",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47318",
+     "when": "10/7"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "title": "빌려준 마력은 리볼빙으로 강제징수",
+   "note": "일본 10/4 방영 시작 · SynergySP",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47335",
+     "when": "10/29"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "title": "아오아시 시즌 2",
+   "note": "일본 10/4 방영 시작 · TMS Entertainment",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47333",
+     "when": "11/20"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-11",
+   "title": "신자 0명 여신님과 시작하는 이세계 공략",
+   "note": "일본 10/11 방영 시작 · HORNETS",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47344",
+     "when": "10/13 선독점"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "title": "탐정은 이미 죽었다. Season 2",
+   "note": "일본 10/7 방영 시작 · ENGI",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47288",
+     "when": "10/7"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "title": "쌀쌀맞은 사토 양이 나에게만 상냥하다",
+   "note": "일본 10/6 방영 시작 · Tezuka Productions",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47345",
+     "when": "10/7"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "title": "PSYREN -サイレン-",
+   "note": "일본 10/5 방영 시작 · Satelight · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-07",
+   "title": "세계 최강의 마녀, 시작했습니다",
+   "note": "일본 10/7 방영 시작 · Bridge",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47336",
+     "when": "10/8 자막"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "title": "冰剣の魔術師が世界を統べるⅡ",
+   "note": "일본 10/9 방영 시작 · Zero-G · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-02",
+   "title": "도원암귀 ~일광·화엄 폭포 편~",
+   "note": "일본 10/2 방영 시작 · Studio Hibari",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47459",
+     "when": "10/12"
+    },
+    {
+     "name": "넷플릭스",
+     "url": "https://www.netflix.com/kr/title/81969861",
+     "when": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "title": "FX 전사 쿠루미",
+   "note": "일본 10/1 방영 시작 · Passione",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47331",
+     "when": "10/2 선독점"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-10",
+   "title": "주홍색 가면",
+   "note": "일본 10/10 방영 시작 · 100studio",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47327",
+     "when": "10/10 자막"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "title": "란마1/2 3기",
+   "note": "일본 10/4 방영 시작 · MAPPA",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "넷플릭스",
+     "url": "https://www.netflix.com/kr/title/81171925",
+     "when": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "title": "어떤 암부의 소녀공서",
+   "note": "일본 10/9 방영 시작 · J.C.STAFF",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47317",
+     "when": "10/10"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-13",
+   "title": "치토세 군은 라무네 병 속에 part 2",
+   "note": "일본 10/13 방영 시작 · feel.",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47469",
+     "when": "10/14"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "title": "사사키와 피짱 Season 2",
+   "note": "일본 10/7 방영 시작 · SILVER LINK.",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47453",
+     "when": "10/8"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "title": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+   "note": "일본 10/4 방영 시작 · Jumondou · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-05",
+   "title": "彼女の友達",
+   "note": "일본 10/5 방영 시작 · Quad · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-03",
+   "title": "#좀비를 찾습니다",
+   "note": "일본 10/3 방영 시작 · Studio Comet",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47290",
+     "when": "11/3"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "title": "마법기사 레이어스(2026)",
+   "note": "일본 10/7 방영 시작 · E&H Production",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47292",
+     "when": "11/25"
+    },
+    {
+     "name": "크런치롤",
+     "url": "https://www.crunchyroll.com/ko/series/GT00383994/magic-knight-rayearth-2026",
+     "when": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-10-11",
+   "title": "요자쿠라 일가의 대작전 제2기 part 2",
+   "note": "일본 10/11 방영 시작 · SILVER LINK.",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47468",
+     "when": "10/13"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "title": "TANK CHAIR-戦車椅子-",
+   "note": "일본 10/4 방영 시작 · POLYGON PICTURES · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-03",
+   "title": "幻想水滸伝",
+   "note": "일본 10/3 방영 시작 · KONAMI animation · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-03",
+   "title": "マロニエ王国の七人の騎士",
+   "note": "일본 10/3 방영 시작 · J.C.STAFF · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-06",
+   "title": "초능력 순경! 쵸죠 선배",
+   "note": "일본 10/6 방영 시작 · Arvo Animation",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47334",
+     "when": "10/7"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "title": "마법소녀 육성계획 RE:START",
+   "note": "일본 10/6 방영 시작 · SynergySP",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47284",
+     "when": "10/8"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-10",
+   "title": "恐怖コレクター",
+   "note": "일본 10/10 방영 시작 · Studio Palette · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-04",
+   "title": "아저씨는 귀여운 것을 좋아해",
+   "note": "일본 10/4 방영 시작 · LIDENFILMS",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47460",
+     "when": "10/5"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "title": "彼方から",
+   "note": "일본 10/5 방영 시작 · Studio DEEN · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-02",
+   "title": "蒼き伝承 ウェルシュ&シェーダー",
+   "note": "일본 10/2 방영 시작 · Studio Massket · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-03",
+   "title": "버텍스 포스",
+   "note": "일본 10/3 방영 시작 · Shogakukan Music & Digital Entertainment",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47287",
+     "when": "10/4"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-11",
+   "title": "다이아몬드 에이스 actII -Second Season- part 2",
+   "note": "일본 10/11 방영 시작 · OLM",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47467",
+     "when": "10/12"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "title": "테츠료! meet with 철도무스메",
+   "note": "일본 10/9 방영 시작 · East Fish Studio",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47294",
+     "when": "11/12"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "title": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
+   "note": "일본 10/8 방영 시작 · P.A.WORKS · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-04",
+   "title": "호텔 인휴먼즈 2기",
+   "note": "일본 10/4 방영 시작 · Bridge",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47295",
+     "when": "10/6 자막"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "title": "수왕무신 댄디바인",
+   "note": "일본 10/8 방영 시작 · LIDENFILMS",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47343",
+     "when": "10/9"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-14",
+   "title": "DARK MACHINE -The Animation-",
+   "note": "일본 10/14 방영 시작 · Production +h · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-02",
+   "title": "상처투성이 성녀로부터 복수를 담아 2기",
+   "note": "일본 10/2 방영 시작 · Imageworks Studio",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47346",
+     "when": "10/1"
+    }
+   ],
+   "short": true
+  },
+  {
+   "date": "2026-10-06",
+   "title": "Battle Spirits [Re] 絶界の空",
+   "note": "일본 10/6 방영 시작 · Bandai Namco Pictures · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-03",
+   "title": "ケロロ軍曹☆",
+   "note": "일본 10/3 방영 시작 · Bandai Namco Pictures · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-01",
+   "title": "신 테니스의 왕자 U-17 WORLD CUP 결승 멤버 결정전",
+   "note": "일본 10/1 방영 시작 · M.S.C",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47337",
+     "when": "10/1 자막"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "title": "마법의 자매 루루토리리 2쿨",
+   "note": "일본 10/4 방영 시작 · Studio Pierrot",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/45463",
+     "when": "11/11"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "title": "パンどろぼう",
+   "note": "일본 10/2 방영 시작 · Shin-Ei Animation · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-11-07",
+   "title": "カードファイト!! ヴァンガード Divinez 運命星戦編",
+   "note": "일본 11/7 방영 시작 · Kinema Citrus · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-05",
+   "title": "JKダークサモナーとデキ。。。。。。でいない!?",
+   "note": "일본 10/5 방영 시작 · Frontier Works · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-05",
+   "title": "彼女の友達 ミニアニメ劇場",
+   "note": "일본 10/5 방영 시작 · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-03",
+   "title": "しろたん",
+   "note": "일본 10/3 방영 시작 · Lesprit · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4"
+  },
+  {
+   "date": "2026-10-04",
+   "title": "ゆるゆる図鑑",
+   "note": "일본 10/4 방영 시작 · Imagica Infos · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-05",
+   "title": "ゆうさんち！from 遊ハち",
+   "note": "일본 10/5 방영 시작 · Fanworks · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-04",
+   "title": "タヌキとキツネ",
+   "note": "일본 10/4 방영 시작 · Akatsuki Media Studio · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-03",
+   "title": "ねずみくんのチョッキ (TV) 第2期",
+   "note": "일본 10/3 방영 시작 · Creadom8 · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-04",
+   "title": "ぷにるんず ぷに４",
+   "note": "일본 10/4 방영 시작 · OLM · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-04",
+   "title": "ポップパップポルターズ",
+   "note": "일본 10/4 방영 시작 · MOZU STUDIOS · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-02",
+   "title": "マゼンチュ",
+   "note": "일본 10/2 방영 시작 · Studio Nanahoshi · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-21",
+   "title": "ゲルぴよ 2",
+   "note": "일본 10/21 방영 시작 · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-01",
+   "title": "シルバニアファミリー フレアのカラフル・エブリデイ",
+   "note": "일본 10/1 방영 시작 · LandQ studios · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "short": true
+  },
+  {
+   "date": "2026-10-08",
+   "title": "전생했더니 검이었습니다 Ⅱ",
+   "note": "일본 10/8 방영 시작 · C2C",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47449",
+     "when": "10/1 선독점"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-03",
+   "title": "야생의 라스트 보스가 나타났다! 2기",
+   "note": "일본 10/3 방영 시작 · WAO World",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47329",
+     "when": "9/27 독점"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-03",
+   "title": "전생한 대성녀는 성녀임을 숨긴다",
+   "note": "일본 10/3 방영 시작 · Felix Film",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47319",
+     "when": "10/5"
+    },
+    {
+     "name": "크런치롤",
+     "url": "https://www.crunchyroll.com/ko/search?q=%EC%A0%84%EC%83%9D%ED%95%9C%20%EB%8C%80%EC%84%B1%EB%85%80",
+     "when": ""
+    }
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "title": "전생 고블린인데 질문 있어?",
+   "note": "일본 10/5 방영 시작 · Bakkka",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47332",
+     "when": "10/5 선독점"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "title": "매지컬★익스플로러",
+   "note": "일본 10/4 방영 시작 · White Fox",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47450",
+     "when": "10/4"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "title": "로멜리아 전기",
+   "note": "일본 10/5 방영 시작 · Atra",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47330",
+     "when": "10/4"
+    }
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "title": "템빨 ~아이템의 힘~",
+   "note": "일본 10/2 방영 시작 · J.C.Staff",
+   "theater": "",
+   "kind": "방영",
+   "q": "2026-4",
+   "watch": [
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47088",
+     "when": "10/3 자막"
+    },
+    {
+     "name": "라프텔",
+     "url": "https://laftel.net/item/47525",
+     "when": "10/4 더빙"
+    },
+    {
+     "name": "넷플릭스",
+     "url": "https://www.netflix.com/kr/title/82948047",
+     "when": ""
+    },
+    {
+     "name": "쿠팡플레이",
+     "url": "https://www.coupangplay.com/content/1a08d928-1d28-450a-aac5-cd4f958cff82",
+     "when": "크런치롤 패스"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "title": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
+   "note": "일본 1/10 방영 시작 · A-1 Pictures · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "シャングリラ・フロンティア 3rd season",
+   "note": "일본 1/10 방영 시작 · C2C · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "気になってる人が男じゃなかった",
+   "note": "일본 1/8 방영 시작 · CloverWorks · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-19",
+   "title": "사카모토 데이즈 2기",
+   "note": "일본 1/19 방영 시작 · TMS Entertainment · 국내 공개일 미정",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1",
+   "watch": [
+    {
+     "name": "넷플릭스",
+     "url": "https://www.netflix.com/kr/title/81663325",
+     "when": "작품 페이지"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "title": "世界最高の暗殺者、異世界貴族に転生する 2ndシーズン",
+   "note": "일본 1/6 방영 시작 · SILVER LINK. · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01",
+   "title": "SEKIRO: NO DEFEAT",
+   "note": "일본 1월 방영 예정 · Qzil.la · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "ワンパンマン 第3期第2クール",
+   "note": "일본 1/9 방영 시작 · J.C.STAFF · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-14",
+   "title": "狼と香辛料 MERCHANT MEETS THE WISE WOLF 2期",
+   "note": "일본 1/14 방영 시작 · Passione · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-05",
+   "title": "マリッジトキシン 第2期",
+   "note": "일본 1/5 방영 시작 · bones film · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "描くなるうえは",
+   "note": "일본 1/9 방영 시작 · ROLL2 · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "地雷なんですか？地原さん",
+   "note": "일본 1/8 방영 시작 · SynergySP · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01",
+   "title": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
+   "note": "일본 1월 방영 예정 · Millepensee · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01",
+   "title": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～ 第二幕",
+   "note": "일본 1월 방영 예정 · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "黒岩メダカに私の可愛いが通じない 第2期",
+   "note": "일본 1/6 방영 시작 · SynergySP · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01",
+   "title": "死して生きるSSS級ハンター",
+   "note": "일본 1월 방영 예정 · STUDIO fu · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "ひらやすみ",
+   "note": "일본 1/9 방영 시작 · Production +h · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-03",
+   "title": "姫騎士様のヒモ",
+   "note": "일본 1/3 방영 시작 · BLADE · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "아카네 이야기 2기",
+   "note": "일본 1/9 방영 시작 · ZEXCS · 국내 공개일 미정",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1",
+   "watch": [
+    {
+     "name": "넷플릭스",
+     "url": "https://www.netflix.com/kr/title/82701514",
+     "when": "작품 페이지"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "title": "ブレス",
+   "note": "일본 1/8 방영 시작 · A-1 Pictures · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "異世界マンチキン ―HP1のままで最強最速ダンジョン攻略―",
+   "note": "일본 1/8 방영 시작 · Durandal · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "ヒストリエ",
+   "note": "일본 1/9 방영 시작 · LIDENFILMS · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "결계사의 꽃 한 송이",
+   "note": "일본 1/6 방영 시작 · TROYCA · 국내 공개일 미정",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1",
+   "watch": [
+    {
+     "name": "넷플릭스",
+     "url": "https://www.netflix.com/kr/title/82036677",
+     "when": "작품 페이지"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "title": "スピリットサークル",
+   "note": "일본 12/27 방영 시작 · EOTA · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-04",
+   "title": "魔入りました！入間くん if Episode of 魔フィア",
+   "note": "일본 1/4 방영 시작 · Tatsunoko Production · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01",
+   "title": "一式さんは恋を知りたい。",
+   "note": "일본 1월 방영 예정 · Sakura Create · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "ムルシエラゴ",
+   "note": "일본 1/9 방영 시작 · Satelight · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+   "note": "일본 1/9 방영 시작 · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "ザ・ファブル 第2期",
+   "note": "일본 1/10 방영 시작 · Tezuka Productions · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-04",
+   "title": "雑用付与術師が自分の最強に気付くまで",
+   "note": "일본 1/4 방영 시작 · J.C.STAFF · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "電撃デイジー",
+   "note": "일본 1/9 방영 시작 · Studio DEEN · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
+   "note": "일본 1/1 방영 시작 · Studio Lings · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-04",
+   "title": "すだちの魔王城",
+   "note": "일본 1/4 방영 시작 · project No.9 · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-02",
+   "title": "ゾンビのあふれた世界で俺だけが襲われない",
+   "note": "일본 1/2 방영 시작 · Acca effe · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-12",
+   "title": "ジャイアントお嬢様",
+   "note": "일본 1/12 방영 시작 · Tatsunoko Production · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "欠けた月のメルセデス",
+   "note": "일본 1/10 방영 시작 · Teddy · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-07",
+   "title": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
+   "note": "일본 1/7 방영 시작 · Zero-G · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "風を継ぐもの",
+   "note": "일본 1/10 방영 시작 · Live2D Creative Studio · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-04",
+   "title": "同居している剣聖の女師匠が可愛すぎて毎日幸せです",
+   "note": "일본 1/4 방영 시작 · WolfsBane · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01",
+   "title": "茉莉花官吏伝",
+   "note": "일본 1월 방영 예정 · Maho Film · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "異世界転生騒動記",
+   "note": "일본 1/6 방영 시작 · Studio DEEN · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "真•侍伝 YAIBA 第二期",
+   "note": "일본 1/9 방영 시작 · WIT STUDIO · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
+   "note": "일본 1/8 방영 시작 · Studio Palette · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "傷口と包帯",
+   "note": "일본 1/10 방영 시작 · J.C.STAFF · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-04",
+   "title": "アラフォー賢者の異世界生活日記",
+   "note": "일본 1/4 방영 시작 · YANCHESTER · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01",
+   "title": "俺と悠兄！",
+   "note": "일본 1월 방영 예정 · Studio Hibari · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "ペンと手錠と事実婚",
+   "note": "일본 1/10 방영 시작 · EMT Squared · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "真の聖女である私は追放されました。だからこの国はもう終わりです",
+   "note": "일본 1/10 방영 시작 · Tsumugi Akita Anime Lab · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01",
+   "title": "アルカナディア",
+   "note": "일본 1월 방영 예정 · Yokohama Animation Lab · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-07",
+   "title": "虎鶫　－ＴＳＵＧＵＭＩ　ＰＲＯＪＥＣＴ－",
+   "note": "일본 1/7 방영 시작 · Akatsuki · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
+   "note": "일본 1/10 방영 시작 · Studio Massket · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-09",
+   "title": "悠久の愚者アズリーの、賢者のすゝめ",
+   "note": "일본 1/9 방영 시작 · Studio elle · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-11",
+   "title": "赤ずきん、旅の途中で死体と出会う。",
+   "note": "일본 1/11 방영 시작 · BENTEN Film · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
+   "note": "일본 1/10 방영 시작 · Sublimation · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-04",
+   "title": "はぐれアイドル 地獄変",
+   "note": "일본 1/4 방영 시작 · Raiose · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "ラーメン赤猫 其の二",
+   "note": "일본 1/10 방영 시작 · E&H Production · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-05",
+   "title": "メラ×デス 死神と僕の異常な恋",
+   "note": "일본 1/5 방영 시작 · Qzil.la · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-07",
+   "title": "カリスマ",
+   "note": "일본 1/7 방영 시작 · PIERROT FILMS · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01",
+   "title": "ファンたじっくプリキュア！",
+   "note": "일본 2027년 방영 예정(월 미정) · Toei Animation · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01",
+   "title": "鍋に弾丸を受けながら",
+   "note": "일본 1월 방영 예정 · J.C.STAFF · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "異世界道楽に飽きたら",
+   "note": "일본 1/8 방영 시작 · Imageworks Studio · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01",
+   "title": "アオハル・ワンスモア",
+   "note": "일본 1월 방영 예정 · Imageworks Studio · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-05",
+   "title": "新 美味しんぼ",
+   "note": "일본 1/5 방영 시작 · SynergySP · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "わんぱく！刀剣乱舞",
+   "note": "일본 1/6 방영 시작 · Fanworks · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1",
+   "short": true
+  },
+  {
+   "date": "2027-01-09",
+   "title": "カードファイト!! ヴァンガード ベールリフト",
+   "note": "일본 1/9 방영 시작 · Kinema Citrus · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01",
+   "title": "こまどり モフモフパレード",
+   "note": "일본 1월 방영 예정 · dwarf · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-07",
+   "title": "モブ顔令嬢～乙女ゲー世界の悪役令嬢に転生したのにどうしてこうなった～",
+   "note": "일본 1/7 방영 시작 · Imagica Infos · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-04",
+   "title": "ハルとゲン ～70歳、はじめての子育て～",
+   "note": "일본 1/4 방영 시작 · Imageworks Studio · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1",
+   "short": true
+  },
+  {
+   "date": "2027-01-10",
+   "title": "ペロペロ★スパ～クルズ",
+   "note": "일본 1/10 방영 시작 · Usagi.Ou · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1"
+  },
+  {
+   "date": "2027-01-10",
+   "title": "じょせまる",
+   "note": "일본 1/10 방영 시작 · Flow Entertainment · 국내 공개 미확인",
+   "theater": "",
+   "kind": "방영",
+   "q": "2027-1",
+   "short": true
   }
  ],
  "movies": [
