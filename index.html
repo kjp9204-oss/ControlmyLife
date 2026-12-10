@@ -204,6 +204,18 @@
   .home-board strong { font-size: 16px; }
   .home-board:last-child { grid-column: 1 / -1; }
 }
+
+/* 나의 리뷰 카드 · 집 8 · 2026-12-11 */
+.rc-chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}.rc-chip{border:1px solid #414147;border-radius:999px;padding:7px 14px;font-size:14px;color:#ccc;background:#0b0b0d;cursor:pointer}.rc-chip.on{background:#fa676d;border-color:#fa676d;color:#111;font-weight:700}.rc-chip small{opacity:.75;margin-left:5px}
+.rc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:6px}
+.rc{background:#0e0e11;border:1px solid #2c2c31;border-radius:8px;overflow:hidden;display:flex;flex-direction:column}.rc:hover{border-color:#fa676d}
+.rc-cv{position:relative;display:block}.rc-cv img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#202024}
+.rc-badge{position:absolute;top:10px;left:10px;font-size:12px;font-weight:700;padding:3px 9px;border-radius:4px}.rc-리뷰{background:#fa676d;color:#111}.rc-프리뷰{background:#2b2b31;color:#fff;border:1px solid #666}.rc-소식{background:#2b2b31;color:#9fd2ff;border:1px solid #3d5a73}
+.rc-bd{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}.rc-bd time{color:#888;font-size:12px}.rc-bd h3{margin:0;font-size:18px;line-height:1.35;overflow-wrap:anywhere}
+.rc-line{margin:6px 0 0;font-size:15px;color:#e6e6e6;line-height:1.55}.rc-stars{font-size:16px;color:#ffcc33}.rc-stars b{color:#eee;margin-left:6px;font-size:14px}
+.rc-btns{display:flex;gap:8px;margin-top:auto;padding-top:12px;flex-wrap:wrap}.rc-btn{font-size:13px;text-decoration:none;border:1px solid #414147;border-radius:5px;padding:7px 11px;color:#ddd}.rc-btn:hover{text-decoration:none;border-color:#aaa}.rc-btn.pri{background:#03c75a;border-color:#03c75a;color:#fff;font-weight:700}
+.rc-old{font-size:16px;color:#aaa;margin:34px 0 4px}
+@media(max-width:540px){.rc-grid{grid-template-columns:1fr 1fr;gap:10px}.rc-bd{padding:10px}.rc-bd h3{font-size:15px}.rc-line{font-size:13px}.rc-btn{padding:6px 8px;font-size:12px}}
 </style>
 </head>
 <body>
@@ -231,7 +243,7 @@
     <button class="category-cell" role="tab" data-v="concert"><strong>공연</strong><span class="nav-note">내한·관심<br>가수 공연<span class="cnt" id="n-concert"></span></span><img alt="" src="./assets/nav-hobby.png"></button>
     <button class="category-cell anime-cell" role="tab" data-v="anime"><strong>애니</strong><span class="nav-note">극장판·<br>방영 소식<span class="cnt" id="n-anime"></span></span><img alt="" src="./assets/images/naver/7399579f87e0d906acc31832.png"></button>
     <button class="category-cell" role="tab" data-v="movie"><strong>영화</strong><span class="nav-note">개봉·<br>재개봉<span class="cnt" id="n-movie"></span></span><img alt="" src="./assets/nav-daily.png"></button>
-    <button class="category-cell posts" role="tab" data-v="posts"><strong>지난 글</strong><span class="nav-note"><span class="cnt" id="n-posts"></span></span></button>
+    <button class="category-cell posts" role="tab" data-v="posts"><strong>나의 리뷰</strong><span class="nav-note"><span class="cnt" id="n-posts"></span></span></button>
   </nav>
 </header>
 <main id="view" class="news" tabindex="-1">
@@ -239,7 +251,7 @@
     <section class="home-section" aria-labelledby="latest-heading">
       <div class="home-heading">
         <h1 id="latest-heading">최근 글</h1>
-        <a class="home-archive" href="#posts">전체 글 보기 <span aria-hidden="true">→</span></a>
+        <a class="home-archive" href="#posts">나의 리뷰 전체 보기 <span aria-hidden="true">→</span></a>
       </div>
       <div id="home-articles" class="home-articles">
         <p class="empty" role="status">최근 글을 불러오는 중입니다.</p>
@@ -454,24 +466,66 @@ function start(){
       list.appendChild(card);
     });
   }
+  // 나의 리뷰 · C.C ControlMylife 집 8 · 2026-12-11 · 재필님 「카드 모양 그래, 한줄평은 간단히 알아서」
+  var MR={};
+  var RV_REV=/리뷰|후기|감상|완결|정주행|봤다|원작까지|몰아보기|권까지|화까지/;
+  var RV_PRE=/프리뷰|예고|미리 ?보|개봉 ?전|예매|내한|라인업|온다|돌아온다|공개된다|올라온다|개봉 ?예정|방영 ?예정|확정|발표|티저|상륙|오픈|열린다|찾아온다|D-\d|다가온다/;
+  var RV_NEWS=/소식|달력|신작 ?정리|편성|총정리|목록|일정|뉴스|결승|결과|월드컵|아시안게임|LCK|EWC|ASL|팝업|콜라보|페스티벌|전시|이벤트/;
+  var rkind='리뷰';
+  function postKind(p){var o=MR[p.id];if(o&&o.kind)return o.kind;var t=p.t;if(RV_REV.test(t))return '리뷰';if(RV_PRE.test(t))return '프리뷰';if(RV_NEWS.test(t))return '소식';return '리뷰';}
+  function cleanName(x){return x.replace(/^(넷플릭스에서 )?보기 전에 알아보는 (작품|이야기)\s*[—-]\s*/,'').replace(/\s*(애니 )?(후기|(?<!프)리뷰)(\s*[·—-].*)?$/,'').replace(/\s+[—|]\s.*$/,'').replace(/^[\s—\-–,·:|]+|[\s—\-–,·:|]+$/g,'').trim();}
+  function firstSentence(d){if(!d)return '';var m=/^(.{8,70}?[.!?])(\s|$)/.exec(d.trim());var x=m?m[1]:d.trim();return x.length>70?x.slice(0,68)+'…':x;}
+  var RV_EMO=/^[\p{Extended_Pictographic}️‍\s]+/u;
+  function splitTitle(p){
+    // 제목 형식이 시기마다 다름: 10/22~ 「작품 / 한 줄」, 9/1~10/21 「한 줄 / 작품」, 그 전 「한 줄 — '작품' / 설명」
+    var x=p.t.replace(RV_EMO,'').trim(),i=x.indexOf(' / '),a=i>=0?x.slice(0,i).trim():x,b=i>=0?x.slice(i+3).trim():'';
+    var qm=/[「《『'‘]([^」》』'’]{2,40})[」》』'’]/.exec(x),name,line;
+    if(i>=0&&p.d>='2026-10-22'){name=a;line=b;}
+    else if(i>=0&&p.d>='2026-09-01'){name=b;line=a;}
+    else if(qm){name=qm[1];line=a.replace(qm[0],'');}
+    else if(i>=0){name=a;line=b;}
+    else{var j=x.search(/\s[—|]\s?|\s-\s/);if(j>0){name=x.slice(0,j);line=x.slice(j);}else{name=x;line='';}}
+    name=cleanName(name)||x;line=line.replace(/^[\s—\-–,·:|]+|[\s—\-–,·:|]+$/g,'').trim();
+    if(line.length<8||line===name)line=firstSentence(p.description)||line;
+    return {name:name,line:line};
+  }
+  function reviewCard(p){
+    var k=postKind(p),o=MR[p.id]||{},st=splitTitle(p);
+    var card=el('article','rc');
+    var cv=el('a','rc-cv');cv.href='./'+p.u;
+    if(p.cover){var im=el('img');im.src='./'+p.cover;im.alt='';im.loading='lazy';im.decoding='async';cv.appendChild(im);}
+    cv.appendChild(el('span','rc-badge rc-'+k,k));card.appendChild(cv);
+    var bd=el('div','rc-bd');var tm=el('time',null,p.d.replace(/-/g,'.'));tm.dateTime=p.d;bd.appendChild(tm);
+    bd.appendChild(el('h3',null,o.name||st.name));
+    var line=o.line||st.line;if(line)bd.appendChild(el('p','rc-line',line));
+    if(k==='리뷰'&&typeof o.rating==='number'){var r=Math.max(0,Math.min(5,o.rating)),sr=el('div','rc-stars');sr.appendChild(el('span','on','★'.repeat(Math.floor(r))+(r%1>=.5?'½':'')));sr.appendChild(el('b',null,r.toFixed(1)));bd.appendChild(sr);}
+    var btns=el('div','rc-btns');btns.appendChild(link(p.source,'네이버 글 보기','rc-btn pri'));var rd=el('a','rc-btn','사이트에서 읽기');rd.href='./'+p.u;btns.appendChild(rd);bd.appendChild(btns);
+    card.appendChild(bd);return card;
+  }
   function renderPosts(v){
-    heading(v,'ARCHIVE','지난 글','그동안 쓴 문화·취미 글입니다. 사이트에 반영된 새 글에서 본문과 네이버 원문을 열 수 있습니다.');
-    var s=el('div','searchbar');var i=el('input');i.type='search';i.id='post-search';i.placeholder='제목으로 찾기 (예: 귀멸, 공연, 나루토)';i.value=q;i.setAttribute('aria-label','지난 글 제목 검색');s.appendChild(i);v.appendChild(s);
-    var box=el('div','post-list');v.appendChild(box);
-    function fill(){box.textContent='';var k=q.trim().toLowerCase();var rows=postRows.filter(function(p){return !k||p.t.toLowerCase().indexOf(k)>=0;});
-      if(!rows.length){box.appendChild(el('p','empty','찾는 제목이 없습니다.'));return;}
-      rows.forEach(function(p){
-        if(p.source){
-          var copy=el('article','post-copy');
-          var read=el('a','post-row');read.href='./'+p.u;
-          if(p.cover){var photo=el('img');photo.src='./'+p.cover;photo.alt='';photo.loading='lazy';photo.decoding='async';read.appendChild(photo);}
-          else{read.style.gridTemplateColumns='minmax(0,1fr)';}
-          var caption=el('span');var date=el('time',null,p.d.replace(/-/g,'.'));date.dateTime=p.d;
-          caption.appendChild(date);caption.appendChild(el('span','pt',p.t));read.appendChild(caption);
-          copy.appendChild(read);copy.appendChild(link(p.source,'네이버 원문','post-original'));box.appendChild(copy);return;
-        }
-        var a=link(p.u,null,'post-row');if(p.d){var tm=el('time',null,p.d.replace(/-/g,'.'));tm.dateTime=p.d;a.appendChild(tm);}else a.appendChild(el('span','site',p.r?'최근 글':'사이트 글'));a.appendChild(el('span','pt',p.t));var ar=el('span');ar.innerHTML=ARROW;a.appendChild(ar);box.appendChild(a);});}
-    i.addEventListener('input',function(){q=i.value;fill();});refreshPostList=fill;fill();
+    heading(v,'MY REVIEWS','나의 리뷰','직접 보고 듣고 읽은 작품을 한 줄로 남깁니다. 카드를 누르면 글로, 버튼을 누르면 네이버 원문으로 갑니다.');
+    var pub=publishedRows.slice(),pubIds=new Set(pub.map(function(p){return p.id;})),pubKeys=new Set(pub.map(function(p){return titleKey(p.t);}));
+    var pubSearch=new Set(pub.flatMap(function(p){return p.searchLinks||[];}));
+    var old=postRows.filter(function(p){if(p.source)return false;var m=/naver-(\d+)\.html/.exec(p.u)||[];var sid=sourceId(p.u)||m[1];return !(sid&&pubIds.has(sid))&&!pubKeys.has(titleKey(p.t))&&!pubSearch.has(p.u);});
+    var cnt={'리뷰':0,'프리뷰':0,'소식':0};pub.forEach(function(p){cnt[postKind(p)]++;});
+    var chips=el('div','rc-chips');
+    [['리뷰',cnt['리뷰']],['프리뷰',cnt['프리뷰']],['소식',cnt['소식']],['전체',pub.length+old.length]].forEach(function(c){
+      var b=el('button','rc-chip'+(rkind===c[0]?' on':''));b.type='button';b.appendChild(document.createTextNode(c[0]));b.appendChild(el('small',null,String(c[1])));
+      b.addEventListener('click',function(){rkind=c[0];chips.querySelectorAll('.rc-chip').forEach(function(x){x.classList.toggle('on',x===b);});fill();});chips.appendChild(b);});
+    v.appendChild(chips);
+    var s=el('div','searchbar');var i=el('input');i.type='search';i.id='post-search';i.placeholder='작품명으로 찾기 (예: 귀멸, 카구라바치, 공연)';i.value=q;i.setAttribute('aria-label','나의 리뷰 검색');s.appendChild(i);v.appendChild(s);
+    var grid=el('div','rc-grid');v.appendChild(grid);var box=el('div','post-list');v.appendChild(box);
+    function fill(){
+      grid.textContent='';box.textContent='';var k=q.trim().toLowerCase();
+      var hit=function(p){return !k||p.t.toLowerCase().indexOf(k)>=0;};
+      var rows=pub.filter(function(p){return hit(p)&&(rkind==='전체'||postKind(p)===rkind);});
+      rows.forEach(function(p){grid.appendChild(reviewCard(p));});
+      var olds=rkind==='전체'?old.filter(hit):[];
+      if(olds.length){box.appendChild(el('h2','rc-old',' 예전 글 · 네이버 검색으로 연결'));olds.forEach(function(p){var a=link(p.u,null,'post-row');if(p.d){var tm=el('time',null,p.d.replace(/-/g,'.'));tm.dateTime=p.d;a.appendChild(tm);}else a.appendChild(el('span','site',p.r?'최근 글':'사이트 글'));a.appendChild(el('span','pt',p.t));var ar=el('span');ar.innerHTML=ARROW;a.appendChild(ar);box.appendChild(a);});}
+      if(!rows.length&&!olds.length)grid.appendChild(el('p','empty','찾는 작품이 없습니다.'));
+    }
+    i.addEventListener('input',function(){q=i.value;fill();});fill();
+    refreshPostList=function(){if(view!=='posts')return;var y=window.scrollY;v.replaceChildren();renderPosts(v);window.scrollTo(0,y);};
   }
   var view='home';
   var home=document.getElementById('home-panel');
@@ -537,6 +591,7 @@ function start(){
     newsStatus='error';
     if(view!=='home'&&view!=='posts')render();
   });
+  loadJson('./data/my-reviews.json').then(function(d){MR=(d&&d.items)||{};if(refreshPostList)refreshPostList();}).catch(function(){});
   loadJson('./data/naver-posts.json').then(function(items){
     publishedRows=readPublishedPosts(items);
     showHomePosts('최근 글이 아직 없습니다.');
