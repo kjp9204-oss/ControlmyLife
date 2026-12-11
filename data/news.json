@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "concerts": [
   {
    "artist": "악뮤",
@@ -886,6 +886,19 @@
    "official": true
   },
   {
+   "artist": "로맨틱펀치",
+   "genre": "KPOP",
+   "title": "로맨틱펀치 단독공연 118번째 로맨틱파티-서울",
+   "venue": "사운드시티 라이브홀",
+   "date": "2026-12-25",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-12-11T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214493",
+   "checked": "2026-12-11",
+   "official": true
+  },
+  {
    "artist": "카즈미 타테이시 트리오",
    "genre": "JPOP",
    "title": "지브리, 재즈를 만나다 (부산)",
@@ -1390,6 +1403,19 @@
    "general": "2026-10-22T12:00",
    "url": "https://nol.yanolja.com/ticket/products/26015024",
    "checked": "2026-11-12",
+   "official": true
+  },
+  {
+   "artist": "전자양",
+   "genre": "KPOP",
+   "title": "신년불양(新年火羊): 2027 전자양 단독콘서트",
+   "venue": "KT&G 상상마당 라이브홀",
+   "date": "2027-01-17",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-12-16T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214498",
+   "checked": "2026-12-11",
    "official": true
   },
   {
