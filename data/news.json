@@ -1018,41 +1018,44 @@
   {
    "artist": "귀를 기울이면 필름 콘서트",
    "genre": "JPOP",
-   "title": "〈귀를 기울이면〉 필름 콘서트",
+   "title": "〈귀를 기울이면〉 필름 콘서트 (연기 · 새 일정 추후 발표)",
    "venue": "서울 롯데콘서트홀",
    "date": "2026-12-30",
    "time": "19:00",
    "presale": "",
    "general": "",
    "url": "https://nol.yanolja.com/ticket/products/26016032",
-   "checked": "2026-11-29",
-   "official": true
+   "checked": "2026-12-11",
+   "official": true,
+   "note": "NOL 공지: 제작·운영 사정으로 연기, 새 날짜는 추후 안내 (2026-12-11 확인)"
   },
   {
    "artist": "귀를 기울이면 필름 콘서트",
    "genre": "JPOP",
-   "title": "〈귀를 기울이면〉 필름 콘서트",
+   "title": "〈귀를 기울이면〉 필름 콘서트 (연기 · 새 일정 추후 발표)",
    "venue": "서울 롯데콘서트홀",
    "date": "2026-12-31",
    "time": "14:00",
    "presale": "",
    "general": "",
    "url": "https://nol.yanolja.com/ticket/products/26016032",
-   "checked": "2026-11-29",
-   "official": true
+   "checked": "2026-12-11",
+   "official": true,
+   "note": "NOL 공지: 제작·운영 사정으로 연기, 새 날짜는 추후 안내 (2026-12-11 확인)"
   },
   {
    "artist": "귀를 기울이면 필름 콘서트",
    "genre": "JPOP",
-   "title": "〈귀를 기울이면〉 필름 콘서트",
+   "title": "〈귀를 기울이면〉 필름 콘서트 (연기 · 새 일정 추후 발표)",
    "venue": "서울 롯데콘서트홀",
    "date": "2026-12-31",
    "time": "19:00",
    "presale": "",
    "general": "",
    "url": "https://nol.yanolja.com/ticket/products/26016032",
-   "checked": "2026-11-29",
-   "official": true
+   "checked": "2026-12-11",
+   "official": true,
+   "note": "NOL 공지: 제작·운영 사정으로 연기, 새 날짜는 추후 안내 (2026-12-11 확인)"
   },
   {
    "artist": "카운트다운 판타지",
@@ -4071,7 +4074,7 @@
   {
    "date": "2027-01-13",
    "title": "정가네",
-   "note": "감독 김지현 · 류승룡·박해준·옹성우 · 12월에서 개봉 변경",
+   "note": "감독 김지현 · 류승룡·박해준·옹성우 · 12/2에서 1/13로 변경 · 롯데엔터테인먼트",
    "theater": "",
    "kind": "개봉"
   },
@@ -4254,6 +4257,20 @@
    "date": "2027-01",
    "title": "제로 A.D.: 새로운 시대",
    "note": "짐 카비젤 헤로데 역",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "앵그리버드 3: 버드 아일랜드를 지켜라!",
+   "note": "레드가 아빠가 되는 가족 애니메이션 · 롯데엔터테인먼트",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
+   "date": "2027-01",
+   "title": "극장판 약사의 혼잣말: 망비의 비보",
+   "note": "원작자 휴우가 나츠 참여 오리지널 · 일본 12/11 개봉 · 국내 NEW 배급",
    "theater": "",
    "kind": "개봉"
   }
