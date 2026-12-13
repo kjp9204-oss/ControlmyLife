@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "concerts": [
   {
    "artist": "악뮤",
@@ -1396,6 +1396,32 @@
    "official": true
   },
   {
+   "artist": "Redoor",
+   "genre": "KPOP",
+   "title": "2027 First Track #1 [ Redoor ]",
+   "venue": "부산 벡스코 오디토리움",
+   "date": "2027-01-16",
+   "time": "14:00",
+   "presale": "",
+   "general": "2026-12-17T19:00",
+   "url": "https://www.ticketlink.co.kr/help/notice/66763",
+   "checked": "2026-12-14",
+   "official": true
+  },
+  {
+   "artist": "LUCY · N.Flying",
+   "genre": "KPOP",
+   "title": "2027 First Track #1 [ LUCY & N.Flying ]",
+   "venue": "부산 벡스코 오디토리움",
+   "date": "2027-01-16",
+   "time": "18:30",
+   "presale": "",
+   "general": "2026-12-17T19:00",
+   "url": "https://www.ticketlink.co.kr/help/notice/66764",
+   "checked": "2026-12-14",
+   "official": true
+  },
+  {
    "artist": "요네즈 켄시",
    "genre": "JPOP",
    "title": "요네즈 켄시 GHOST 월드 투어",
@@ -1419,6 +1445,32 @@
    "general": "2026-12-16T20:00",
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214498",
    "checked": "2026-12-11",
+   "official": true
+  },
+  {
+   "artist": "Redoor · N.Flying",
+   "genre": "KPOP",
+   "title": "2027 First Track #1 [ Redoor & N.Flying ]",
+   "venue": "부산 벡스코 오디토리움",
+   "date": "2027-01-17",
+   "time": "13:30",
+   "presale": "",
+   "general": "2026-12-17T20:00",
+   "url": "https://www.ticketlink.co.kr/help/notice/66765",
+   "checked": "2026-12-14",
+   "official": true
+  },
+  {
+   "artist": "AxMxP · LUCY",
+   "genre": "KPOP",
+   "title": "2027 First Track #1 [ AxMxP & LUCY ]",
+   "venue": "부산 벡스코 오디토리움",
+   "date": "2027-01-17",
+   "time": "18:30",
+   "presale": "",
+   "general": "2026-12-17T20:00",
+   "url": "https://www.ticketlink.co.kr/help/notice/66766",
+   "checked": "2026-12-14",
    "official": true
   },
   {
@@ -1747,6 +1799,19 @@
    "official": true
   },
   {
+   "artist": "셰본",
+   "genre": "JPOP",
+   "title": "Chevon pre. Yoshinani ~ GAIDEN ~ 2027 in Seoul (게스트 쏜애플)",
+   "venue": "서울 YES24 라이브홀",
+   "date": "2027-02-20",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-12-22T18:00",
+   "url": "https://m.ticket.yes24.com/Notice/18943",
+   "checked": "2026-12-14",
+   "official": true
+  },
+  {
    "artist": "신세이 카맛테쨩",
    "genre": "JPOP",
    "title": "Shinsei Kamattechan Extra Live in Seoul 「17세의 처방전」",
@@ -1861,6 +1926,32 @@
    "general": "2026-10-26T12:00",
    "url": "https://nol.yanolja.com/ticket/products/26015072",
    "checked": "2026-11-22",
+   "official": true
+  },
+  {
+   "artist": "미나미",
+   "genre": "JPOP",
+   "title": "Minami (美波) Timesick Traveler 2027 in Seoul",
+   "venue": "서울 YES24 라이브홀",
+   "date": "2027-03-27",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-12-16T18:00",
+   "url": "https://ticket.yes24.com/Perf/61530",
+   "checked": "2026-12-14",
+   "official": true
+  },
+  {
+   "artist": "미나미",
+   "genre": "JPOP",
+   "title": "Minami (美波) Timesick Traveler 2027 in Seoul",
+   "venue": "서울 YES24 라이브홀",
+   "date": "2027-03-28",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-12-16T18:00",
+   "url": "https://ticket.yes24.com/Perf/61530",
+   "checked": "2026-12-14",
    "official": true
   },
   {
