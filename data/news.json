@@ -1422,6 +1422,19 @@
    "official": true
   },
   {
+   "artist": "THE SOLUTIONS",
+   "genre": "KPOP",
+   "title": "THE SOLUTIONS 콘서트 ‘Hyperscope’",
+   "venue": "서울 NOL 씨어터 합정 동양생명홀",
+   "date": "2027-01-16",
+   "time": "18:00",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26016345",
+   "checked": "2026-12-14",
+   "official": true
+  },
+  {
    "artist": "요네즈 켄시",
    "genre": "JPOP",
    "title": "요네즈 켄시 GHOST 월드 투어",
@@ -1470,6 +1483,19 @@
    "presale": "",
    "general": "2026-12-17T20:00",
    "url": "https://www.ticketlink.co.kr/help/notice/66766",
+   "checked": "2026-12-14",
+   "official": true
+  },
+  {
+   "artist": "THE SOLUTIONS",
+   "genre": "KPOP",
+   "title": "THE SOLUTIONS 콘서트 ‘Hyperscope’",
+   "venue": "서울 NOL 씨어터 합정 동양생명홀",
+   "date": "2027-01-17",
+   "time": "16:00",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26016345",
    "checked": "2026-12-14",
    "official": true
   },
@@ -4312,6 +4338,13 @@
    "date": "2026-12-30",
    "title": "실연당한 사람들을 위한 일곱 시 조찬모임",
    "note": "감독 임선애 · 수지·이진욱",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "그래도, 사랑해.",
+   "note": "감독 김준석",
    "theater": "",
    "kind": "개봉"
   },
