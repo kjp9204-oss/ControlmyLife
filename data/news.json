@@ -1552,6 +1552,32 @@
    "official": true
   },
   {
+   "artist": "터치드",
+   "genre": "KPOP",
+   "title": "터치드(TOUCHED) 콘서트 'HIGHLIGHT Ⅴ'",
+   "venue": "서울 고려대학교 화정체육관",
+   "date": "2027-01-23",
+   "time": "18:00",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26016043",
+   "checked": "2026-12-15",
+   "official": true
+  },
+  {
+   "artist": "터치드",
+   "genre": "KPOP",
+   "title": "터치드(TOUCHED) 콘서트 'HIGHLIGHT Ⅴ'",
+   "venue": "서울 고려대학교 화정체육관",
+   "date": "2027-01-24",
+   "time": "17:00",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26016043",
+   "checked": "2026-12-15",
+   "official": true
+  },
+  {
    "artist": "마룬5",
    "genre": "POP",
    "title": "Maroon 5 Asia 2027 in Seoul",
@@ -4309,6 +4335,20 @@
    "kind": "개봉"
   },
   {
+   "date": "2027-01-13",
+   "title": "웨어울프",
+   "note": "감독 로버트 에거스",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
+   "date": "2027-01-13",
+   "title": "청춘 돼지는 디어 프렌드의 꿈을 꾸지 않는다",
+   "note": "12/4~6 특별상영에 이은 국내 정식 개봉",
+   "theater": "메가박스",
+   "kind": "개봉"
+  },
+  {
    "date": "2027-01",
    "title": "고딩형사",
    "note": "윤경호·김혜윤",
@@ -4428,6 +4468,13 @@
    "kind": "개봉"
   },
   {
+   "date": "2026-12-16",
+   "title": "마우스",
+   "note": "감독 알렉스 톰프슨·켈리 오설리반 · 배급 엠엔엠인터내셔널",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
    "date": "2026-12-30",
    "title": "신병 더 무비: 군병원에 귀신이 산다",
    "note": "군병원 호러 코미디",
@@ -4445,6 +4492,13 @@
    "date": "2026-12-30",
    "title": "그래도, 사랑해.",
    "note": "감독 김준석",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
+   "date": "2027-01-01",
+   "title": "뽀로로 극장판 하늘도시 대모험",
+   "note": "감독 윤제완 · 배급 NEW",
    "theater": "",
    "kind": "개봉"
   },
