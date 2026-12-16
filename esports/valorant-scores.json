@@ -1,6 +1,56 @@
 {
-  "checked": "2026-12-05",
+  "checked": "2026-12-16",
   "matches": [
+    {
+      "id": "kr-q-gf-20261206",
+      "date": "2026-12-06",
+      "event": "2027 VCT 퍼시픽 킥오프 한국 예선 · 결승",
+      "team1": {
+        "id": "varrel",
+        "name": "바렐",
+        "score": 3
+      },
+      "team2": {
+        "id": "ns",
+        "name": "농심 레드포스",
+        "score": 1
+      },
+      "sources": [
+        {
+          "label": "결승 결과 · Inven Global",
+          "url": "https://invenglobal.com/articles/29640/varrel-qualifies-for-vct-kickoff-with-korea-qualifier-victory"
+        },
+        {
+          "label": "결승 결과 · Dot Esports",
+          "url": "https://dotesports.com/general/news/varrel-beats-nongshim-vct-pacific-korea-qualifier"
+        }
+      ]
+    },
+    {
+      "id": "kr-q-lbf-20261205",
+      "date": "2026-12-05",
+      "event": "2027 VCT 퍼시픽 킥오프 한국 예선 · 패자조 결승",
+      "team1": {
+        "id": "varrel",
+        "name": "바렐",
+        "score": 3
+      },
+      "team2": {
+        "id": "noa",
+        "name": "Not Outdone Anywhere",
+        "score": 0
+      },
+      "sources": [
+        {
+          "label": "결승 결과 · Inven Global",
+          "url": "https://invenglobal.com/articles/29640/varrel-qualifies-for-vct-kickoff-with-korea-qualifier-victory"
+        },
+        {
+          "label": "결승 결과 · Dot Esports",
+          "url": "https://dotesports.com/general/news/varrel-beats-nongshim-vct-pacific-korea-qualifier"
+        }
+      ]
+    },
     {
       "id": "vlr-795641",
       "date": "2026-12-04",

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-16",
   "teams": [
     {
       "id": "lol-bnk-fearx-2027",
@@ -793,10 +793,12 @@
       "id": "lol-geng-2027",
       "game": "lol",
       "name": "Gen.G",
-      "scope": "LCK 2027 · 구단 영입 발표 선수 3명·구단 발표 코치 2명",
+      "scope": "LCK 2027 · 선수 5명(영입 3명·잔류 2명)·구단 발표 코치 2명",
       "players": [
         "Siwoo",
         "Sharvel",
+        "Chovy",
+        "Ruler",
         "Cloud"
       ],
       "sources": [
@@ -819,6 +821,14 @@
         {
           "label": "Nova 코치 잔류 구단 발표",
           "url": "https://x.com/GenG/status/2128066663207653532"
+        },
+        {
+          "label": "2027 로스터 완성 보도 · Insider Gaming",
+          "url": "https://insider-gaming.com/gen-g-announces-lck-2027-roster-with-siwoo-sharvel-and-cloud/"
+        },
+        {
+          "label": "2027 LCK 10개 팀 최종 로스터 · 인사이트",
+          "url": "https://www.insight.co.kr/news/582783"
         }
       ],
       "staff": [
@@ -830,16 +840,25 @@
           "handle": "Nova",
           "role": "코치"
         }
-      ]
+      ],
+      "playerRoles": {
+        "Siwoo": "탑",
+        "Sharvel": "정글",
+        "Chovy": "미드",
+        "Ruler": "원딜",
+        "Cloud": "서포터"
+      }
     },
     {
       "id": "lol-hle-2027",
       "game": "lol",
       "name": "한화생명e스포츠",
-      "scope": "LCK 2027 · 구단 영입 발표 선수 3명",
+      "scope": "LCK 2027 · 선수 5명(영입 3명·계약 유지 2명)",
       "players": [
         "Kiin",
         "Canyon",
+        "Zeka",
+        "Gumayusi",
         "Career"
       ],
       "sources": [
@@ -854,11 +873,53 @@
         {
           "label": "Career 영입 구단 발표",
           "url": "https://x.com/HLEofficial/status/2126588934419583250"
+        },
+        {
+          "label": "2027 로스터 완성 보도 · Strafe",
+          "url": "https://www.strafe.com/news/read/hanwha-life-esports-signs-career-to-complete-2027-lck-roster/"
+        },
+        {
+          "label": "Zeka·Gumayusi 2027년까지 계약 · Sheep Esports",
+          "url": "https://www.sheepesports.com/us/articles/sources-canyon-expected-to-join-hle-for-lck-2027/en"
         }
       ],
       "playerRoles": {
+        "Kiin": "탑",
+        "Canyon": "정글",
+        "Zeka": "미드",
+        "Gumayusi": "원딜",
         "Career": "서포터"
       }
+    },
+    {
+      "id": "lol-krx-2027",
+      "game": "lol",
+      "name": "키움 DRX",
+      "scope": "LCK 2027 · 구단 발표 선수 5명(12/4 공식 방송)",
+      "players": [
+        "Haetae",
+        "Lucid",
+        "Scout",
+        "Viper",
+        "Duro"
+      ],
+      "playerRoles": {
+        "Haetae": "탑",
+        "Lucid": "정글",
+        "Scout": "미드",
+        "Viper": "원딜",
+        "Duro": "서포터"
+      },
+      "sources": [
+        {
+          "label": "2027 로스터 발표 보도 · 게임메카",
+          "url": "https://www.gamemeca.com/view.php?gid=1784917"
+        },
+        {
+          "label": "2027 로스터 발표 보도 · Inven Global",
+          "url": "https://www.invenglobal.com/articles/29576/kiwoom-drx-announces-signing-of-five-players-including-viper-and-scout"
+        }
+      ]
     },
     {
       "id": "val-full-sense-2027",
