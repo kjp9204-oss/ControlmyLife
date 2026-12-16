@@ -1149,6 +1149,19 @@
    "official": true
   },
   {
+   "artist": "롤링쿼츠 · 크록티칼",
+   "genre": "KPOP",
+   "title": "Rolling Quartz × ChRocktikal 〈ONE LOUD NEW YEAR〉",
+   "venue": "서울 KT&G 상상마당 홍대 라이브홀",
+   "date": "2027-01-02",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-12-16T18:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214527",
+   "checked": "2026-12-16",
+   "official": true
+  },
+  {
    "artist": "악뮤",
    "genre": "KPOP",
    "title": "2026 AKMU CONCERT 소문의 낙원 ENCORE",
@@ -1198,6 +1211,19 @@
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214452",
    "presale": "",
    "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "해서웨이",
+   "genre": "KPOP",
+   "title": "해서웨이 새해 단독공연 [Departure] : 서울",
+   "venue": "서울 KT&G 상상마당 홍대 라이브홀",
+   "date": "2027-01-08",
+   "time": "20:00",
+   "presale": "",
+   "general": "2026-12-16T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214488",
+   "checked": "2026-12-16",
    "official": true
   },
   {
@@ -4479,6 +4505,13 @@
    "date": "2026-12-16",
    "title": "마우스",
    "note": "감독 알렉스 톰프슨·켈리 오설리반 · 배급 엠엔엠인터내셔널",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
+   "date": "2026-12-23",
+   "title": "미망교실",
+   "note": "감독 서은영 · 배급 무브먼트",
    "theater": "",
    "kind": "개봉"
   },
