@@ -1591,6 +1591,19 @@
    "official": true
   },
   {
+   "artist": "히미츠",
+   "genre": "KPOP",
+   "title": "히미츠 단독 콘서트 'HAPPY NEW DISCO' : 롤링 32주년 기념공연",
+   "venue": "서울 롤링홀",
+   "date": "2027-01-23",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-12-22T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214530",
+   "checked": "2026-12-16",
+   "official": true
+  },
+  {
    "artist": "터치드",
    "genre": "KPOP",
    "title": "터치드(TOUCHED) 콘서트 'HIGHLIGHT Ⅴ'",
@@ -1614,6 +1627,19 @@
    "general": "2026-08-14T12:00",
    "url": "https://nol.yanolja.com/ticket/products/26011315",
    "checked": "2026-11-21",
+   "official": true
+  },
+  {
+   "artist": "kanekoayano",
+   "genre": "JPOP",
+   "title": "kanekoayano Live in Seoul 2027",
+   "venue": "서울 무신사 개러지",
+   "date": "2027-01-27",
+   "time": "20:00",
+   "presale": "",
+   "general": "2026-12-17T14:00",
+   "url": "https://nol.yanolja.com/ticket/products/26017705",
+   "checked": "2026-12-16",
    "official": true
   },
   {
@@ -1666,6 +1692,19 @@
    "general": "2026-12-02T12:00",
    "url": "https://nol.yanolja.com/ticket/products/26016908",
    "checked": "2026-12-01",
+   "official": true
+  },
+  {
+   "artist": "안다영",
+   "genre": "KPOP",
+   "title": "안다영 단독콘서트 〈카르마의 활이 여기 있다〉",
+   "venue": "서울 벨르(Vel.R)",
+   "date": "2027-01-30",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-12-17T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214534",
+   "checked": "2026-12-16",
    "official": true
   },
   {
@@ -4533,6 +4572,13 @@
    "date": "2026-12-30",
    "title": "그래도, 사랑해.",
    "note": "감독 김준석",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "겨울날들",
+   "note": "감독 최승우 · 배급 시네마토그래프",
    "theater": "",
    "kind": "개봉"
   },
