@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-19",
  "concerts": [
   {
    "artist": "악뮤",
@@ -1474,6 +1474,19 @@
    "official": true
   },
   {
+   "artist": "김승주 · 나상현씨밴드 · 데카당 · Blue is Not Blue · can't be blue · Nyteh · Peach Truck Hijackers",
+   "genre": "KPOP",
+   "title": "현대카드 Curated 111 새해맞이 쿵쿵쿵",
+   "venue": "서울 현대카드 언더스테이지",
+   "date": "2027-01-16",
+   "time": "14:00",
+   "presale": "",
+   "general": "2026-12-23T20:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214554",
+   "checked": "2026-12-19",
+   "official": true
+  },
+  {
    "artist": "요네즈 켄시",
    "genre": "JPOP",
    "title": "요네즈 켄시 GHOST 월드 투어",
@@ -1773,6 +1786,19 @@
    "official": true
   },
   {
+   "artist": "피노키오 · K2 김성면",
+   "genre": "KPOP",
+   "title": "2027 피노키오 동행 콘서트",
+   "venue": "서울 서초문화예술회관 아트홀",
+   "date": "2027-02-12",
+   "time": "19:00",
+   "presale": "",
+   "general": "",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214533",
+   "checked": "2026-12-19",
+   "official": true
+  },
+  {
    "artist": "아이돌리쉬 세븐",
    "genre": "JPOP",
    "title": "IDOLiSH7 VISIBLIVE TOUR “4WARD JOURNEY” in SEOUL",
@@ -1965,6 +1991,19 @@
    "general": "2026-12-11T18:00",
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214468",
    "checked": "2026-12-10",
+   "official": true
+  },
+  {
+   "artist": "아오이 에일",
+   "genre": "JPOP",
+   "title": "AoiEir LIVE TOUR 2026-2027 \"UNBOUND\" IN SEOUL",
+   "venue": "서울 YES24 원더로크홀",
+   "date": "2027-02-21",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-12-21T13:00",
+   "url": "https://m.ticket.yes24.com/Notice/Detail.aspx?bid=19006",
+   "checked": "2026-12-19",
    "official": true
   },
   {
