@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-22",
+  "updatedAt": "2026-12-21",
   "pending": [],
   "scope": "한국 개최 공연·티켓 일정",
   "publicationStatus": "PUBLISHED",
@@ -294,6 +294,28 @@
       "aliases": [
         "찰리푸스",
         "Charlie Puth"
+      ],
+      "identityStatus": "user_named"
+    },
+    {
+      "id": "zutomayo",
+      "name": "즛토마요",
+      "genre": "JPOP",
+      "aliases": [
+        "ZUTOMAYO",
+        "ずっと真夜中でいいのに。",
+        "즈토마요",
+        "ずとまよ"
+      ],
+      "identityStatus": "user_named"
+    },
+    {
+      "id": "natori",
+      "name": "나토리",
+      "genre": "JPOP",
+      "aliases": [
+        "natori",
+        "なとり"
       ],
       "identityStatus": "user_named"
     }
@@ -861,6 +883,19 @@
         "ticketNote": "공식 예매 상품에서 추가 회차의 공연 일시를 확인했습니다. 추가 회차별 예매 오픈 시각은 공식 원문 대조가 더 필요합니다."
       }
     ],
-    "watchNotes": []
+    "watchNotes": [
+      {
+        "artist": "즛토마요(ZUTOMAYO)",
+        "text": "주목 · 다음 내한은 아직 발표 전입니다(12월 21일 확인). 마지막 단독 내한은 2026년 3월 14~15일 서울 고려대학교 화정체육관이었고, 2026 사운드플래닛페스티벌 라인업에도 이름을 올렸습니다. 발표가 나오면 바로 올립니다. 최근 공식 영상 「メディアノーチェ(百鬼夜行)」는 기간 한정 공개입니다.",
+        "reportUrl": "https://www.heraldk.com/article/2026011216520104937",
+        "checkedAt": "2026-12-21"
+      },
+      {
+        "artist": "나토리(natori)",
+        "text": "주목 · 다음 내한은 아직 발표 전입니다(12월 21일 확인). 2025년 11월 첫 내한(예스24 라이브홀)에 이어 2026년 7월 서울 올림픽공원 올림픽홀에서 두 번째 단독 공연을 열었습니다. 발표가 나오면 바로 올립니다.",
+        "reportUrl": "https://enews.imbc.com/News/RetrieveNewsInfo/512047",
+        "checkedAt": "2026-12-21"
+      }
+    ]
   }
 }
