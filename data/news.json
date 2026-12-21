@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-21",
  "concerts": [
   {
    "artist": "악뮤",
@@ -1305,6 +1305,19 @@
    "official": true
   },
   {
+   "artist": "에자키 아야타케 · 전진희",
+   "genre": "JPOP",
+   "title": "strangers club vol.8 - 에자키 아야타케 & 전진희",
+   "venue": "서보아트스페이스 보이드홀",
+   "date": "2027-01-10",
+   "time": "18:00",
+   "presale": "",
+   "general": "",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214550",
+   "checked": "2026-12-21",
+   "official": true
+  },
+  {
    "artist": "러블리서머짱",
    "genre": "JPOP",
    "title": "Lovely Summer Chan 「LSC 10th Anniversary GIG tour」 Live in Seoul",
@@ -1344,6 +1357,19 @@
    "official": true
   },
   {
+   "artist": "장키키",
+   "genre": "KPOP",
+   "title": "먼데이프로젝트 IN 라이브클럽 [장키키 단독 콘서트]",
+   "venue": "공상온도",
+   "date": "2027-01-14",
+   "time": "20:00",
+   "presale": "",
+   "general": "2026-12-23T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13518",
+   "checked": "2026-12-21",
+   "official": true
+  },
+  {
    "artist": "혁오",
    "genre": "KPOP",
    "title": "혁오 [33] TOUR · 서울 추가 회차",
@@ -1380,6 +1406,45 @@
    "general": "",
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214266",
    "checked": "2026-11-29",
+   "official": true
+  },
+  {
+   "artist": "다다다",
+   "genre": "KPOP",
+   "title": "다다다 단독 공연 ‘Freddie Extended ver. 살아있음을 느끼는 순간’ · 춘천",
+   "venue": "KT&G 상상마당 춘천 아트센터 사운드홀",
+   "date": "2027-01-16",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-12-22T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13523",
+   "checked": "2026-12-21",
+   "official": true
+  },
+  {
+   "artist": "오아",
+   "genre": "KPOP",
+   "title": "숲세권 라이브 : 오아 단독 공연 〈달맞이꽃〉",
+   "venue": "숲세권 라이브 카인드스퀘어점",
+   "date": "2027-01-16",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-12-24T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13526",
+   "checked": "2026-12-21",
+   "official": true
+  },
+  {
+   "artist": "HYPNOSIS THERAPY · 럼킥스 · Alex Wilcox",
+   "genre": "KPOP",
+   "title": "MUSHROOM HOUSE : SYNC - 서울",
+   "venue": "신촌 베이비돌",
+   "date": "2027-01-16",
+   "time": "19:00",
+   "presale": "",
+   "general": "",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214553",
+   "checked": "2026-12-21",
    "official": true
   },
   {
@@ -1549,6 +1614,32 @@
    "general": "",
    "url": "https://nol.yanolja.com/ticket/products/26016345",
    "checked": "2026-12-14",
+   "official": true
+  },
+  {
+   "artist": "다다다",
+   "genre": "KPOP",
+   "title": "다다다 단독 공연 ‘Freddie Extended ver. 살아있음을 느끼는 순간’ · 춘천",
+   "venue": "KT&G 상상마당 춘천 아트센터 사운드홀",
+   "date": "2027-01-17",
+   "time": "16:00",
+   "presale": "",
+   "general": "2026-12-22T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13523",
+   "checked": "2026-12-21",
+   "official": true
+  },
+  {
+   "artist": "2Z",
+   "genre": "KPOP",
+   "title": "2027 2Z(투지) 10th EP [Being] 앨범 발매 기념 콘서트 [환복]",
+   "venue": "얼라이브홀",
+   "date": "2027-01-18",
+   "time": "20:00",
+   "presale": "",
+   "general": "",
+   "url": "https://www.ticketlink.co.kr/help/notice/66825",
+   "checked": "2026-12-21",
    "official": true
   },
   {
@@ -1796,6 +1887,19 @@
    "general": "",
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214533",
    "checked": "2026-12-19",
+   "official": true
+  },
+  {
+   "artist": "언더스코어스",
+   "genre": "POP",
+   "title": "언더스코어스 첫 내한공연",
+   "venue": "무신사 개러지",
+   "date": "2027-02-12",
+   "time": "",
+   "presale": "2026-12-18T10:00",
+   "general": "2026-12-21T10:00",
+   "url": "https://nol.yanolja.com/ticket/products/26017828",
+   "checked": "2026-12-21",
    "official": true
   },
   {
@@ -4662,7 +4766,7 @@
    "kind": "재개봉"
   },
   {
-   "date": "2026-12",
+   "date": "2026-12-23",
    "title": "지우러 가는 길",
    "note": "감독 유재인 · 심수빈·이지원 · 12월 말 개봉 · 배급 트리플픽쳐스",
    "theater": "",
@@ -4714,6 +4818,13 @@
    "date": "2027-01",
    "title": "극장판 약사의 혼잣말: 망비의 비보",
    "note": "원작자 휴우가 나츠 참여 오리지널 · 일본 12/11 개봉 · 국내 NEW 배급",
+   "theater": "",
+   "kind": "개봉"
+  },
+  {
+   "date": "2027-01-06",
+   "title": "젠플루언서",
+   "note": "현해리 감독 · 배윤경 1인 2역 버추얼 스릴러",
    "theater": "",
    "kind": "개봉"
   }
