@@ -1,6 +1,156 @@
 {
-  "checked": "2026-12-16",
+  "checked": "2026-12-22",
   "matches": [
+    {
+      "id": "vlr-799232",
+      "date": "2026-12-20",
+      "event": "2026 GES ASIA 발로란트 · 한국 vs 아시아 · 2일 차",
+      "team1": {
+        "id": "ns",
+        "name": "농심 레드포스",
+        "score": 2
+      },
+      "team2": {
+        "id": "qt-dig",
+        "name": "QT DIG∞",
+        "score": 0
+      },
+      "sources": [
+        {
+          "label": "경기 결과 · VLR",
+          "url": "https://vlr.gg/799232"
+        },
+        {
+          "label": "경기 결과 · Hotspawn",
+          "url": "https://www.hotspawn.com/valorant/news/100-thieves-sen-city-classic-gen-g-ges-asia"
+        }
+      ]
+    },
+    {
+      "id": "vlr-799231",
+      "date": "2026-12-20",
+      "event": "2026 GES ASIA 발로란트 · 한국 vs 아시아 · 2일 차",
+      "team1": {
+        "id": "geng",
+        "name": "Gen.G",
+        "score": 2
+      },
+      "team2": {
+        "id": "rrq",
+        "name": "Rex Regum Qeon",
+        "score": 1
+      },
+      "sources": [
+        {
+          "label": "경기 결과 · VLR",
+          "url": "https://www.vlr.gg/799231"
+        },
+        {
+          "label": "경기 결과 · Hotspawn",
+          "url": "https://www.hotspawn.com/valorant/news/100-thieves-sen-city-classic-gen-g-ges-asia"
+        }
+      ]
+    },
+    {
+      "id": "ges-asia-d1-ns-rrq-20261219",
+      "date": "2026-12-19",
+      "event": "2026 GES ASIA 발로란트 · 한국 vs 아시아 · 1일 차",
+      "team1": {
+        "id": "ns",
+        "name": "농심 레드포스",
+        "score": 1
+      },
+      "team2": {
+        "id": "rrq",
+        "name": "Rex Regum Qeon",
+        "score": 2
+      },
+      "sources": [
+        {
+          "label": "경기 결과 · VLR",
+          "url": "https://www.vlr.gg/event/3258/gwangju-esports-series-asia-2026"
+        },
+        {
+          "label": "경기 결과 · Hotspawn",
+          "url": "https://www.hotspawn.com/valorant/news/100-thieves-sen-city-classic-gen-g-ges-asia"
+        }
+      ]
+    },
+    {
+      "id": "jp-q-gf-20261212",
+      "date": "2026-12-12",
+      "event": "2027 VCT 퍼시픽 킥오프 일본 예선 · 결승",
+      "team1": {
+        "id": "qt-dig",
+        "name": "QT DIG∞",
+        "score": 3
+      },
+      "team2": {
+        "id": "murash-gaming",
+        "name": "MURASH GAMING",
+        "score": 0
+      },
+      "sources": [
+        {
+          "label": "결승 결과 · 電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261212h"
+        },
+        {
+          "label": "대진 결과 · STRAFE",
+          "url": "https://www.strafe.com/event/2027-vct-pacific-kickoff-japan-quarter-playoffs-86070c/"
+        }
+      ]
+    },
+    {
+      "id": "jp-q-lbf-20261211",
+      "date": "2026-12-11",
+      "event": "2027 VCT 퍼시픽 킥오프 일본 예선 · 패자조 결승",
+      "team1": {
+        "id": "murash-gaming",
+        "name": "MURASH GAMING",
+        "score": 2
+      },
+      "team2": {
+        "id": "scarz",
+        "name": "SCARZ",
+        "score": 0
+      },
+      "sources": [
+        {
+          "label": "결승 결과 · 電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261212h"
+        },
+        {
+          "label": "대진 결과 · STRAFE",
+          "url": "https://www.strafe.com/event/2027-vct-pacific-kickoff-japan-quarter-playoffs-86070c/"
+        }
+      ]
+    },
+    {
+      "id": "jp-q-ubf-20261211",
+      "date": "2026-12-11",
+      "event": "2027 VCT 퍼시픽 킥오프 일본 예선 · 승자조 결승",
+      "team1": {
+        "id": "qt-dig",
+        "name": "QT DIG∞",
+        "score": 2
+      },
+      "team2": {
+        "id": "murash-gaming",
+        "name": "MURASH GAMING",
+        "score": 0
+      },
+      "sources": [
+        {
+          "label": "결승 결과 · 電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261212h"
+        },
+        {
+          "label": "대진 결과 · STRAFE",
+          "url": "https://www.strafe.com/event/2027-vct-pacific-kickoff-japan-quarter-playoffs-86070c/"
+        }
+      ]
+    },
     {
       "id": "kr-q-gf-20261206",
       "date": "2026-12-06",

@@ -1,5 +1,5 @@
 {
-  "checked": "2026.12.16",
+  "checked": "2026.12.22",
   "events": [
     {
       "id": "pubgm-asian-games",
@@ -271,7 +271,7 @@
       "end": "2026-12-13",
       "region": "global",
       "location": "싱가포르 · 플레이오프는 싱가포르 인도어 스타디움",
-      "note": "스위스 스테이지 1은 11/24~27, 스테이지 2는 11/28~12/1, 스테이지 3은 12/2~6입니다. 현장 관람 플레이오프는 12/10~13입니다.",
+      "note": "스위스 스테이지 1은 11/24~27, 스테이지 2는 11/28~12/1, 스테이지 3은 12/2~6입니다. 현장 관람 플레이오프는 12/10~13입니다. 결과: 12/13 결승에서 FURIA가 NAVI를 3–1로 꺾고 우승했습니다.",
       "source": {
         "label": "PGL 공식 경기 일정",
         "url": "https://www.pglesports.com/cs2/pgl-major-singapore-2026/"
@@ -281,6 +281,14 @@
         {
           "label": "12/10~13 플레이오프 예매 상품",
           "url": "https://ticketmaster.sg/activity/detail/26sg_pglcs2major"
+        },
+        {
+          "label": "결승 결과 · Dot Esports",
+          "url": "https://dotesports.com/counter-strike/news/furia-win-pgl-cs2-major-singapore-2026"
+        },
+        {
+          "label": "결승 결과 · GosuGamers",
+          "url": "https://gosugamers.net/counterstrike/news/79608-furia-defeat-navi-to-win-the-cs2-singapore-major"
         }
       ]
     },
@@ -294,11 +302,21 @@
       "end": "2026-12-13",
       "region": "global",
       "location": "동남아시아",
-      "note": "공개 예선 1차 11/24~28, 2차 12/1~5, 플레이오프 12/7~13입니다. Team Secret과 Sharper Esports는 플레이오프에 직행합니다. 우승 팀은 킥오프, 준우승 팀은 최종 선발전에 진출합니다.",
+      "note": "공개 예선 1차 11/24~28, 2차 12/1~5, 플레이오프 12/7~13입니다. Team Secret과 Sharper Esports는 플레이오프에 직행합니다. 우승 팀은 킥오프, 준우승 팀은 최종 선발전에 진출합니다. 결과: 12/13 결승에서 Xipto Esports가 Sharper Esport를 3–0으로 꺾고 킥오프에 진출했습니다.",
       "source": {
         "label": "라이엇 공식 예선 일정",
         "url": "https://valorantesports.com/en-SG/news/introducing-vct-pacific-kickoff-southeast-asia-qualifier"
-      }
+      },
+      "links": [
+        {
+          "label": "결승 결과 · STRAFE",
+          "url": "https://www.strafe.com/match/xipto-esports-vs-sharper-esport-grand-final-2027-vct-pacific-kickoff-sea-quarter-playoffs-5b203f/"
+        },
+        {
+          "label": "킥오프 출전팀 · Sheep Esports",
+          "url": "https://www.sheepesports.com/us/articles/vct-pacific-kickoff-2027-brackets-revealed/en"
+        }
+      ]
     },
     {
       "id": "lineage-festival26",
@@ -1826,7 +1844,7 @@
       "end": "2026-12-12",
       "region": "global",
       "location": "중국 샤먼 · 바이샹 컨벤션·전시센터",
-      "note": "Gen.G·All Gamers·JD Gaming·Trace Esports·Leviatán·Team Vitality가 출전합니다. 조별리그 12/6~8, 토너먼트 12/10~12. 11/26 공식 조 추첨의 세 연합은 All Gamers–Leviatán, JD Gaming–Gen.G, Trace Esports–Team Vitality입니다. 멤버십 선예매는 11/27 11:00~13:00, 일반예매는 11/27 15:00 KST에 열렸습니다. 12/6 개막 회차는 11/27 전 구역 매진 후 11/29 오전에 2등석 A4 구역의 예매가 한때 가능했습니다. 11/29 13:09 KST 빌리빌리 확인 당시 14개 구역 모두 다시 매진됐습니다. 12/2 02:05 KST 확인 기준, 12/6 17:00 KST 개막 회차의 2등석 B5 구역은 258위안에 예매 가능하며 나머지 13개 구역은 매진으로 표시됐습니다. 12/2 12시대 KST 재확인에서는 B5 구역을 포함해 개막 회차 14개 구역이 모두 매진입니다. 12/7·8·10·11·12 회차는 예매 가능한 구역이 있습니다. 행사 상품에는 12/6 All Gamers·Leviatán–Trace Esports·Team Vitality, 12/7 JD Gaming·Gen.G–All Gamers·Leviatán, 12/8 Trace Esports·Team Vitality–JD Gaming·Gen.G가 표시됩니다. 12/6 17:00 KST 개막 경기는 후야 공식 발로란트 채널에도 같은 시각에 중계가 편성됐습니다.",
+      "note": "Gen.G·All Gamers·JD Gaming·Trace Esports·Leviatán·Team Vitality가 출전합니다. 조별리그 12/6~8, 토너먼트 12/10~12. 11/26 공식 조 추첨의 세 연합은 All Gamers–Leviatán, JD Gaming–Gen.G, Trace Esports–Team Vitality입니다. 멤버십 선예매는 11/27 11:00~13:00, 일반예매는 11/27 15:00 KST에 열렸습니다. 12/6 개막 회차는 11/27 전 구역 매진 후 11/29 오전에 2등석 A4 구역의 예매가 한때 가능했습니다. 11/29 13:09 KST 빌리빌리 확인 당시 14개 구역 모두 다시 매진됐습니다. 12/2 02:05 KST 확인 기준, 12/6 17:00 KST 개막 회차의 2등석 B5 구역은 258위안에 예매 가능하며 나머지 13개 구역은 매진으로 표시됐습니다. 12/2 12시대 KST 재확인에서는 B5 구역을 포함해 개막 회차 14개 구역이 모두 매진입니다. 12/7·8·10·11·12 회차는 예매 가능한 구역이 있습니다. 행사 상품에는 12/6 All Gamers·Leviatán–Trace Esports·Team Vitality, 12/7 JD Gaming·Gen.G–All Gamers·Leviatán, 12/8 Trace Esports·Team Vitality–JD Gaming·Gen.G가 표시됩니다. 12/6 17:00 KST 개막 경기는 후야 공식 발로란트 채널에도 같은 시각에 중계가 편성됐습니다. 결과: 12/12 결승에서 Leviatán이 All Gamers를 3–2로 꺾고 우승했습니다.",
       "source": {
         "label": "VCT 중국 공식 대회 공지",
         "url": "https://www.sina.cn/news/detail/5367359143151301.html"
@@ -1857,6 +1875,14 @@
         {
           "label": "후야 공식 개막 중계 편성표",
           "url": "https://www.huya.com/l?hyaction=livelist"
+        },
+        {
+          "label": "결승 결과 · STRAFE",
+          "url": "https://www.strafe.com/news/read/leviatan-wins-radiant-international-invitational-2026-with-new-valorant-roster/"
+        },
+        {
+          "label": "결승 결과 · Hotspawn",
+          "url": "https://www.hotspawn.com/valorant/news/leviatan-valorant-radiant-international"
         }
       ],
       "timing": "경기 시작 · 조별리그 12/6~8 17:00 · 토너먼트 12/10~12 18:00 KST"
@@ -1871,7 +1897,7 @@
       "end": "2026-12-13",
       "region": "global",
       "location": "미국 로스앤젤레스",
-      "note": "T1·LOUD·100 Thieves·G2·NRG·Sentinels·ZETA·Fnatic과 예선 통과 팀이 참가합니다. 그룹 12/10~11 WePlay Studios, 파이널 12/12~13 Shrine Auditorium. 라이엇은 LA 현지 12/13 Shrine Auditorium에서 2027 VCT 아메리카스·EMEA·퍼시픽 킥오프 개막 대진을 추첨한다고 발표했습니다. 레드불 트위치와 레드불 이스포츠 유튜브에서 생중계하며, 추첨 시각과 개별 중계 주소는 미공개입니다. 중국 권역 추첨은 별도 연말 시상식에서 진행합니다.",
+      "note": "T1·LOUD·100 Thieves·G2·NRG·Sentinels·ZETA·Fnatic과 예선 통과 팀이 참가합니다. 그룹 12/10~11 WePlay Studios, 파이널 12/12~13 Shrine Auditorium. 라이엇은 LA 현지 12/13 Shrine Auditorium에서 2027 VCT 아메리카스·EMEA·퍼시픽 킥오프 개막 대진을 추첨한다고 발표했습니다. 레드불 트위치와 레드불 이스포츠 유튜브에서 생중계하며, 추첨 시각과 개별 중계 주소는 미공개입니다. 중국 권역 추첨은 별도 연말 시상식에서 진행합니다. 결과: LA 현지 12/13 결승에서 Fnatic이 G2 Esports를 3–0으로 꺾고 우승했습니다.",
       "source": {
         "label": "Red Bull 공식 행사",
         "url": "https://www.redbull.com/int-en/events/red-bull-home-ground"
@@ -1900,6 +1926,14 @@
         {
           "label": "추첨 공식 중계 채널 · Red Bull Esports YouTube",
           "url": "https://www.youtube.com/channel/UC8VddvuHJzIj__Ud0rY2_ww"
+        },
+        {
+          "label": "결승 결과 · Inven Global",
+          "url": "https://www.invenglobal.com/articles/29969/fnatic-beats-g2-esports-3-0-to-win-red-bull-home-ground-2026-in-los-angeles"
+        },
+        {
+          "label": "결승 결과 · Dot Esports",
+          "url": "https://dotesports.com/valorant/news/fnatic-win-red-bull-home-ground-2026"
         }
       ],
       "timing": "파이널 관람 12/13 06:30 · 12/14 08:00 KST"
@@ -2044,7 +2078,7 @@
       "end": "2026-12-12",
       "region": "global",
       "location": "일본 도쿄 · 도쿄돔시티 시어터 G롯소",
-      "note": "우승 팀이 VCT 퍼시픽 킥오프로 진출합니다. 12/11 승자·패자조 결승, 12/12 그랜드 파이널입니다.",
+      "note": "우승 팀이 VCT 퍼시픽 킥오프로 진출합니다. 12/11 승자·패자조 결승, 12/12 그랜드 파이널입니다. 결과: 12/12 그랜드 파이널에서 QT DIG∞가 MURASH GAMING을 3–0으로 꺾고 킥오프에 진출했습니다.",
       "source": {
         "label": "공식 경기 일정",
         "url": "https://vctjp-open.com/2027-kickoff-finals/"
@@ -2064,6 +2098,14 @@
         {
           "label": "공식 중계 · Twitch",
           "url": "https://www.twitch.tv/valorant_jpn"
+        },
+        {
+          "label": "결승 결과 · 電ファミニコゲーマー",
+          "url": "https://news.denfaminicogamer.jp/news/261212h"
+        },
+        {
+          "label": "결승 결과 · STRAFE",
+          "url": "https://www.strafe.com/event/2027-vct-pacific-kickoff-japan-quarter-playoffs-86070c/"
         }
       ]
     },
@@ -2175,11 +2217,21 @@
       "end": "2026-12-16",
       "region": "kr",
       "location": "서울 종로구 · 치지직 롤파크",
-      "note": "2026 LCK 올해의 선수와 포지션별 올해의 선수 등 시즌 시상식입니다. 시작 시각과 현장 초청 세부 사항은 공식 안내를 확인하세요.",
+      "note": "2026 LCK 올해의 선수와 포지션별 올해의 선수 등 시즌 시상식입니다. 시작 시각과 현장 초청 세부 사항은 공식 안내를 확인하세요. 결과: 젠지 쵸비가 처음으로 올해의 선수에 뽑혔고, 포지션별 올해의 선수는 기인·캐니언·쵸비·룰러(젠지)와 케리아(T1)입니다.",
       "source": {
         "label": "LCK 공식 시상식 포스터",
         "url": "https://pbs.twimg.com/media/HWVP_nWacAAMMls.jpg?name=orig"
-      }
+      },
+      "links": [
+        {
+          "label": "시상 결과 · OSEN",
+          "url": "https://www.osen.co.kr/article/G1112924395"
+        },
+        {
+          "label": "시상 결과 · 코리안센터",
+          "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1455220"
+        }
+      ]
     },
     {
       "id": "high1-esports-awards26",
@@ -2193,7 +2245,7 @@
       "end": "2026-12-17",
       "region": "kr",
       "location": "서울 마포구 · 큐브 컨벤션 센터",
-      "note": "한국e스포츠협회와 스포츠서울 공동 개최. LoL·배틀그라운드·배틀그라운드 모바일·FC 온라인을 시상합니다. 신인상·인기상 본선 팬 투표는 12/4 23:59 KST까지입니다.",
+      "note": "한국e스포츠협회와 스포츠서울 공동 개최. LoL·배틀그라운드·배틀그라운드 모바일·FC 온라인을 시상합니다. 신인상·인기상 본선 팬 투표는 12/4 23:59 KST까지입니다. 결과: 대상은 T1 페이커, 올해의 팀상은 젠지, 인기상은 한화생명e스포츠 구마유시가 받았습니다.",
       "timing": "시상식·생중계 15:00 KST",
       "source": {
         "label": "KeSPA 공식 시상식·투표 안내",
@@ -2215,6 +2267,14 @@
         {
           "label": "스포츠서울 공식 중계 · YouTube",
           "url": "https://www.youtube.com/@sportsseoul21"
+        },
+        {
+          "label": "시상 결과 · 서플",
+          "url": "https://supple.kr/news/cmxrc990qck45sz9u5yoogv4b"
+        },
+        {
+          "label": "시상 결과 · 위키트리",
+          "url": "https://www.wikitree.co.kr/articles/1184218"
         }
       ]
     },
@@ -2228,7 +2288,7 @@
       "end": "2026-12-20",
       "region": "online",
       "location": "온라인 · 아시아·태평양",
-      "note": "남아시아 예선 상위 2팀, 오세아니아 예선 1팀, 동남아시아 예선 준우승팀이 참가합니다. 우승팀 1팀이 2027 VCT 퍼시픽 킥오프(방콕)에 진출합니다. 경기별 대진과 중계 시각은 공식 확인 대기입니다.",
+      "note": "남아시아 예선 상위 2팀, 오세아니아 예선 1팀, 동남아시아 예선 준우승팀이 참가합니다. 우승팀 1팀이 2027 VCT 퍼시픽 킥오프(방콕)에 진출합니다. 경기별 대진과 중계 시각은 공식 확인 대기입니다. 결과: 12/20 결승에서 Sharper Esport가 MeatZn을 3–0으로 꺾고 킥오프 진출권을 얻었습니다.",
       "timing": "12/17 17:00 KST · 라이엇 공식 대회 일정 시작",
       "source": {
         "label": "라이엇 공식 최종 선발전",
@@ -2246,6 +2306,14 @@
         {
           "label": "라이엇 오세아니아 예선 플레이오프",
           "url": "https://valorantesports.com/en-US/event/117438622969224432"
+        },
+        {
+          "label": "결승 결과 · THESPIKE",
+          "url": "https://www.thespike.gg/events/vct-2027-pacific-kickoff-last-chance-qualifier/4339"
+        },
+        {
+          "label": "결승 결과 · STRAFE",
+          "url": "https://www.strafe.com/event/2027-vct-pacific-kickoff-sea-last-chance-qualifier-bc1784/"
         }
       ]
     },
@@ -2388,7 +2456,7 @@
       "end": "2026-12-20",
       "region": "kr",
       "location": "광주이스포츠경기장",
-      "note": "광주정보문화산업진흥원 주관 프로팀 초청전입니다. 한국은 농심 레드포스·젠지, 아시아는 QT DIG∞·RRQ가 출전합니다. 양일 14:00에 시작합니다. 관람권은 R·S석 5,000원이며 만 15세 이상입니다. 티켓링크 공식 공지의 예매 시작은 12/4 19:00 KST입니다. 티켓링크 지정 개별 상품에서 12/19·20 회차를 안내합니다. 판매처 화면 접근 제한으로 회차별 실제 판매 상태는 확인 대기입니다.",
+      "note": "광주정보문화산업진흥원 주관 프로팀 초청전입니다. 한국은 농심 레드포스·젠지, 아시아는 QT DIG∞·RRQ가 출전합니다. 양일 14:00에 시작합니다. 관람권은 R·S석 5,000원이며 만 15세 이상입니다. 티켓링크 공식 공지의 예매 시작은 12/4 19:00 KST입니다. 티켓링크 지정 개별 상품에서 12/19·20 회차를 안내합니다. 판매처 화면 접근 제한으로 회차별 실제 판매 상태는 확인 대기입니다. 결과: 한국이 이겼으며, 12/19 RRQ가 농심 레드포스를 2–1로 꺾었고 12/20 젠지가 RRQ를 2–1, 농심 레드포스가 QT DIG∞를 2–0으로 꺾었습니다.",
       "timing": "예매 공지 12/4 19:00 · 회차별 판매 확인 대기 · 경기 12/19~20 매일 14:00 KST",
       "source": {
         "label": "티켓링크 공식 예매 오픈 공지",
@@ -2399,6 +2467,14 @@
           "label": "12/19·20 일반 관람권 예매 상품 · 티켓링크",
           "url": "https://www.ticketlink.co.kr/product/67367",
           "opensAt": "2026-12-04T19:00:00+09:00"
+        },
+        {
+          "label": "경기 결과 · VLR",
+          "url": "https://www.vlr.gg/event/3258/gwangju-esports-series-asia-2026"
+        },
+        {
+          "label": "경기 결과 · Hotspawn",
+          "url": "https://www.hotspawn.com/valorant/news/100-thieves-sen-city-classic-gen-g-ges-asia"
         }
       ]
     },
@@ -2500,8 +2576,8 @@
       "start": "2027-01-11",
       "end": "2027-01-31",
       "region": "global",
-      "location": "태국 방콕",
-      "note": "퍼시픽 시즌 개막 대회입니다. 파트너 8팀과 지역 예선 통과 4팀, 모두 12팀이 나옵니다. 한국에서는 T1·Gen.G와 예선 우승팀 바렐이 출전합니다. 상위 3팀은 VCT 마스터스 서울에 진출합니다.",
+      "location": "태국 방콕 · centralwOrld LIVE",
+      "note": "퍼시픽 시즌 개막 대회입니다. 파트너 8팀과 지역 예선 통과 4팀, 모두 12팀이 나옵니다. 한국에서는 T1·Gen.G와 예선 우승팀 바렐이 출전합니다. 상위 3팀은 VCT 마스터스 서울에 진출합니다. 12/13 대진 추첨에 따라 1라운드는 QT DIG∞–Gen.G, ZETA DIVISION–Crazy Raccoon, Rex Regum Qeon–GAM Esports, Sharper Esport–Xipto Esports입니다. T1·바렐·Paper Rex·FULL SENSE는 2라운드부터 출전하며, T1은 QT DIG∞–Gen.G 승자와 만납니다. 경기는 매일 19:00 KST에 시작합니다.",
       "source": {
         "label": "공식 정정 발표",
         "url": "https://x.com/vctpacific/status/2115726818649190850"
@@ -2514,8 +2590,25 @@
         {
           "label": "킥오프 출전 구조 · Dot Esports",
           "url": "https://dotesports.com/valorant/news/vct-pacific-2027-format-qualifier-slots"
+        },
+        {
+          "label": "킥오프 대진 · STRAFE",
+          "url": "https://strafe.com/news/read/riot-reveals-vct-kickoff-2027-matchups-for-americas-emea-and-pacific"
+        },
+        {
+          "label": "킥오프 대진 · THESPIKE",
+          "url": "https://thespike.gg/valorant/news/vct-2027-kickoff-regional-matchups-revealed/9415"
+        },
+        {
+          "label": "경기장·시작 시각 · Sheep Esports",
+          "url": "https://www.sheepesports.com/de/articles/vct-2027-pacific-kickoff-schedule-and-format/en"
+        },
+        {
+          "label": "경기장·시작 시각 · Talkesport",
+          "url": "https://www.talkesport.com/news/valorant/vct-pacific-2027-kickoff-schedule-tickets-format/"
         }
-      ]
+      ],
+      "timing": "1/11 개막 · 경기 매일 19:00 KST"
     },
     {
       "id": "lec27",
@@ -2930,7 +3023,7 @@
       "end": "2026-12-19",
       "region": "kr",
       "location": "서울 프릭업 스튜디오 · 결승 잠실 DN 콜로세움",
-      "note": "11/28 5회차 입장권은 서울 프릭업 스튜디오에서 16:00부터 선착순 150명에게 배부합니다. 12/19 결승은 잠실 DN 콜로세움에서 열립니다.",
+      "note": "11/28 5회차 입장권은 서울 프릭업 스튜디오에서 16:00부터 선착순 150명에게 배부합니다. 12/19 결승은 잠실 DN 콜로세움에서 열립니다. 결과: 12/19 결승에서 나이트(knight)가 블랙(black+)을 3–1로 꺾고 첫 우승을 차지했습니다.",
       "timing": "11/28 5회차 생방송 16:40 · 경기 17:00 KST",
       "source": {
         "label": "넥슨 5회차 경기·현장 관람 공지",
@@ -2948,6 +3041,14 @@
         {
           "label": "서든어택 공식 중계 · YouTube",
           "url": "https://www.youtube.com/@SuddenAttack_Official"
+        },
+        {
+          "label": "결승 결과 · 인벤",
+          "url": "https://www.inven.co.kr/webzine/news/?news=324836"
+        },
+        {
+          "label": "결승 결과 · 게임메카",
+          "url": "https://www.gamemeca.com/view.php?gid=1786089"
         }
       ]
     },
@@ -3017,7 +3118,7 @@
       "start": "2026-12-15",
       "region": "kr",
       "location": "서울 마포 · 이스포츠 명예의 전당",
-      "note": "한국e스포츠협회 행사 제안서의 개최 예정일은 12/15입니다. 행사 시작 시각과 개별 방송 편성은 확인 대기입니다. 12/2 공개한 스타즈 후보는 5개 종목 19명입니다. 12/2~7 팬 투표로 최종 6명을 선정해 헌액식에서 발표합니다.",
+      "note": "한국e스포츠협회 행사 제안서의 개최 예정일은 12/15입니다. 행사 시작 시각과 개별 방송 편성은 확인 대기입니다. 12/2 공개한 스타즈 후보는 5개 종목 19명입니다. 12/2~7 팬 투표로 최종 6명을 선정해 헌액식에서 발표합니다. 결과: 12/15 헌액식에서 페이커·케리아·제우스·Ivy·Dambi·MadKOF 6명이 스타즈 부문에 헌액됐고, 올해의 팀은 T1입니다.",
       "timing": "온라인 팬 투표 12/7 23:59 KST 마감",
       "source": {
         "label": "한국e스포츠협회 공식 공지",
@@ -3035,6 +3136,14 @@
         {
           "label": "한국e스포츠협회 행사 제안서 · 12/15 개최 예정",
           "url": "https://www.g2b.go.kr/pn/pnp/pnpe/UntyAtchFile/downloadFile.do?bidPbancNo=R26BK01785448&bidPbancOrd=000&fileSeq=4&fileType=&prcmBsneSeCd=03#page=6"
+        },
+        {
+          "label": "헌액 결과 · Inven Global",
+          "url": "https://www.invenglobal.com/articles/30030/esports-hall-of-fame-inducts-25-new-heroes"
+        },
+        {
+          "label": "헌액 결과 · 스포츠경향",
+          "url": "https://sports.khan.co.kr/en/article/202612151826007"
         }
       ],
       "planned": true
