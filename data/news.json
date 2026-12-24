@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-24",
  "concerts": [
   {
    "artist": "악뮤",
@@ -1552,6 +1552,32 @@
    "official": true
   },
   {
+   "artist": "소란",
+   "genre": "KPOP",
+   "title": "SSCC2027 (SORAN SORANeR Conference Concert) · SESSION 01 2026 REVIEW",
+   "venue": "구름아래소극장",
+   "date": "2027-01-16",
+   "time": "15:00",
+   "presale": "",
+   "general": "2027-01-04T19:00",
+   "url": "https://nol.yanolja.com/ticket/products/26018022",
+   "checked": "2026-12-24",
+   "official": true
+  },
+  {
+   "artist": "소란",
+   "genre": "KPOP",
+   "title": "SSCC2027 (SORAN SORANeR Conference Concert) · SESSION 02 2027 PREVIEW",
+   "venue": "구름아래소극장",
+   "date": "2027-01-16",
+   "time": "19:00",
+   "presale": "",
+   "general": "2027-01-04T19:00",
+   "url": "https://nol.yanolja.com/ticket/products/26018022",
+   "checked": "2026-12-24",
+   "official": true
+  },
+  {
    "artist": "요네즈 켄시",
    "genre": "JPOP",
    "title": "요네즈 켄시 GHOST 월드 투어",
@@ -1721,6 +1747,19 @@
    "official": true
   },
   {
+   "artist": "오로라",
+   "genre": "KPOP",
+   "title": "ORORA 〈On My Way (Extended)〉 LP 발매 기념 음감회 & 어쿠스틱 라이브",
+   "venue": "살롱문보우",
+   "date": "2027-01-23",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-12-29T19:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13534",
+   "checked": "2026-12-24",
+   "official": true
+  },
+  {
    "artist": "터치드",
    "genre": "KPOP",
    "title": "터치드(TOUCHED) 콘서트 'HIGHLIGHT Ⅴ'",
@@ -1770,6 +1809,19 @@
    "general": "2026-12-17T14:00",
    "url": "https://nol.yanolja.com/ticket/products/26017705",
    "checked": "2026-12-16",
+   "official": true
+  },
+  {
+   "artist": "예린 · 박소은 · Q the trumpet · lyli.",
+   "genre": "KPOP",
+   "title": "QUARTER MUSIC OMNIBUS CONCERT: QUANTUM 2027",
+   "venue": "서울 롤링홀",
+   "date": "2027-01-29",
+   "time": "20:00",
+   "presale": "",
+   "general": "2026-12-28T17:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13540",
+   "checked": "2026-12-24",
    "official": true
   },
   {
@@ -1838,6 +1890,32 @@
    "official": true
   },
   {
+   "artist": "데카당",
+   "genre": "KPOP",
+   "title": "데카당 단독 콘서트 ‘M/M/R/S’ : 롤링 32주년 기념공연",
+   "venue": "서울 롤링홀",
+   "date": "2027-01-30",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-12-29T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13533",
+   "checked": "2026-12-24",
+   "official": true
+  },
+  {
+   "artist": "안희수",
+   "genre": "KPOP",
+   "title": "안희수 단독 콘서트 [미움이 이해에 닿기까지] · 부산",
+   "venue": "부산 KT&G 상상마당 부산 라이브홀",
+   "date": "2027-01-30",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-12-30T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13536",
+   "checked": "2026-12-24",
+   "official": true
+  },
+  {
    "artist": "FIRST MUSIC STATION",
    "genre": "KPOP",
    "title": "2027 FIRST MUSIC STATION - 고양",
@@ -1874,6 +1952,19 @@
    "general": "2026-11-27T17:00",
    "url": "https://nol.yanolja.com/ticket/products/26017054",
    "checked": "2026-11-27",
+   "official": true
+  },
+  {
+   "artist": "아나키 컬쳐",
+   "genre": "KPOP",
+   "title": "아나키 컬쳐 단독 콘서트 ‘ANARKI’ : 롤링 32주년 기념공연",
+   "venue": "서울 롤링홀",
+   "date": "2027-01-31",
+   "time": "18:00",
+   "presale": "",
+   "general": "2026-12-30T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13537",
+   "checked": "2026-12-24",
    "official": true
   },
   {
@@ -2085,6 +2176,19 @@
    "official": true
   },
   {
+   "artist": "DÉ DÉ MOUSE · KMNZ · PAS TASTA · Synthion · Tomggg 외",
+   "genre": "JPOP",
+   "title": "TETRAPOD’27 - Intermingle",
+   "venue": "서울 YES24 원더로크홀",
+   "date": "2027-02-20",
+   "time": "14:00",
+   "presale": "2026-12-24T20:00",
+   "general": "2027-01-05T20:00",
+   "url": "https://ticket.yes24.com/Perf/61580",
+   "checked": "2026-12-24",
+   "official": true
+  },
+  {
    "artist": "신세이 카맛테쨩",
    "genre": "JPOP",
    "title": "Shinsei Kamattechan Extra Live in Seoul 「17세의 처방전」",
@@ -2238,6 +2342,19 @@
    "general": "2026-12-16T18:00",
    "url": "https://ticket.yes24.com/Perf/61530",
    "checked": "2026-12-14",
+   "official": true
+  },
+  {
+   "artist": "TOTO",
+   "genre": "POP",
+   "title": "TOTO 50th Anniversary Tour in Korea",
+   "venue": "경희대학교 평화의전당",
+   "date": "2027-03-27",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-12-29T18:00",
+   "url": "https://www.ticketlink.co.kr/help/notice/66877",
+   "checked": "2026-12-24",
    "official": true
   },
   {
@@ -4827,6 +4944,13 @@
    "note": "현해리 감독 · 배윤경 1인 2역 버추얼 스릴러",
    "theater": "",
    "kind": "개봉"
+  },
+  {
+   "date": "2027-01-16",
+   "title": "TAEYEON CONCERT - F.L.Y. in CINEMAS",
+   "note": "태연 콘서트 극장 상영 · 17시(KST) · 예매 12/22 17시 오픈 · 상영관은 CGV 확인",
+   "theater": "CGV",
+   "kind": "특별상영"
   }
  ],
  "posts": [
