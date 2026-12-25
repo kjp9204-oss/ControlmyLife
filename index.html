@@ -338,7 +338,7 @@ function start(){
     var t=el('div','tags');if(w.theater)t.appendChild(el('span','category-tag only',w.theater));if(w.kind&&w.kind!=='개봉')t.appendChild(el('span','category-tag kind',w.kind));
     if(w.short)t.appendChild(el('span','category-tag kind','단편'));if(t.childNodes.length)b.appendChild(t);b.appendChild(el('h3',null,w.title));if(w.note)b.appendChild(el('p','sub',w.note));
     if(w.watch&&w.watch.length){var wk=el('div','book');w.watch.forEach(function(x,i){wk.appendChild(link(x.url,x.name+(x.when?' · '+x.when:''),i===0?'':'ghost'));});b.appendChild(wk);}
-    var noBook=/일본 개봉|배우 내한|날짜 발표 전|방영|TV|OTT|온라인 공개|스트리밍/.test(w.kind||'');
+    var noBook=/일본 개봉|배우 내한|팝업|날짜 발표 전|방영|TV|OTT|온라인 공개|스트리밍/.test(w.kind||'');
     if(!noBook){var k=el('div','book');var only=null;Object.keys(THEATERS).forEach(function(n){if((w.theater||'').indexOf(n)===0)only=n;});
       (only?[only]:Object.keys(THEATERS)).forEach(function(n,i){k.appendChild(link(THEATERS[n],n+' 예매',only||i===0?'':'ghost'));});b.appendChild(k);}
     a.appendChild(b);return a;
