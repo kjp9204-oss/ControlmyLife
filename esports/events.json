@@ -1,5 +1,5 @@
 {
-  "checked": "2026.12.22",
+  "checked": "2026.12.28",
   "events": [
     {
       "id": "pubgm-asian-games",
@@ -2174,7 +2174,7 @@
       "end": "2026-12-20",
       "region": "global",
       "location": "인도네시아 반텐 · ICE BSD City",
-      "note": "대회 전체는 12/15~20 열립니다. PUBG MOBILE 종목은 인도네시아 현지 날짜로 12/17~19 열리며, 16개국 국가대표팀이 참가합니다. 경기별 시작 시각은 아직 공개되지 않았습니다.",
+      "note": "대회 전체는 12/15~20 열립니다. PUBG MOBILE 종목은 인도네시아 현지 날짜로 12/17~19 열리며, 16개국 국가대표팀이 참가합니다. 경기별 시작 시각은 아직 공개되지 않았습니다. 결과: PUBG MOBILE 종목은 튀르키예가 203점으로 우승했고, 키르기스스탄이 2위, 인도네시아가 3위였습니다.",
       "source": {
         "label": "IESF 공식 대회 안내",
         "url": "https://wec.iesf.org/ko/editions/wec-2026"
@@ -2203,6 +2203,18 @@
         {
           "label": "PUBG MOBILE 12/17~19 · IESF 공식 종목 일정",
           "url": "https://iesf.gg/tournaments"
+        },
+        {
+          "label": "PUBG MOBILE 최종 순위 · IESF",
+          "url": "https://iesf.org/news/indonesia-grand-champion-wec26-main"
+        },
+        {
+          "label": "PUBG MOBILE 최종 순위 · esports.id",
+          "url": "https://www.esports.id/read/turki-juara-pubg-mobile-wec26-banten-indonesia-rebut-perunggu-20243"
+        },
+        {
+          "label": "PUBG MOBILE 최종 순위 · Gaming.net",
+          "url": "https://www.gaming.net/wec-pubg-mobile-final-standings/"
         }
       ],
       "timing": "12/15 개막식 22:00 · 12/20 폐막식 22:00 KST"
@@ -2534,15 +2546,25 @@
         "lol"
       ],
       "title": "LJL 2027 ELITE·RISING 오픈 예선",
-      "start": "2027-01",
+      "start": "2027-01-08",
+      "end": "2027-01-17",
       "region": "global",
       "location": "일본 · 세부 개최 안내 대기",
-      "note": "1월 초 개최 예정입니다. ELITE 예선에 이어 다음 주에 RISING 예선이 열리며 세부 안내는 12월 초까지 발표 예정입니다.",
+      "note": "ELITE 오픈 예선은 1/8~10, RISING 오픈 예선은 1/15~17입니다. 세부 시간표는 추후 공지됩니다.",
       "source": {
-        "label": "라이엇 일본 공식 발표",
-        "url": "https://lolesports.com/ja-JP/news/ljl2027-announcement"
+        "label": "라이엇 일본 오픈 예선 공식 공지",
+        "url": "https://lolesports.com/ja-JP/news/ljl2027-open-qualifier-announcement"
       },
-      "planned": true
+      "links": [
+        {
+          "label": "LJL 2027 시즌 일정 · 라이엇 일본",
+          "url": "https://lolesports.com/ja-JP/news/ljl2027-overview"
+        },
+        {
+          "label": "오픈 예선 일정 · fistbump-news",
+          "url": "https://fistbump-news.jp/article/2026/11/26/3256.html"
+        }
+      ]
     },
     {
       "id": "endfield-anniv27-kr",
