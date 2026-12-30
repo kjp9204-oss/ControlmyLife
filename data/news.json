@@ -2655,6 +2655,58 @@
    "url": "https://www.ticketlink.co.kr/help/notice/66365",
    "checked": "2026-12-30",
    "official": true
+  },
+  {
+   "artist": "이승열",
+   "genre": "KPOP",
+   "title": "27’ 이승열 콘서트",
+   "venue": "서울 무신사 개러지",
+   "date": "2027-02-27",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-12-30T17:00",
+   "url": "https://m.ticket.yes24.com/Perf/Detail/PerfInfo.aspx?IdPerf=61711",
+   "checked": "2026-12-30",
+   "official": true
+  },
+  {
+   "artist": "임지수",
+   "genre": "KPOP",
+   "title": "숲세권 라이브 : 임지수 단독 공연 〈Thank you〉",
+   "venue": "서울 숲세권 라이브 카인드스퀘어점",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "presale": "",
+   "general": "2026-12-31T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13566",
+   "checked": "2026-12-30",
+   "official": true
+  },
+  {
+   "artist": "임지수",
+   "genre": "KPOP",
+   "title": "숲세권 라이브 : 임지수 단독 공연 〈Thank you〉",
+   "venue": "서울 숲세권 라이브 카인드스퀘어점",
+   "date": "2027-01-23",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-12-31T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13566",
+   "checked": "2026-12-30",
+   "official": true
+  },
+  {
+   "artist": "우륵과 풍각쟁이들",
+   "genre": "KPOP",
+   "title": "TONE STUDIO LIVE 〈우륵과 풍각쟁이들〉",
+   "venue": "서울 톤스튜디오",
+   "date": "2027-01-23",
+   "time": "19:00",
+   "presale": "",
+   "general": "2027-01-05T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13567",
+   "checked": "2026-12-30",
+   "official": true
   }
  ],
  "anime": [
