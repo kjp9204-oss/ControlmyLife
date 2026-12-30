@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-30",
  "concerts": [
   {
    "artist": "악뮤",
@@ -2603,6 +2603,19 @@
    "url": "https://nol.yanolja.com/ticket/products/26016644",
    "checked": "2026-11-22",
    "official": true
+  },
+  {
+   "artist": "다브다 · 단편선 순간들",
+   "genre": "KPOP",
+   "title": "다브다 X 단편선 순간들 신년맞이 콘서트 — 온(百)몸을 던져 새해",
+   "venue": "서울 Vel.R(벨르)",
+   "date": "2027-01-03",
+   "time": "17:00",
+   "presale": "",
+   "general": "",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214506",
+   "checked": "2026-12-30",
+   "official": true
   }
  ],
  "anime": [
@@ -5116,6 +5129,13 @@
    "note": "태연 콘서트 극장 상영 · 17시(KST) · 예매 12/22 17시 오픈 · 상영관은 CGV 확인",
    "theater": "CGV",
    "kind": "특별상영"
+  },
+  {
+   "date": "2026-12-30",
+   "title": "글로리아!",
+   "note": "마르게리타 비카리오 감독 · 갈라테아 벨루지 · 1800년 베네치아 수녀원 음악 드라마",
+   "theater": "",
+   "kind": "개봉"
   }
  ],
  "posts": [
