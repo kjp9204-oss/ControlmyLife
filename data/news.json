@@ -2616,6 +2616,45 @@
    "url": "https://ticket.melon.com/performance/index.htm?prodId=214506",
    "checked": "2026-12-30",
    "official": true
+  },
+  {
+   "artist": "부활",
+   "genre": "KPOP",
+   "title": "2026 부활 연말 콘서트 〈Where Is Here〉",
+   "venue": "마포아트센터 아트홀맥",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "presale": "",
+   "general": "",
+   "url": "https://nol.yanolja.com/ticket/products/26009886",
+   "checked": "2026-12-30",
+   "official": true
+  },
+  {
+   "artist": "CNBLUE",
+   "genre": "KPOP",
+   "title": "2027 CNBLUE LIVE ‘에바뛰콘 - KEEP DREAMIN’, KEEP RUNNIN’’",
+   "venue": "서울 KSPO DOME",
+   "date": "2027-02-20",
+   "time": "18:00",
+   "presale": "2026-11-20T20:00",
+   "general": "2026-11-23T20:00",
+   "url": "https://www.ticketlink.co.kr/help/notice/66365",
+   "checked": "2026-12-30",
+   "official": true
+  },
+  {
+   "artist": "CNBLUE",
+   "genre": "KPOP",
+   "title": "2027 CNBLUE LIVE ‘에바뛰콘 - KEEP DREAMIN’, KEEP RUNNIN’’",
+   "venue": "서울 KSPO DOME",
+   "date": "2027-02-21",
+   "time": "17:00",
+   "presale": "2026-11-20T20:00",
+   "general": "2026-11-23T20:00",
+   "url": "https://www.ticketlink.co.kr/help/notice/66365",
+   "checked": "2026-12-30",
+   "official": true
   }
  ],
  "anime": [
