@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2027-01-02",
  "concerts": [
   {
    "artist": "악뮤",
@@ -2678,8 +2678,8 @@
    "time": "20:00",
    "presale": "",
    "general": "2026-12-31T20:00",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13566",
-   "checked": "2026-12-30",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214583",
+   "checked": "2027-01-02",
    "official": true
   },
   {
@@ -2691,8 +2691,8 @@
    "time": "17:00",
    "presale": "",
    "general": "2026-12-31T20:00",
-   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13566",
-   "checked": "2026-12-30",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214583",
+   "checked": "2027-01-02",
    "official": true
   },
   {
@@ -2706,6 +2706,136 @@
    "general": "2027-01-05T20:00",
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13567",
    "checked": "2026-12-30",
+   "official": true
+  },
+  {
+   "artist": "오팔 · 원디비 · 신문수밴드 · 코르크 · 도도어스 · 트리케라톱스 · 더 바이퍼스 · 쓸쓸스",
+   "genre": "KPOP",
+   "title": "불가마 싸운드 10주년 기념 공연 〈손 좀 잡아주세요〉",
+   "venue": "서울 프리즘홀",
+   "date": "2027-01-23",
+   "time": "17:00",
+   "presale": "",
+   "general": "2026-12-31T18:00",
+   "url": "https://ticket.melon.com/performance/index.htm?prodId=214593",
+   "checked": "2027-01-02",
+   "official": true
+  },
+  {
+   "artist": "홍이삭 · 소란",
+   "genre": "KPOP",
+   "title": "홍이삭 X 소란 suddenly music festa special - 고양",
+   "venue": "고양아람누리 아람극장",
+   "date": "2027-01-23",
+   "time": "16:00",
+   "presale": "",
+   "general": "2027-01-06T17:00",
+   "url": "https://nol.yanolja.com/ticket/products/26018228",
+   "checked": "2027-01-02",
+   "official": true
+  },
+  {
+   "artist": "아이우에오",
+   "genre": "KPOP",
+   "title": "먼데이프로젝트 시즌10 : Our Universe 〈아이우에오 단독 콘서트〉",
+   "venue": "구름아래소극장",
+   "date": "2027-01-25",
+   "time": "20:00",
+   "presale": "",
+   "general": "2027-01-08T18:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13572",
+   "checked": "2027-01-02",
+   "official": true
+  },
+  {
+   "artist": "먼데이필링",
+   "genre": "KPOP",
+   "title": "먼데이프로젝트 시즌10 [먼데이필링 단독 콘서트 'MISFITS']",
+   "venue": "서울 Vel.R(벨르)",
+   "date": "2027-01-28",
+   "time": "20:00",
+   "presale": "",
+   "general": "2027-01-07T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13580",
+   "checked": "2027-01-02",
+   "official": true
+  },
+  {
+   "artist": "닙아카이브",
+   "genre": "KPOP",
+   "title": "먼데이프로젝트 시즌10 : Try Again 〈nib.archive 단독 콘서트〉",
+   "venue": "구름아래소극장",
+   "date": "2027-02-15",
+   "time": "20:00",
+   "presale": "",
+   "general": "2027-01-07T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13571",
+   "checked": "2027-01-02",
+   "official": true
+  },
+  {
+   "artist": "닙아카이브",
+   "genre": "KPOP",
+   "title": "먼데이프로젝트 시즌10 : Try Again 〈nib.archive 단독 콘서트〉",
+   "venue": "구름아래소극장",
+   "date": "2027-02-16",
+   "time": "20:00",
+   "presale": "",
+   "general": "2027-01-07T20:00",
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13571",
+   "checked": "2027-01-02",
+   "official": true
+  },
+  {
+   "artist": "GUMX · BackDrop Cinderella · ADAM at",
+   "genre": "JPOP",
+   "title": "LOUD BRIDGE Vol.9",
+   "venue": "홍대 BENDER",
+   "date": "2027-02-20",
+   "time": "17:00",
+   "presale": "",
+   "general": "2027-01-07T12:00",
+   "url": "https://nol.yanolja.com/ticket/products/26018240",
+   "checked": "2027-01-02",
+   "official": true
+  },
+  {
+   "artist": "로시 · 볼빨간사춘기 · 임지우",
+   "genre": "KPOP",
+   "title": "민트페스타 vol.90",
+   "venue": "서울 KT&G 상상마당 홍대 라이브홀",
+   "date": "2027-02-21",
+   "time": "17:00",
+   "presale": "",
+   "general": "2027-01-05T18:00",
+   "url": "https://nol.yanolja.com/ticket/products/26018193",
+   "checked": "2027-01-02",
+   "official": true
+  },
+  {
+   "artist": "라쿠나",
+   "genre": "KPOP",
+   "title": "Lacuna (라쿠나) 단독 콘서트 'dream:anemoia'",
+   "venue": "서울 YES24 LIVE HALL",
+   "date": "2027-02-27",
+   "time": "18:00",
+   "presale": "",
+   "general": "2027-01-05T19:00",
+   "url": "https://nol.yanolja.com/ticket/products/26018187",
+   "checked": "2027-01-02",
+   "official": true
+  },
+  {
+   "artist": "라쿠나",
+   "genre": "KPOP",
+   "title": "Lacuna (라쿠나) 단독 콘서트 'dream:anemoia'",
+   "venue": "서울 YES24 LIVE HALL",
+   "date": "2027-02-28",
+   "time": "17:00",
+   "presale": "",
+   "general": "2027-01-05T19:00",
+   "url": "https://nol.yanolja.com/ticket/products/26018187",
+   "checked": "2027-01-02",
    "official": true
   }
  ],
